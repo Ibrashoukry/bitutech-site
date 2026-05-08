@@ -11,7 +11,7 @@ export async function getStaticPaths() {
   const products = await getCollection('products');
   const categoryIds = new Set((await getCollection('categories')).map((c) => c.id));
   return products
-    .filter((p) => categoryIds.has(p.data.category))
+    .filter((p) => categoryIds.has(p.data.category) && p.data.category !== 'no-category')
     .map((product) => ({
       params: { slug: product.id },
       props: { product },

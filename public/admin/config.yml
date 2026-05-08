@@ -82,7 +82,7 @@ collections:
         search_fields: [title, titleAr]
         value_field: '{{slug}}'
         display_fields: [title]
-        hint: 'Pick from the existing Categories. To add a new one, go to the Categories collection in the sidebar first.'
+        hint: 'Pick from the existing Categories. To add a new one, go to the Categories collection in the sidebar first. Pick "(No category)" to hide this product from the public site without deleting it.'
       - { name: image, label: 'Image', widget: image, required: false, hint: 'Optional. Uploads go to /images/uploads/.' }
       - { name: pdfEn, label: 'Datasheet PDF (EN)', widget: file, required: false, hint: 'Optional. PDF download shown on the English product page.' }
       - { name: pdfAr, label: 'Datasheet PDF (AR)', widget: file, required: false, hint: 'Optional. PDF download shown on the Arabic product page. If left blank, the Arabic page falls back to the English PDF.' }

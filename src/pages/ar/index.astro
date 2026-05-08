@@ -20,6 +20,7 @@ const allCategories = await getCollection('categories');
 
 type Product = (typeof allProducts)[number];
 const categoryGroups = [...allCategories]
+  .filter((cat) => cat.id !== 'no-category')
   .sort((a, b) => a.data.order - b.data.order)
   .map((cat) => ({
     id: cat.id,

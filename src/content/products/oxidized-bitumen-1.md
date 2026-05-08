@@ -1,9 +1,12 @@
 ---
-title: "Oxidized Bitumen"
-titleAr: "Oxidized Bitumen"
-description: "Air-blown bitumen with high softening point used for waterproofing, roofing membranes, and industrial applications where heat resistance is critical."
-descriptionAr: "بيتومين مؤكسد بالهواء بدرجة لين عالية يُستخدم في العزل المائي وأغشية الأسطح والتطبيقات الصناعية التي تتطلب مقاومة للحرارة."
-category: "industrial-waterproofing"
+title: Oxidized Bitumen
+titleAr: Oxidized Bitumen
+description: Air-blown bitumen with high softening point used for waterproofing,
+  roofing membranes, and industrial applications where heat resistance is
+  critical.
+descriptionAr: بيتومين مؤكسد بالهواء بدرجة لين عالية يُستخدم في العزل المائي
+  وأغشية الأسطح والتطبيقات الصناعية التي تتطلب مقاومة للحرارة.
+category: liquid-bitumen
 order: 4
 ---
 

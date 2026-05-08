@@ -14,6 +14,7 @@ const allProducts = await getCollection('products');
 const allCategories = await getCollection('categories');
 
 const categories = [...allCategories]
+  .filter((cat) => cat.id !== 'no-category')
   .sort((a, b) => a.data.order - b.data.order)
   .map((cat) => ({
     id: cat.id,
