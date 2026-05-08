@@ -14,9 +14,11 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
     "@tailwindcss/vite": "^4.2.4",
-    "@tinacms/cli": "^2.2.6",
     "astro": "^6.2.2",
     "tailwindcss": "^4.2.4",
     "tinacms": "^3.7.6"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "^2.2.6"
   }
 }
