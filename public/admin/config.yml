@@ -2,13 +2,19 @@
 # Docs: https://decapcms.org/docs/
 
 backend:
-  name: github
-  repo: OWNER/bitutech-site   # TODO: replace OWNER with the real GitHub owner before publishing
+  name: git-gateway
   branch: main
+# git-gateway routes the editor's saves through Netlify Identity, so the login
+# screen on the deployed site is a plain email + password form (no GitHub login,
+# no OAuth, no access keys). Setup steps post-deploy:
+#   1. Push the site to GitHub and connect the repo in Netlify.
+#   2. In Netlify dashboard: Site settings → Identity → Enable Identity.
+#   3. Identity → Services → Git Gateway → Enable Git Gateway.
+#   4. Identity → Invite users → enter the client's email. They receive an email,
+#      set a password, and log in at /admin/ with that email + password.
 
 # When the CMS is loaded from localhost, talk to a local proxy that reads/writes
-# files directly on disk — no GitHub auth needed during development.
-# Has no effect on the production site.
+# files directly on disk — no auth required during development.
 local_backend: true
   # GitHub backend requires an OAuth provider to log editors in. Pick ONE:
   #   1. Self-host a tiny OAuth proxy (Cloudflare Worker, Netlify Function, Vercel Edge)
