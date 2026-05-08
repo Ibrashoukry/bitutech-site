@@ -51,6 +51,120 @@ export default defineConfig({
   },
   schema: {
     collections: [
+      // ─── Pages: Home ───────────────────────────────────────────
+      {
+        name: 'home',
+        label: 'Home Page',
+        path: 'src/content/pages',
+        format: 'json',
+        match: { include: 'home' },
+        ui: {
+          allowedActions: { create: false, delete: false },
+        },
+        fields: [
+          // Hero section
+          { type: 'string', name: 'heroEyebrow', label: 'Hero — Eyebrow (EN)' },
+          { type: 'string', name: 'heroEyebrowAr', label: 'Hero — Eyebrow (AR)' },
+          { type: 'string', name: 'heroTitle', label: 'Hero — Title (EN)' },
+          { type: 'string', name: 'heroTitleAr', label: 'Hero — Title (AR)' },
+          { type: 'string', name: 'heroSubtitle', label: 'Hero — Subtitle (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'heroSubtitleAr', label: 'Hero — Subtitle (AR)', ui: { component: 'textarea' } },
+          {
+            type: 'image',
+            name: 'heroImage',
+            label: 'Hero — Background image',
+            description: 'Optional. Leave blank to use the default hero photo at /images/hero-image.jpeg.',
+          },
+
+          // About snippet
+          { type: 'string', name: 'snippetEyebrow', label: 'About snippet — Eyebrow (EN)' },
+          { type: 'string', name: 'snippetEyebrowAr', label: 'About snippet — Eyebrow (AR)' },
+          { type: 'string', name: 'snippetTitle', label: 'About snippet — Title (EN)' },
+          { type: 'string', name: 'snippetTitleAr', label: 'About snippet — Title (AR)' },
+          { type: 'string', name: 'snippetBody1', label: 'About snippet — First paragraph (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'snippetBody1Ar', label: 'About snippet — First paragraph (AR)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'snippetBody2', label: 'About snippet — Second paragraph (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'snippetBody2Ar', label: 'About snippet — Second paragraph (AR)', ui: { component: 'textarea' } },
+          { type: 'image', name: 'snippetImage', label: 'About snippet — Image' },
+          { type: 'string', name: 'snippetVideoUrl', label: 'About snippet — YouTube video URL', description: 'Optional. If set, plays instead of the image.' },
+
+          // Products section heading
+          { type: 'string', name: 'productsEyebrow', label: 'Products section — Eyebrow (EN)' },
+          { type: 'string', name: 'productsEyebrowAr', label: 'Products section — Eyebrow (AR)' },
+          { type: 'string', name: 'productsTitle', label: 'Products section — Title (EN)' },
+          { type: 'string', name: 'productsTitleAr', label: 'Products section — Title (AR)' },
+          { type: 'string', name: 'productsLead', label: 'Products section — Lead text (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'productsLeadAr', label: 'Products section — Lead text (AR)', ui: { component: 'textarea' } },
+
+          // Projects section heading
+          { type: 'string', name: 'projectsEyebrow', label: 'Projects section — Eyebrow (EN)' },
+          { type: 'string', name: 'projectsEyebrowAr', label: 'Projects section — Eyebrow (AR)' },
+          { type: 'string', name: 'projectsTitle', label: 'Projects section — Title (EN)' },
+          { type: 'string', name: 'projectsTitleAr', label: 'Projects section — Title (AR)' },
+          { type: 'string', name: 'projectsLead', label: 'Projects section — Lead text (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'projectsLeadAr', label: 'Projects section — Lead text (AR)', ui: { component: 'textarea' } },
+        ],
+      },
+
+      // ─── Pages: About ──────────────────────────────────────────
+      {
+        name: 'about',
+        label: 'About Page',
+        path: 'src/content/pages',
+        format: 'json',
+        match: { include: 'about' },
+        ui: {
+          allowedActions: { create: false, delete: false },
+        },
+        fields: [
+          // Story section
+          { type: 'string', name: 'storyEyebrow', label: 'Story — Eyebrow (EN)' },
+          { type: 'string', name: 'storyEyebrowAr', label: 'Story — Eyebrow (AR)' },
+          { type: 'string', name: 'storyTitle', label: 'Story — Heading (EN)' },
+          { type: 'string', name: 'storyTitleAr', label: 'Story — Heading (AR)' },
+          { type: 'string', name: 'storyBody1', label: 'Story — Paragraph 1 (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'storyBody1Ar', label: 'Story — Paragraph 1 (AR)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'storyBody2', label: 'Story — Paragraph 2 (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'storyBody2Ar', label: 'Story — Paragraph 2 (AR)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'storyBody3', label: 'Story — Paragraph 3 (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'storyBody3Ar', label: 'Story — Paragraph 3 (AR)', ui: { component: 'textarea' } },
+          { type: 'image', name: 'storyImage', label: 'Story — Image' },
+          { type: 'string', name: 'storyVideoUrl', label: 'Story — YouTube video URL', description: 'Optional. If set, plays instead of the image.' },
+
+          // Why Choose Us section
+          { type: 'string', name: 'whyTitle', label: 'Why-Choose — Heading (EN)' },
+          { type: 'string', name: 'whyTitleAr', label: 'Why-Choose — Heading (AR)' },
+          { type: 'string', name: 'whyLead', label: 'Why-Choose — Lead text (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'whyLeadAr', label: 'Why-Choose — Lead text (AR)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'whyVideoUrl', label: 'Why-Choose — Intro YouTube video URL', description: 'Optional. If set, an embedded video appears between the heading and the feature cards.' },
+
+          // Feature cards list
+          {
+            type: 'object',
+            list: true,
+            name: 'features',
+            label: 'Feature cards (Why-Choose grid)',
+            ui: {
+              itemProps: (item) => ({ label: item?.title || 'Feature' }),
+              defaultItem: () => ({
+                icon: 'shield',
+                title: '',
+                titleAr: '',
+                body: '',
+                bodyAr: '',
+              }),
+            },
+            fields: [
+              { type: 'string', name: 'icon', label: 'Icon', options: ICON_OPTIONS },
+              { type: 'string', name: 'title', label: 'Title (EN)' },
+              { type: 'string', name: 'titleAr', label: 'Title (AR)' },
+              { type: 'string', name: 'body', label: 'Body (EN)', ui: { component: 'textarea' } },
+              { type: 'string', name: 'bodyAr', label: 'Body (AR)', ui: { component: 'textarea' } },
+            ],
+          },
+        ],
+      },
+      
       // ─── Categories ────────────────────────────────────────────
       {
         name: 'category',
@@ -207,7 +321,6 @@ export default defineConfig({
         match: { include: 'contact' },
         ui: {
           allowedActions: { create: false, delete: false },
-          router: () => '/contact',
         },
         fields: [
           {
@@ -286,122 +399,6 @@ export default defineConfig({
             name: 'linkedinUrl',
             label: 'LinkedIn URL',
             description: 'Full link to your LinkedIn page. Leave blank to hide the LinkedIn icon.',
-          },
-        ],
-      },
-
-      // ─── Pages: Home ───────────────────────────────────────────
-      {
-        name: 'home',
-        label: 'Home Page',
-        path: 'src/content/pages',
-        format: 'json',
-        match: { include: 'home' },
-        ui: {
-          allowedActions: { create: false, delete: false },
-          router: () => '/',
-        },
-        fields: [
-          // Hero section
-          { type: 'string', name: 'heroEyebrow', label: 'Hero — Eyebrow (EN)' },
-          { type: 'string', name: 'heroEyebrowAr', label: 'Hero — Eyebrow (AR)' },
-          { type: 'string', name: 'heroTitle', label: 'Hero — Title (EN)' },
-          { type: 'string', name: 'heroTitleAr', label: 'Hero — Title (AR)' },
-          { type: 'string', name: 'heroSubtitle', label: 'Hero — Subtitle (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'heroSubtitleAr', label: 'Hero — Subtitle (AR)', ui: { component: 'textarea' } },
-          {
-            type: 'image',
-            name: 'heroImage',
-            label: 'Hero — Background image',
-            description: 'Optional. Leave blank to use the default hero photo at /images/hero-image.jpeg.',
-          },
-
-          // About snippet
-          { type: 'string', name: 'snippetEyebrow', label: 'About snippet — Eyebrow (EN)' },
-          { type: 'string', name: 'snippetEyebrowAr', label: 'About snippet — Eyebrow (AR)' },
-          { type: 'string', name: 'snippetTitle', label: 'About snippet — Title (EN)' },
-          { type: 'string', name: 'snippetTitleAr', label: 'About snippet — Title (AR)' },
-          { type: 'string', name: 'snippetBody1', label: 'About snippet — First paragraph (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'snippetBody1Ar', label: 'About snippet — First paragraph (AR)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'snippetBody2', label: 'About snippet — Second paragraph (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'snippetBody2Ar', label: 'About snippet — Second paragraph (AR)', ui: { component: 'textarea' } },
-          { type: 'image', name: 'snippetImage', label: 'About snippet — Image' },
-          { type: 'string', name: 'snippetVideoUrl', label: 'About snippet — YouTube video URL', description: 'Optional. If set, plays instead of the image.' },
-
-          // Products section heading
-          { type: 'string', name: 'productsEyebrow', label: 'Products section — Eyebrow (EN)' },
-          { type: 'string', name: 'productsEyebrowAr', label: 'Products section — Eyebrow (AR)' },
-          { type: 'string', name: 'productsTitle', label: 'Products section — Title (EN)' },
-          { type: 'string', name: 'productsTitleAr', label: 'Products section — Title (AR)' },
-          { type: 'string', name: 'productsLead', label: 'Products section — Lead text (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'productsLeadAr', label: 'Products section — Lead text (AR)', ui: { component: 'textarea' } },
-
-          // Projects section heading
-          { type: 'string', name: 'projectsEyebrow', label: 'Projects section — Eyebrow (EN)' },
-          { type: 'string', name: 'projectsEyebrowAr', label: 'Projects section — Eyebrow (AR)' },
-          { type: 'string', name: 'projectsTitle', label: 'Projects section — Title (EN)' },
-          { type: 'string', name: 'projectsTitleAr', label: 'Projects section — Title (AR)' },
-          { type: 'string', name: 'projectsLead', label: 'Projects section — Lead text (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'projectsLeadAr', label: 'Projects section — Lead text (AR)', ui: { component: 'textarea' } },
-        ],
-      },
-
-      // ─── Pages: About ──────────────────────────────────────────
-      {
-        name: 'about',
-        label: 'About Page',
-        path: 'src/content/pages',
-        format: 'json',
-        match: { include: 'about' },
-        ui: {
-          allowedActions: { create: false, delete: false },
-          router: () => '/about',
-        },
-        fields: [
-          // Story section
-          { type: 'string', name: 'storyEyebrow', label: 'Story — Eyebrow (EN)' },
-          { type: 'string', name: 'storyEyebrowAr', label: 'Story — Eyebrow (AR)' },
-          { type: 'string', name: 'storyTitle', label: 'Story — Heading (EN)' },
-          { type: 'string', name: 'storyTitleAr', label: 'Story — Heading (AR)' },
-          { type: 'string', name: 'storyBody1', label: 'Story — Paragraph 1 (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'storyBody1Ar', label: 'Story — Paragraph 1 (AR)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'storyBody2', label: 'Story — Paragraph 2 (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'storyBody2Ar', label: 'Story — Paragraph 2 (AR)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'storyBody3', label: 'Story — Paragraph 3 (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'storyBody3Ar', label: 'Story — Paragraph 3 (AR)', ui: { component: 'textarea' } },
-          { type: 'image', name: 'storyImage', label: 'Story — Image' },
-          { type: 'string', name: 'storyVideoUrl', label: 'Story — YouTube video URL', description: 'Optional. If set, plays instead of the image.' },
-
-          // Why Choose Us section
-          { type: 'string', name: 'whyTitle', label: 'Why-Choose — Heading (EN)' },
-          { type: 'string', name: 'whyTitleAr', label: 'Why-Choose — Heading (AR)' },
-          { type: 'string', name: 'whyLead', label: 'Why-Choose — Lead text (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'whyLeadAr', label: 'Why-Choose — Lead text (AR)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'whyVideoUrl', label: 'Why-Choose — Intro YouTube video URL', description: 'Optional. If set, an embedded video appears between the heading and the feature cards.' },
-
-          // Feature cards list
-          {
-            type: 'object',
-            list: true,
-            name: 'features',
-            label: 'Feature cards (Why-Choose grid)',
-            ui: {
-              itemProps: (item) => ({ label: item?.title || 'Feature' }),
-              defaultItem: () => ({
-                icon: 'shield',
-                title: '',
-                titleAr: '',
-                body: '',
-                bodyAr: '',
-              }),
-            },
-            fields: [
-              { type: 'string', name: 'icon', label: 'Icon', options: ICON_OPTIONS },
-              { type: 'string', name: 'title', label: 'Title (EN)' },
-              { type: 'string', name: 'titleAr', label: 'Title (AR)' },
-              { type: 'string', name: 'body', label: 'Body (EN)', ui: { component: 'textarea' } },
-              { type: 'string', name: 'bodyAr', label: 'Body (AR)', ui: { component: 'textarea' } },
-            ],
           },
         ],
       },
