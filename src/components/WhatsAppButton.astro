@@ -1,15 +1,17 @@
 ---
 import { t, type Lang } from '../i18n/ui';
+import contactData from '../content/pages/contact.json';
 
 export interface Props {
   lang: Lang;
 }
 
 const { lang } = Astro.props;
+const waNumber = contactData.info.whatsappNumber;
 ---
 
 <a
-  href="https://wa.me/201001015365"
+  href={`https://wa.me/${waNumber}`}
   target="_blank"
   rel="noopener"
   aria-label={t(lang, 'whatsapp.aria')}

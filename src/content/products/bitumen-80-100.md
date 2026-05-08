@@ -3,8 +3,7 @@ title: "Penetration Grade Bitumen 80/100"
 titleAr: "Penetration Grade Bitumen 80/100"
 description: "A softer paving grade specified for cooler climates and lighter traffic. Good workability and crack resistance at lower temperatures."
 descriptionAr: "درجة رصف أكثر ليونة تُحدد للمناخات الأبرد وحركة المرور الأخف. تتميز بسهولة التشغيل ومقاومة التشقق في درجات الحرارة المنخفضة."
-category: "Paving Bitumen"
-categoryAr: "بيتومين الرصف"
+category: "paving-bitumen"
 order: 2
 ---
 

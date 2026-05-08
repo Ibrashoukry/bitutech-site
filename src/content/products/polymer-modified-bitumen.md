@@ -3,8 +3,7 @@ title: "Polymer Modified Bitumen (PMB)"
 titleAr: "Polymer Modified Bitumen (PMB)"
 description: "High-performance bitumen modified with SBS polymer for enhanced rutting resistance, fatigue life, and elasticity. Specified for heavy-duty pavements."
 descriptionAr: "بيتومين عالي الأداء معدل بالبوليمر SBS لتحسين مقاومة التخدد والإجهاد والمرونة. يُحدد للأرصفة عالية التحمل."
-category: "Modified Bitumen"
-categoryAr: "بيتومين معدل"
+category: "modified-bitumen"
 order: 3
 ---
 

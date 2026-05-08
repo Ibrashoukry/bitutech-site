@@ -5,34 +5,35 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import WhatsAppButton from '../../components/WhatsAppButton.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import ProductCard from '../../components/ProductCard.astro';
 import { t, localePath } from '../../i18n/ui';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
-  return products.map((product) => ({
-    params: { slug: product.id },
-    props: { product },
-  }));
+  const categoryIds = new Set((await getCollection('categories')).map((c) => c.id));
+  return products
+    .filter((p) => categoryIds.has(p.data.category))
+    .map((product) => ({
+      params: { slug: product.id },
+      props: { product },
+    }));
 }
 
 const { product } = Astro.props;
 const { Content } = await render(product);
 const lang = 'en' as const;
 
-const allProducts = await getCollection('products');
-const sameCategory = allProducts
-  .filter((p) => p.id !== product.id && p.data.category === product.data.category)
-  .slice(0, 3);
-const fallback = allProducts.filter((p) => p.id !== product.id).slice(0, 3);
-const related = sameCategory.length > 0 ? sameCategory : fallback;
+const pdfHref = product.data.pdfEn;
+
+const allCategories = await getCollection('categories');
+const categoryRecord = allCategories.find((c) => c.id === product.data.category);
+const categoryLabel = categoryRecord?.data.title ?? product.data.category;
 
 const productSchema = {
   '@context': 'https://schema.org',
   '@type': 'Product',
   name: product.data.title,
   description: product.data.description,
-  category: product.data.category,
+  category: categoryLabel,
   brand: {
     '@type': 'Brand',
     name: 'Bitu-Tech',
@@ -59,7 +60,7 @@ const productSchema = {
   <main id="main-content">
     <PageHeader
       title={product.data.title}
-      eyebrow={product.data.category}
+      eyebrow={categoryLabel}
       lang={lang}
       breadcrumbs={[
         { label: t(lang, 'breadcrumb.home'), href: localePath(lang, '/') },
@@ -69,64 +70,41 @@ const productSchema = {
     />
 
     <section class="bg-white py-16 sm:py-20">
-      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
-        <article class="prose-bitutech lg:col-span-8">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        {product.data.image && (
+          <img
+            src={product.data.image}
+            alt={product.data.title}
+            class="mb-10 w-full rounded-2xl object-cover shadow-md"
+            loading="lazy"
+            decoding="async"
+          />
+        )}
+
+        <article class="prose-bitutech">
           <p class="text-lg font-medium leading-relaxed text-brand-charcoal">
             {product.data.description}
           </p>
           <Content />
         </article>
 
-        <aside class="lg:col-span-4">
-          <div class="sticky top-24 rounded-xl border border-brand-silver/40 bg-brand-offwhite p-6">
-            <h2 class="font-display text-xl font-bold uppercase tracking-wide text-brand-navy">
-              Need this product?
-            </h2>
-            <p class="mt-3 text-sm text-brand-charcoal/80">
-              Send us your project details and required volume — our team will reply with a supply schedule within one business day.
-            </p>
-            <div class="mt-5 flex flex-col gap-3">
-              <a
-                href={localePath(lang, '/contact')}
-                class="inline-flex items-center justify-center rounded-md bg-brand-navy px-5 py-2.5 font-bold uppercase tracking-wide text-white transition hover:bg-blue-900"
-              >
-                {t(lang, 'cta.contact')}
-              </a>
-              <a
-                href="https://wa.me/201001015365"
-                target="_blank"
-                rel="noopener"
-                class="inline-flex items-center justify-center rounded-md border-2 border-brand-navy px-5 py-2.5 font-bold uppercase tracking-wide text-brand-navy transition hover:bg-brand-navy hover:text-white"
-              >
-                {t(lang, 'cta.whatsapp')}
-              </a>
-            </div>
+        {pdfHref && (
+          <div class="mt-12 border-t border-brand-silver/40 pt-8">
+            <a
+              href={pdfHref}
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-3 rounded-md bg-brand-navy px-6 py-3 font-bold uppercase tracking-wide text-white transition hover:bg-blue-900"
+            >
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              {t(lang, 'products.downloadPdf')}
+            </a>
           </div>
-        </aside>
+        )}
       </div>
     </section>
-
-    {related.length > 0 && (
-      <section class="bg-brand-offwhite py-16 sm:py-20">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 class="font-display text-2xl font-extrabold uppercase tracking-tight text-brand-navy sm:text-3xl">
-            {t(lang, 'products.related')}
-          </h2>
-          <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((p) => (
-              <ProductCard
-                title={p.data.title}
-                description={p.data.description}
-                slug={p.id}
-                image={p.data.image}
-                category={p.data.category}
-                lang={lang}
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-    )}
   </main>
 
   <Footer lang={lang} />

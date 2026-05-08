@@ -1,19 +1,15 @@
 ---
 import { t, localePath, type Lang } from '../i18n/ui';
 import companyData from '../content/pages/company.json';
+import contactData from '../content/pages/contact.json';
 
 export interface Props {
   lang: Lang;
 }
 
 const { lang } = Astro.props;
-const company = companyData as {
-  name: string;
-  phone: string;
-  email: string;
-  address: string;
-  addressAr: string;
-};
+const company = companyData as { name: string };
+const info = contactData.info;
 
 const year = new Date().getFullYear();
 
@@ -25,9 +21,9 @@ const quickLinks: { key: Parameters<typeof t>[1]; href: string }[] = [
   { key: 'nav.contact', href: localePath(lang, '/contact') },
 ];
 
-const address = lang === 'ar' ? company.addressAr : company.address;
-const tel = company.phone.replace(/[^0-9+]/g, '');
-const waNumber = '201001015365';
+const address = lang === 'ar' ? info.addressAr : info.address;
+const tel = info.phone.replace(/[^0-9+]/g, '');
+const waNumber = info.whatsappNumber;
 ---
 
 <footer class="bg-brand-navy text-white/80">
@@ -66,15 +62,15 @@ const waNumber = '201001015365';
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.382a1 1 0 01.894.553l1.382 2.764a1 1 0 01-.196 1.18l-1.586 1.586a16 16 0 006.586 6.586l1.586-1.586a1 1 0 011.18-.196l2.764 1.382a1 1 0 01.553.894V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
           </svg>
           <a href={`tel:${tel}`} class="hover:text-white transition" dir="ltr">
-            {company.phone}
+            {info.phone}
           </a>
         </li>
         <li class="flex items-start gap-2">
           <svg class="mt-0.5 h-4 w-4 flex-shrink-0 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
-          <a href={`mailto:${company.email}`} class="hover:text-white transition" dir="ltr">
-            {company.email}
+          <a href={`mailto:${info.email}`} class="hover:text-white transition" dir="ltr">
+            {info.email}
           </a>
         </li>
         <li class="flex items-start gap-2">

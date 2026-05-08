@@ -1,6 +1,16 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+const categories = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/categories' }),
+  schema: z.object({
+    title: z.string(),
+    titleAr: z.string(),
+    icon: z.string().default('cube'),
+    order: z.number().default(0),
+  }),
+});
+
 const products = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
   schema: z.object({
@@ -9,8 +19,9 @@ const products = defineCollection({
     description: z.string(),
     descriptionAr: z.string(),
     category: z.string(),
-    categoryAr: z.string(),
     image: z.string().optional(),
+    pdfEn: z.string().optional(),
+    pdfAr: z.string().optional(),
     order: z.number().default(0),
   }),
 });
@@ -29,4 +40,4 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { products, projects };
+export const collections = { categories, products, projects };

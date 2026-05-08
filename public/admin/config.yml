@@ -24,6 +24,39 @@ media_folder: public/images/uploads
 public_folder: /images/uploads
 
 collections:
+  - name: categories
+    label: Categories
+    label_singular: Category
+    folder: src/content/categories
+    extension: json
+    format: json
+    create: true
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    sortable_fields: [order, title]
+    identifier_field: title
+    fields:
+      - { name: title, label: 'Name (EN)', widget: string, hint: 'Examples: Paving Bitumen, Modified Bitumen, Industrial / Waterproofing, Liquid Bitumen.' }
+      - { name: titleAr, label: 'Name (AR)', widget: string }
+      - name: icon
+        label: Icon
+        widget: select
+        options:
+          - { label: 'Road', value: 'road' }
+          - { label: 'Drop / liquid', value: 'drop' }
+          - { label: 'Layers', value: 'layers' }
+          - { label: 'Factory', value: 'factory' }
+          - { label: 'Cube / package', value: 'cube' }
+          - { label: 'Truck', value: 'truck' }
+          - { label: 'Shield', value: 'shield' }
+          - { label: 'Cog / gear', value: 'cog' }
+          - { label: 'Globe', value: 'globe' }
+          - { label: 'Star', value: 'star' }
+          - { label: 'Award', value: 'award' }
+          - { label: 'Flag', value: 'flag' }
+        default: 'cube'
+      - { name: order, label: 'Sort order', widget: number, default: 0, value_type: int, hint: 'Lower numbers appear first.' }
+
   - name: products
     label: Products
     label_singular: Product
@@ -32,16 +65,27 @@ collections:
     format: frontmatter
     create: true
     slug: '{{slug}}'
-    summary: '{{title}} — {{category}}'
+    summary: '{{title}}'
     sortable_fields: [order, title]
+    view_groups:
+      - label: 'By category'
+        field: category
     fields:
       - { name: title, label: 'Title (EN)', widget: string }
       - { name: titleAr, label: 'Title (AR)', widget: string, hint: 'For Bitu-Tech, product names stay in English even on the Arabic site — paste the same English title.' }
       - { name: description, label: 'Short description (EN)', widget: text }
       - { name: descriptionAr, label: 'Short description (AR)', widget: text }
-      - { name: category, label: 'Category (EN)', widget: string, hint: 'Use the same exact text for products in the same category — products group by this field on the listing page. Examples: Paving Bitumen, Modified Bitumen, Industrial Bitumen, Bitumen Emulsion, Cutback Bitumen.' }
-      - { name: categoryAr, label: 'Category (AR)', widget: string, hint: 'الفئة بالعربية — استخدم نفس النص لجميع المنتجات في نفس الفئة. مثال: بيتومين الرصف، بيتومين معدّل، بيتومين صناعي، مستحلب بيتوميني، البيتومين المخفف.' }
+      - name: category
+        label: Category
+        widget: relation
+        collection: categories
+        search_fields: [title, titleAr]
+        value_field: '{{slug}}'
+        display_fields: [title]
+        hint: 'Pick from the existing Categories. To add a new one, go to the Categories collection in the sidebar first.'
       - { name: image, label: 'Image', widget: image, required: false, hint: 'Optional. Uploads go to /images/uploads/.' }
+      - { name: pdfEn, label: 'Datasheet PDF (EN)', widget: file, required: false, hint: 'Optional. PDF download shown on the English product page.' }
+      - { name: pdfAr, label: 'Datasheet PDF (AR)', widget: file, required: false, hint: 'Optional. PDF download shown on the Arabic product page. If left blank, the Arabic page falls back to the English PDF.' }
       - { name: order, label: 'Sort order', widget: number, default: 0, value_type: int, hint: 'Lower numbers appear first within their category and on the homepage.' }
       - { name: body, label: 'Long description (Markdown, EN)', widget: markdown }
 
@@ -69,21 +113,64 @@ collections:
   - name: pages
     label: Pages
     files:
-      - name: company
-        label: Company Info
-        file: src/content/pages/company.json
+      - name: contact
+        label: Contact Page
+        file: src/content/pages/contact.json
         format: json
         fields:
-          - { name: name, label: 'Brand name', widget: string }
-          - { name: tagline, label: 'Tagline (EN)', widget: string }
-          - { name: taglineAr, label: 'Tagline (AR)', widget: string }
-          - { name: about, label: 'About paragraph (EN)', widget: text }
-          - { name: aboutAr, label: 'About paragraph (AR)', widget: text }
-          - { name: phone, label: 'Phone', widget: string }
-          - { name: email, label: 'Email', widget: string }
-          - { name: address, label: 'Address (EN)', widget: string }
-          - { name: addressAr, label: 'Address (AR)', widget: string }
-          - { name: mapQuery, label: 'Map address / location', widget: string, required: false, hint: 'Paste an address or place name (e.g. "Cairo, Egypt" or "123 Tahrir Square, Cairo"). The contact page renders an embedded Google Map for this location. Leave blank to hide the map.' }
+          - { name: lead, label: 'Page intro / lead (EN)', widget: text, hint: 'Centered text under the page title.' }
+          - { name: leadAr, label: 'Page intro / lead (AR)', widget: text }
+
+          - label: 'Form section'
+            name: form
+            widget: object
+            fields:
+              - { name: title, label: 'Form heading (EN)', widget: string }
+              - { name: titleAr, label: 'Form heading (AR)', widget: string }
+              - { name: submitText, label: 'Submit button label (EN)', widget: string }
+              - { name: submitTextAr, label: 'Submit button label (AR)', widget: string }
+              - { name: whatsappNote, label: 'Helper text under submit button (EN)', widget: string, hint: 'Tells the visitor that the form will open WhatsApp.' }
+              - { name: whatsappNoteAr, label: 'Helper text under submit button (AR)', widget: string }
+              - { name: whatsappGreeting, label: 'WhatsApp message intro line (EN)', widget: string, hint: 'Becomes the first line of the WhatsApp message you receive — e.g. "New enquiry from the website".' }
+              - { name: whatsappGreetingAr, label: 'WhatsApp message intro line (AR)', widget: string }
+              - { name: fieldName, label: 'Name field label (EN)', widget: string }
+              - { name: fieldNameAr, label: 'Name field label (AR)', widget: string }
+              - { name: fieldNamePlaceholder, label: 'Name placeholder (EN)', widget: string, required: false, hint: 'Optional. Greyed-out hint text inside the input.' }
+              - { name: fieldNamePlaceholderAr, label: 'Name placeholder (AR)', widget: string, required: false }
+              - { name: fieldPhone, label: 'Phone field label (EN)', widget: string }
+              - { name: fieldPhoneAr, label: 'Phone field label (AR)', widget: string }
+              - { name: fieldPhonePlaceholder, label: 'Phone placeholder (EN)', widget: string, required: false }
+              - { name: fieldPhonePlaceholderAr, label: 'Phone placeholder (AR)', widget: string, required: false }
+              - { name: fieldEmail, label: 'Email field label (EN)', widget: string }
+              - { name: fieldEmailAr, label: 'Email field label (AR)', widget: string }
+              - { name: fieldEmailPlaceholder, label: 'Email placeholder (EN)', widget: string, required: false }
+              - { name: fieldEmailPlaceholderAr, label: 'Email placeholder (AR)', widget: string, required: false }
+              - { name: fieldMessage, label: 'Message field label (EN)', widget: string }
+              - { name: fieldMessageAr, label: 'Message field label (AR)', widget: string }
+              - { name: fieldMessagePlaceholder, label: 'Message placeholder (EN)', widget: text, required: false }
+              - { name: fieldMessagePlaceholderAr, label: 'Message placeholder (AR)', widget: text, required: false }
+
+          - label: 'Contact info card'
+            name: info
+            widget: object
+            fields:
+              - { name: title, label: 'Section heading (EN)', widget: string, hint: 'e.g. "Reach Us Directly"' }
+              - { name: titleAr, label: 'Section heading (AR)', widget: string }
+              - { name: phoneLabel, label: 'Phone label (EN)', widget: string }
+              - { name: phoneLabelAr, label: 'Phone label (AR)', widget: string }
+              - { name: phone, label: 'Phone number', widget: string, hint: 'Display format with dashes/spaces is fine (e.g. 0100-101-5365). Tap-to-call automatically strips non-digits.' }
+              - { name: emailLabel, label: 'Email label (EN)', widget: string }
+              - { name: emailLabelAr, label: 'Email label (AR)', widget: string }
+              - { name: email, label: 'Email address', widget: string }
+              - { name: whatsappLabel, label: 'WhatsApp label (EN)', widget: string }
+              - { name: whatsappLabelAr, label: 'WhatsApp label (AR)', widget: string }
+              - { name: whatsappNumber, label: 'WhatsApp number (digits only, with country code)', widget: string, pattern: ['^[0-9]+$', 'Digits only — no +, spaces, or dashes. Include the country code, e.g. 201001015365 for Egypt.'] }
+              - { name: whatsappDisplay, label: 'WhatsApp display number', widget: string, hint: 'Pretty-printed for the page (e.g. "+20 100 101 5365"). For display only.' }
+              - { name: addressLabel, label: 'Address label (EN)', widget: string }
+              - { name: addressLabelAr, label: 'Address label (AR)', widget: string }
+              - { name: address, label: 'Address (EN)', widget: string }
+              - { name: addressAr, label: 'Address (AR)', widget: string }
+              - { name: mapQuery, label: 'Map address / location', widget: string, required: false, hint: 'Paste an address or place name (e.g. "Cairo, Egypt"). The contact page renders an embedded Google Map for this location. Leave blank to hide the map.' }
 
       - name: home
         label: Home Page
@@ -100,8 +187,7 @@ collections:
               - { name: titleAr, label: 'Title (AR)', widget: string }
               - { name: subtitle, label: 'Subtitle (EN)', widget: text }
               - { name: subtitleAr, label: 'Subtitle (AR)', widget: text }
-              - { name: image, label: 'Image', widget: image, required: false, hint: 'Optional. Used if no video URL is set.' }
-              - { name: videoUrl, label: 'YouTube video URL', widget: string, required: false, hint: 'Optional. Paste any YouTube link (youtube.com or youtu.be). If set, plays instead of the image.' }
+              - { name: image, label: 'Hero background image', widget: image, required: false, hint: 'Optional. Leave blank to use the default hero photo at /images/hero-image.jpeg.' }
 
           - label: 'About snippet'
             name: aboutSnippet

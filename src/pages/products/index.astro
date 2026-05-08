@@ -11,34 +11,18 @@ import { t, localePath } from '../../i18n/ui';
 const lang = 'en' as const;
 
 const allProducts = await getCollection('products');
+const allCategories = await getCollection('categories');
 
-type Product = (typeof allProducts)[number];
-type Category = { name: string; minOrder: number; products: Product[] };
-
-const categoryMap = new Map<string, Category>();
-for (const product of allProducts) {
-  const key = product.data.category;
-  const existing = categoryMap.get(key);
-  if (existing) {
-    existing.products.push(product);
-    if (product.data.order < existing.minOrder) {
-      existing.minOrder = product.data.order;
-    }
-  } else {
-    categoryMap.set(key, {
-      name: product.data.category,
-      minOrder: product.data.order,
-      products: [product],
-    });
-  }
-}
-
-const categories = [...categoryMap.values()]
+const categories = [...allCategories]
+  .sort((a, b) => a.data.order - b.data.order)
   .map((cat) => ({
-    ...cat,
-    products: [...cat.products].sort((a, b) => a.data.order - b.data.order),
+    id: cat.id,
+    name: cat.data.title,
+    products: allProducts
+      .filter((p) => p.data.category === cat.id)
+      .sort((a, b) => a.data.order - b.data.order),
   }))
-  .sort((a, b) => a.minOrder - b.minOrder);
+  .filter((c) => c.products.length > 0);
 ---
 
 <Base
@@ -66,10 +50,10 @@ const categories = [...categoryMap.values()]
 
         {categories.length > 0 && (
           <nav class="mt-10 flex flex-wrap justify-center gap-2" aria-label="Product categories">
-            {categories.map((cat) => (
+            {categories.map((cat, idx) => (
               <a
-                href={`#cat-${encodeURIComponent(cat.name.toLowerCase().replace(/\s+/g, '-'))}`}
-                class="rounded-full border border-brand-silver/50 bg-brand-offwhite px-4 py-1.5 text-sm font-semibold text-brand-navy transition hover:border-brand-blue hover:bg-white"
+                href={`#cat-${idx}`}
+                class="rounded-full border border-brand-silver/50 bg-brand-offwhite px-4 py-1.5 text-sm font-semibold text-brand-navy transition hover:border-brand-navy hover:bg-white"
               >
                 {cat.name}
               </a>
@@ -79,48 +63,42 @@ const categories = [...categoryMap.values()]
       </div>
     </section>
 
-    {categories.map((cat, idx) => {
-      const id = `cat-${cat.name.toLowerCase().replace(/\s+/g, '-')}`;
-      return (
-        <section
-          id={id}
-          class:list={[
-            'py-16 sm:py-20',
-            idx % 2 === 0 ? 'bg-brand-offwhite' : 'bg-white',
-          ]}
-        >
-          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="mb-10 flex items-end justify-between gap-4 border-b border-brand-silver/40 pb-4">
-              <div>
-                <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand-blue">
-                  Category
-                </p>
-                <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-tight text-brand-navy sm:text-4xl">
-                  {cat.name}
-                </h2>
-              </div>
-              <span class="hidden text-sm font-semibold text-brand-charcoal/60 sm:block">
-                {cat.products.length} {cat.products.length === 1 ? 'product' : 'products'}
-              </span>
+    {categories.map((cat, idx) => (
+      <section
+        id={`cat-${idx}`}
+        class:list={[
+          'py-16 sm:py-20',
+          idx % 2 === 0 ? 'bg-brand-offwhite' : 'bg-white',
+        ]}
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-10 flex items-end justify-between gap-4 border-b border-brand-silver/40 pb-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-blue">Category</p>
+              <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-tight text-brand-navy sm:text-4xl">
+                {cat.name}
+              </h2>
             </div>
-
-            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {cat.products.map((product) => (
-                <ProductCard
-                  title={product.data.title}
-                  description={product.data.description}
-                  slug={product.id}
-                  image={product.data.image}
-                  category={product.data.category}
-                  lang={lang}
-                />
-              ))}
-            </div>
+            <span class="hidden text-sm font-semibold text-brand-charcoal/60 sm:block">
+              {cat.products.length} {cat.products.length === 1 ? 'product' : 'products'}
+            </span>
           </div>
-        </section>
-      );
-    })}
 
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {cat.products.map((product) => (
+              <ProductCard
+                title={product.data.title}
+                description={product.data.description}
+                slug={product.id}
+                image={product.data.image}
+                category={cat.name}
+                lang={lang}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+    ))}
   </main>
 
   <Footer lang={lang} />

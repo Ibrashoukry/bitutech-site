@@ -11,34 +11,18 @@ import { t, localePath } from '../../../i18n/ui';
 const lang = 'ar' as const;
 
 const allProducts = await getCollection('products');
+const allCategories = await getCollection('categories');
 
-type Product = (typeof allProducts)[number];
-type Category = { name: string; minOrder: number; products: Product[] };
-
-const categoryMap = new Map<string, Category>();
-for (const product of allProducts) {
-  const key = product.data.categoryAr;
-  const existing = categoryMap.get(key);
-  if (existing) {
-    existing.products.push(product);
-    if (product.data.order < existing.minOrder) {
-      existing.minOrder = product.data.order;
-    }
-  } else {
-    categoryMap.set(key, {
-      name: product.data.categoryAr,
-      minOrder: product.data.order,
-      products: [product],
-    });
-  }
-}
-
-const categories = [...categoryMap.values()]
+const categories = [...allCategories]
+  .sort((a, b) => a.data.order - b.data.order)
   .map((cat) => ({
-    ...cat,
-    products: [...cat.products].sort((a, b) => a.data.order - b.data.order),
+    id: cat.id,
+    name: cat.data.titleAr,
+    products: allProducts
+      .filter((p) => p.data.category === cat.id)
+      .sort((a, b) => a.data.order - b.data.order),
   }))
-  .sort((a, b) => a.minOrder - b.minOrder);
+  .filter((c) => c.products.length > 0);
 ---
 
 <Base
@@ -90,7 +74,7 @@ const categories = [...categoryMap.values()]
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div class="mb-10 flex items-end justify-between gap-4 border-b border-brand-silver/40 pb-4">
             <div>
-              <p class="text-xs font-bold text-brand-navy">الفئة</p>
+              <p class="text-xs font-bold text-brand-blue">الفئة</p>
               <h2 class="mt-1 font-display text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl">
                 {cat.name}
               </h2>
@@ -107,7 +91,7 @@ const categories = [...categoryMap.values()]
                 description={product.data.descriptionAr}
                 slug={product.id}
                 image={product.data.image}
-                category={product.data.categoryAr}
+                category={cat.name}
                 lang={lang}
               />
             ))}

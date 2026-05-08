@@ -4,9 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import WhatsAppButton from '../../components/WhatsAppButton.astro';
-import ProductCard from '../../components/ProductCard.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import MediaSlot from '../../components/MediaSlot.astro';
+import FeatureIcon from '../../components/FeatureIcon.astro';
 import { t, localePath, bi } from '../../i18n/ui';
 import companyData from '../../content/pages/company.json';
 import homeData from '../../content/pages/home.json';
@@ -16,9 +16,21 @@ const lang = 'ar' as const;
 const company = companyData as { name: string; taglineAr: string; aboutAr: string };
 
 const allProducts = await getCollection('products');
-const homepageProducts = [...allProducts]
+const allCategories = await getCollection('categories');
+
+type Product = (typeof allProducts)[number];
+const categoryGroups = [...allCategories]
   .sort((a, b) => a.data.order - b.data.order)
-  .slice(0, 6);
+  .map((cat) => ({
+    id: cat.id,
+    title: cat.data.title,
+    titleAr: cat.data.titleAr,
+    icon: cat.data.icon,
+    products: allProducts
+      .filter((p) => p.data.category === cat.id)
+      .sort((a, b) => a.data.order - b.data.order) as Product[],
+  }))
+  .filter((g) => g.products.length > 0);
 
 const allProjects = await getCollection('projects');
 const featuredProjects = allProjects.filter((p) => p.data.featured);
@@ -39,23 +51,28 @@ const projectsSection = homeData.projects;
 
   <main id="main-content">
     <!-- Hero -->
-    <section class="relative overflow-hidden bg-brand-navy bg-grain text-white">
-      <div class="absolute inset-0 bg-gradient-to-br from-brand-navy via-brand-navy to-brand-navy/80"></div>
-      <div class="absolute -top-40 end-0 h-[500px] w-[500px] rounded-full bg-white/10 blur-3xl"></div>
-      <div class="absolute -bottom-40 start-0 h-[400px] w-[400px] rounded-full bg-white/5 blur-3xl"></div>
+    <section class="relative isolate overflow-hidden bg-brand-navy">
+      <img
+        src={hero.image || '/images/hero-image.jpeg'}
+        alt=""
+        class="absolute inset-0 h-full w-full object-cover"
+        loading="eager"
+        decoding="async"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-brand-navy/30 via-transparent to-transparent rtl:bg-gradient-to-l"></div>
 
-      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-12 lg:px-8 lg:py-32">
-        <div class="lg:col-span-7">
+      <div class="relative flex min-h-[80vh] items-center py-16 sm:min-h-[600px]">
+        <div class="max-w-xl rounded-e-full bg-brand-navy/75 py-10 pe-14 ps-6 text-white shadow-2xl backdrop-blur-md sm:max-w-2xl sm:py-14 sm:pe-24 sm:ps-12 lg:py-16 lg:pe-32 lg:ps-16">
           <p class="text-base font-bold text-white">
             {bi(hero, lang, 'eyebrow')}
           </p>
-          <h1 class="mt-4 font-display text-4xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+          <h1 class="mt-4 font-display text-3xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-5xl">
             {bi(hero, lang, 'title')}
           </h1>
-          <p class="mt-6 max-w-xl text-base text-white/80 sm:text-lg">
+          <p class="mt-5 text-base text-white/85 sm:text-lg">
             {bi(hero, lang, 'subtitle')}
           </p>
-          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row">
             <a
               href={localePath(lang, '/products')}
               class="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 font-bold text-brand-navy transition hover:bg-white/90"
@@ -72,22 +89,6 @@ const projectsSection = homeData.projects;
               {t(lang, 'cta.contact')}
             </a>
           </div>
-        </div>
-
-        <div class="lg:col-span-5">
-          <MediaSlot
-            image={hero.image}
-            videoUrl={hero.videoUrl}
-            alt={bi(hero, lang, 'title')}
-            class="aspect-[4/5] rounded-2xl border border-white/10 shadow-2xl"
-          >
-            <div class="flex flex-col items-center gap-3">
-              <svg class="h-20 w-20 text-white/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-              </svg>
-              <span class="text-xs font-semibold tracking-widest text-white/60">صورة رئيسية</span>
-            </div>
-          </MediaSlot>
         </div>
       </div>
     </section>
@@ -148,16 +149,31 @@ const projectsSection = homeData.projects;
           </p>
         </div>
 
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {homepageProducts.map((product) => (
-            <ProductCard
-              title={product.data.titleAr}
-              description={product.data.descriptionAr}
-              slug={product.id}
-              image={product.data.image}
-              category={product.data.categoryAr}
-              lang={lang}
-            />
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {categoryGroups.map((cat) => (
+            <div class="flex flex-col rounded-xl border border-brand-silver/40 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <div class="flex h-14 w-14 items-center justify-center rounded-lg bg-brand-navy text-white">
+                <FeatureIcon icon={cat.icon} class="h-7 w-7" />
+              </div>
+              <h3 class="mt-5 font-display text-xl font-bold tracking-wide text-brand-navy">
+                {cat.titleAr}
+              </h3>
+              <ul class="mt-4 flex-1 space-y-2 border-t border-brand-silver/30 pt-4">
+                {cat.products.map((p) => (
+                  <li>
+                    <a
+                      href={localePath(lang, `/products/${p.id}`)}
+                      class="group flex items-center justify-between gap-2 text-sm font-semibold text-brand-charcoal transition hover:text-brand-navy"
+                    >
+                      <span>{p.data.titleAr}</span>
+                      <svg class="h-3 w-3 flex-shrink-0 text-brand-silver/60 transition group-hover:text-brand-navy rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                      </svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
 

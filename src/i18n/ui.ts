@@ -64,6 +64,7 @@ export const ui = {
     'products.related': 'Related Products',
     'products.specs': 'Technical Specifications',
     'products.contactCta': 'Need this product? Contact us for a quote.',
+    'products.downloadPdf': 'Download Datasheet (PDF)',
     'projects.title': 'Projects',
     'projects.crumb': 'Projects',
     'projects.lead':
@@ -159,6 +160,7 @@ export const ui = {
     'products.related': 'منتجات ذات صلة',
     'products.specs': 'المواصفات الفنية',
     'products.contactCta': 'هل تحتاج هذا المنتج؟ تواصل معنا للحصول على عرض سعر.',
+    'products.downloadPdf': 'تحميل ورقة البيانات (PDF)',
     'projects.title': 'المشاريع',
     'projects.crumb': 'المشاريع',
     'projects.lead':
