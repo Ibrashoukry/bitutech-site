@@ -114,63 +114,27 @@ collections:
     label: Pages
     files:
       - name: contact
-        label: Contact Page
+        label: Contact Info
         file: src/content/pages/contact.json
         format: json
         fields:
-          - { name: lead, label: 'Page intro / lead (EN)', widget: text, hint: 'Centered text under the page title.' }
-          - { name: leadAr, label: 'Page intro / lead (AR)', widget: text }
+          - { name: phone, label: 'Phone number', widget: string, hint: 'Display format with dashes/spaces is fine (e.g. 0100-101-5365).' }
+          - { name: email, label: 'Email address', widget: string }
+          - { name: whatsappNumber, label: 'WhatsApp number (digits only, with country code)', widget: string, pattern: ['^[0-9]+$', 'Digits only — no +, spaces, or dashes. Include the country code, e.g. 201001015365 for Egypt.'], hint: 'This is what the form submits to and what the floating WhatsApp button links to.' }
+          - { name: whatsappDisplay, label: 'WhatsApp display number', widget: string, hint: 'Pretty-printed for the page (e.g. "+20 100 101 5365"). For display only.' }
+          - { name: address, label: 'Address (EN)', widget: string }
+          - { name: addressAr, label: 'Address (AR)', widget: string }
+          - { name: mapQuery, label: 'Map address / location', widget: string, required: false, hint: 'Paste an address or place name. The contact page renders an embedded Google Map for this location. Leave blank to hide the map.' }
 
-          - label: 'Form section'
-            name: form
-            widget: object
-            fields:
-              - { name: title, label: 'Form heading (EN)', widget: string }
-              - { name: titleAr, label: 'Form heading (AR)', widget: string }
-              - { name: submitText, label: 'Submit button label (EN)', widget: string }
-              - { name: submitTextAr, label: 'Submit button label (AR)', widget: string }
-              - { name: whatsappNote, label: 'Helper text under submit button (EN)', widget: string, hint: 'Tells the visitor that the form will open WhatsApp.' }
-              - { name: whatsappNoteAr, label: 'Helper text under submit button (AR)', widget: string }
-              - { name: whatsappGreeting, label: 'WhatsApp message intro line (EN)', widget: string, hint: 'Becomes the first line of the WhatsApp message you receive — e.g. "New enquiry from the website".' }
-              - { name: whatsappGreetingAr, label: 'WhatsApp message intro line (AR)', widget: string }
-              - { name: fieldName, label: 'Name field label (EN)', widget: string }
-              - { name: fieldNameAr, label: 'Name field label (AR)', widget: string }
-              - { name: fieldNamePlaceholder, label: 'Name placeholder (EN)', widget: string, required: false, hint: 'Optional. Greyed-out hint text inside the input.' }
-              - { name: fieldNamePlaceholderAr, label: 'Name placeholder (AR)', widget: string, required: false }
-              - { name: fieldPhone, label: 'Phone field label (EN)', widget: string }
-              - { name: fieldPhoneAr, label: 'Phone field label (AR)', widget: string }
-              - { name: fieldPhonePlaceholder, label: 'Phone placeholder (EN)', widget: string, required: false }
-              - { name: fieldPhonePlaceholderAr, label: 'Phone placeholder (AR)', widget: string, required: false }
-              - { name: fieldEmail, label: 'Email field label (EN)', widget: string }
-              - { name: fieldEmailAr, label: 'Email field label (AR)', widget: string }
-              - { name: fieldEmailPlaceholder, label: 'Email placeholder (EN)', widget: string, required: false }
-              - { name: fieldEmailPlaceholderAr, label: 'Email placeholder (AR)', widget: string, required: false }
-              - { name: fieldMessage, label: 'Message field label (EN)', widget: string }
-              - { name: fieldMessageAr, label: 'Message field label (AR)', widget: string }
-              - { name: fieldMessagePlaceholder, label: 'Message placeholder (EN)', widget: text, required: false }
-              - { name: fieldMessagePlaceholderAr, label: 'Message placeholder (AR)', widget: text, required: false }
-
-          - label: 'Contact info card'
-            name: info
-            widget: object
-            fields:
-              - { name: title, label: 'Section heading (EN)', widget: string, hint: 'e.g. "Reach Us Directly"' }
-              - { name: titleAr, label: 'Section heading (AR)', widget: string }
-              - { name: phoneLabel, label: 'Phone label (EN)', widget: string }
-              - { name: phoneLabelAr, label: 'Phone label (AR)', widget: string }
-              - { name: phone, label: 'Phone number', widget: string, hint: 'Display format with dashes/spaces is fine (e.g. 0100-101-5365). Tap-to-call automatically strips non-digits.' }
-              - { name: emailLabel, label: 'Email label (EN)', widget: string }
-              - { name: emailLabelAr, label: 'Email label (AR)', widget: string }
-              - { name: email, label: 'Email address', widget: string }
-              - { name: whatsappLabel, label: 'WhatsApp label (EN)', widget: string }
-              - { name: whatsappLabelAr, label: 'WhatsApp label (AR)', widget: string }
-              - { name: whatsappNumber, label: 'WhatsApp number (digits only, with country code)', widget: string, pattern: ['^[0-9]+$', 'Digits only — no +, spaces, or dashes. Include the country code, e.g. 201001015365 for Egypt.'] }
-              - { name: whatsappDisplay, label: 'WhatsApp display number', widget: string, hint: 'Pretty-printed for the page (e.g. "+20 100 101 5365"). For display only.' }
-              - { name: addressLabel, label: 'Address label (EN)', widget: string }
-              - { name: addressLabelAr, label: 'Address label (AR)', widget: string }
-              - { name: address, label: 'Address (EN)', widget: string }
-              - { name: addressAr, label: 'Address (AR)', widget: string }
-              - { name: mapQuery, label: 'Map address / location', widget: string, required: false, hint: 'Paste an address or place name (e.g. "Cairo, Egypt"). The contact page renders an embedded Google Map for this location. Leave blank to hide the map.' }
+      - name: footer
+        label: Footer
+        file: src/content/pages/footer.json
+        format: json
+        fields:
+          - { name: tagline, label: 'Tagline (EN)', widget: text, hint: 'Short paragraph next to the logo in the footer.' }
+          - { name: taglineAr, label: 'Tagline (AR)', widget: text }
+          - { name: facebookUrl, label: 'Facebook URL', widget: string, required: false, hint: 'Full link to your Facebook page. Leave blank to hide the Facebook icon.' }
+          - { name: linkedinUrl, label: 'LinkedIn URL', widget: string, required: false, hint: 'Full link to your LinkedIn page. Leave blank to hide the LinkedIn icon.' }
 
       - name: home
         label: Home Page
