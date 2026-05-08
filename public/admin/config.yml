@@ -68,8 +68,8 @@ collections:
     summary: '{{title}}'
     sortable_fields: [order, title]
     view_groups:
-      - label: 'By category'
-        field: category
+      - { name: by-category, label: 'By category', field: category }
+    default_view_groups: [by-category]
     fields:
       - { name: title, label: 'Title (EN)', widget: string }
       - { name: titleAr, label: 'Title (AR)', widget: string, hint: 'For Bitu-Tech, product names stay in English even on the Arabic site — paste the same English title.' }
@@ -134,6 +134,7 @@ collections:
           - { name: tagline, label: 'Tagline (EN)', widget: text, hint: 'Short paragraph next to the logo in the footer.' }
           - { name: taglineAr, label: 'Tagline (AR)', widget: text }
           - { name: facebookUrl, label: 'Facebook URL', widget: string, required: false, hint: 'Full link to your Facebook page. Leave blank to hide the Facebook icon.' }
+          - { name: instagramUrl, label: 'Instagram URL', widget: string, required: false, hint: 'Full link to your Instagram profile. Leave blank to hide the Instagram icon.' }
           - { name: linkedinUrl, label: 'LinkedIn URL', widget: string, required: false, hint: 'Full link to your LinkedIn page. Leave blank to hide the LinkedIn icon.' }
 
       - name: home
