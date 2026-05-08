@@ -1,0 +1,109 @@
+---
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description: string;
+  lang?: 'en' | 'ar';
+  schema?: Record<string, unknown> | Record<string, unknown>[];
+  ogImage?: string;
+}
+
+const {
+  title,
+  description,
+  lang = 'en',
+  schema,
+  ogImage = '/images/logo.png',
+} = Astro.props;
+
+const dir = lang === 'ar' ? 'rtl' : 'ltr';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://www.bitu-tech.com';
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Bitu-Tech',
+  url: 'https://www.bitu-tech.com',
+  logo: `${siteUrl}/images/logo.png`,
+  telephone: '+201001015365',
+  email: 'info@alsherouk.com',
+  address: {
+    '@type': 'PostalAddress',
+    addressCountry: 'EG',
+    addressLocality: 'Cairo',
+  },
+  description:
+    'Egyptian asphalt and bitumen solutions provider for road construction, infrastructure development, and waterproofing projects.',
+  areaServed: 'EG',
+  sameAs: [],
+};
+
+const extraSchemas = schema
+  ? Array.isArray(schema)
+    ? schema
+    : [schema]
+  : [];
+---
+
+<!doctype html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bitu-Tech" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={new URL(ogImage, siteUrl).toString()} />
+    <meta property="og:locale" content={lang === 'ar' ? 'ar_EG' : 'en_US'} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL(ogImage, siteUrl).toString()} />
+
+    <link rel="alternate" hreflang="en" href={`${siteUrl}${Astro.url.pathname.replace(/^\/ar(\/|$)/, '/')}`} />
+    <link
+      rel="alternate"
+      hreflang="ar"
+      href={`${siteUrl}${
+        Astro.url.pathname.startsWith('/ar')
+          ? Astro.url.pathname
+          : '/ar' + (Astro.url.pathname === '/' ? '/' : Astro.url.pathname)
+      }`}
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    />
+
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} is:inline />
+    {extraSchemas.map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} is:inline />
+    ))}
+  </head>
+  <body class="min-h-screen bg-white text-brand-dark antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:rounded focus:bg-brand-navy focus:px-4 focus:py-2 focus:text-white focus:outline-2 focus:outline-white"
+    >
+      Skip to content
+    </a>
+    <slot />
+  </body>
+</html>

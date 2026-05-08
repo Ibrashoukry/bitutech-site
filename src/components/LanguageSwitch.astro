@@ -1,0 +1,38 @@
+---
+import { altLocalePath, t, type Lang } from '../i18n/ui';
+
+export interface Props {
+  lang: Lang;
+  variant?: 'header' | 'footer';
+}
+
+const { lang, variant = 'header' } = Astro.props;
+const href = altLocalePath(lang, Astro.url.pathname);
+const label = t(lang, 'lang.switch');
+const aria = t(lang, 'lang.switchAria');
+
+const baseClasses =
+  variant === 'header'
+    ? 'inline-flex items-center gap-1.5 rounded-full border border-brand-navy/30 px-3 py-1.5 text-sm font-semibold text-brand-navy transition hover:border-brand-navy hover:bg-brand-navy/10'
+    : 'inline-flex items-center gap-1.5 text-sm text-white/70 hover:text-white transition';
+---
+
+<a href={href} aria-label={aria} class={baseClasses} hreflang={lang === 'en' ? 'ar' : 'en'}>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    class="h-4 w-4"
+    aria-hidden="true"
+  >
+    <circle cx="12" cy="12" r="9"></circle>
+    <path d="M3 12h18"></path>
+    <path d="M12 3a14 14 0 0 1 0 18"></path>
+    <path d="M12 3a14 14 0 0 0 0 18"></path>
+  </svg>
+  <span>{label}</span>
+</a>

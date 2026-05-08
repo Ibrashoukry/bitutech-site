@@ -1,0 +1,53 @@
+{
+  "story": {
+    "eyebrow": "Our Story",
+    "eyebrowAr": "قصتنا",
+    "title": "Built for Egypt's roads.",
+    "titleAr": "مصنوعون لطرق مصر.",
+    "body1": "Bitu-Tech is a leading Egyptian company specializing in asphalt and bitumen solutions for road construction, infrastructure development, and waterproofing projects. With years of experience serving both government and private sector clients, we deliver high-quality products backed by technical expertise and reliable nationwide logistics.",
+    "body1Ar": "Bitu-Tech هي شركة مصرية رائدة متخصصة في حلول الأسفلت والبيتومين لبناء الطرق وتطوير البنية التحتية ومشاريع العزل المائي. مع سنوات من الخبرة في خدمة العملاء من القطاعين الحكومي والخاص، نقدم منتجات عالية الجودة مدعومة بالخبرة الفنية والخدمات اللوجستية الموثوقة على مستوى الجمهورية.",
+    "body2": "Our depots and tanker fleet move bitumen from refinery to project site every day, supporting paving contractors on highway expansions, airport resurfacing programs, and urban infrastructure across the country. Quality control is the discipline that holds it all together: every batch tested, every load documented, every spec confirmed before it leaves our gates.",
+    "body2Ar": "تتحرك مستودعاتنا وأسطول الصهاريج لدينا يومياً لنقل البيتومين من المصفاة إلى موقع المشروع، مما يدعم مقاولي الرصف في توسعات الطرق السريعة وبرامج إعادة رصف المطارات والبنية التحتية الحضرية في جميع أنحاء البلاد. ضبط الجودة هو الانضباط الذي يربط كل ذلك معاً: كل دفعة مختبرة، كل حمولة موثقة، كل مواصفة مؤكدة قبل خروجها من بواباتنا.",
+    "body3": "What sets Bitu-Tech apart is the combination of reliable supply and applied technical depth. Our engineers work alongside customer crews on grade selection, mix design, and laydown technique — because a truckload of binder is only as good as the pavement it ends up in.",
+    "body3Ar": "ما يميز Bitu-Tech هو الجمع بين موثوقية التوريد والعمق التقني التطبيقي. يعمل مهندسونا جنباً إلى جنب مع طواقم العملاء على اختيار الدرجة وتصميم الخلطة وتقنية الرصف — لأن حمولة الرابط جيدة فقط بقدر جودة الرصف الذي تنتهي إليه.",
+    "image": "",
+    "videoUrl": ""
+  },
+  "why": {
+    "title": "Why Choose Bitu-Tech",
+    "titleAr": "لماذا تختار Bitu-Tech",
+    "lead": "A combination of technical depth, supply reliability, and nationwide reach that infrastructure projects depend on.",
+    "leadAr": "مزيج من العمق التقني وموثوقية التوريد والتغطية على مستوى الجمهورية تعتمد عليه مشاريع البنية التحتية.",
+    "videoUrl": ""
+  },
+  "features": [
+    {
+      "icon": "shield",
+      "title": "Quality Assurance",
+      "titleAr": "ضمان الجودة",
+      "body": "Every batch is tested against penetration, softening point, and viscosity specs before it leaves the depot.",
+      "bodyAr": "يتم اختبار كل دفعة وفق مواصفات الاختراق ونقطة اللين واللزوجة قبل خروجها من المستودع."
+    },
+    {
+      "icon": "cog",
+      "title": "Technical Expertise",
+      "titleAr": "الخبرة الفنية",
+      "body": "Our engineers advise on grade selection, mix design, and application technique for each site condition.",
+      "bodyAr": "يقدم مهندسونا الاستشارة في اختيار الدرجة وتصميم الخلطة وتقنية التطبيق وفق ظروف كل موقع."
+    },
+    {
+      "icon": "globe",
+      "title": "Nationwide Coverage",
+      "titleAr": "تغطية على مستوى الجمهورية",
+      "body": "Logistics network reaching every governorate in Egypt — from the Delta to Upper Egypt and the Red Sea coast.",
+      "bodyAr": "شبكة لوجستية تصل إلى كل محافظات مصر — من الدلتا إلى الصعيد وساحل البحر الأحمر."
+    },
+    {
+      "icon": "truck",
+      "title": "Reliable Delivery",
+      "titleAr": "توريد موثوق",
+      "body": "Heated tankers and on-time scheduling keep your paving crews productive and project timelines intact.",
+      "bodyAr": "صهاريج مسخّنة وجدولة في الموعد تحافظ على إنتاجية فرق الرصف وعلى مواعيد المشروع."
+    }
+  ]
+}

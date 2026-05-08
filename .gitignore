@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Environment / secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local Claude Code settings
+.claude/
+
+# FTP deploy action's sync-state file (regenerated each run)
+.ftp-deploy-sync-state.json
+
+# Test coverage (none yet, but in case)
+coverage/
+.nyc_output/
+
+# NOTE: Do NOT ignore .github/ — the deploy workflow at .github/workflows/deploy.yml
+# must be committed for GitHub Actions to run it.

@@ -1,0 +1,191 @@
+# Decap CMS configuration for Bitu-Tech
+# Docs: https://decapcms.org/docs/
+
+backend:
+  name: github
+  repo: OWNER/bitutech-site   # TODO: replace OWNER with the real GitHub owner before publishing
+  branch: main
+
+# When the CMS is loaded from localhost, talk to a local proxy that reads/writes
+# files directly on disk — no GitHub auth needed during development.
+# Has no effect on the production site.
+local_backend: true
+  # GitHub backend requires an OAuth provider to log editors in. Pick ONE:
+  #   1. Self-host a tiny OAuth proxy (Cloudflare Worker, Netlify Function, Vercel Edge)
+  #      and set `base_url` + `auth_endpoint` here. See:
+  #      https://decapcms.org/docs/external-oauth-clients/
+  #   2. Switch `backend.name` to `git-gateway` and host the site on Netlify with Identity enabled.
+
+site_url: https://www.bitu-tech.com
+display_url: https://www.bitu-tech.com
+logo_url: https://www.bitu-tech.com/images/logo.png
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: products
+    label: Products
+    label_singular: Product
+    folder: src/content/products
+    extension: md
+    format: frontmatter
+    create: true
+    slug: '{{slug}}'
+    summary: '{{title}} — {{category}}'
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: 'Title (EN)', widget: string }
+      - { name: titleAr, label: 'Title (AR)', widget: string, hint: 'For Bitu-Tech, product names stay in English even on the Arabic site — paste the same English title.' }
+      - { name: description, label: 'Short description (EN)', widget: text }
+      - { name: descriptionAr, label: 'Short description (AR)', widget: text }
+      - { name: category, label: 'Category (EN)', widget: string, hint: 'Use the same exact text for products in the same category — products group by this field on the listing page. Examples: Paving Bitumen, Modified Bitumen, Industrial Bitumen, Bitumen Emulsion, Cutback Bitumen.' }
+      - { name: categoryAr, label: 'Category (AR)', widget: string, hint: 'الفئة بالعربية — استخدم نفس النص لجميع المنتجات في نفس الفئة. مثال: بيتومين الرصف، بيتومين معدّل، بيتومين صناعي، مستحلب بيتوميني، البيتومين المخفف.' }
+      - { name: image, label: 'Image', widget: image, required: false, hint: 'Optional. Uploads go to /images/uploads/.' }
+      - { name: order, label: 'Sort order', widget: number, default: 0, value_type: int, hint: 'Lower numbers appear first within their category and on the homepage.' }
+      - { name: body, label: 'Long description (Markdown, EN)', widget: markdown }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: src/content/projects
+    extension: md
+    format: frontmatter
+    create: true
+    slug: '{{slug}}'
+    summary: '{{title}} — {{location}} ({{year}})'
+    sortable_fields: [year, title]
+    fields:
+      - { name: title, label: 'Title (EN)', widget: string }
+      - { name: titleAr, label: 'Title (AR)', widget: string }
+      - { name: client, label: 'Client', widget: string, required: false, hint: 'Optional — leave blank if confidential.' }
+      - { name: location, label: 'Location (EN)', widget: string }
+      - { name: locationAr, label: 'Location (AR)', widget: string }
+      - { name: year, label: 'Year', widget: number, value_type: int, min: 1980, max: 2100 }
+      - { name: image, label: 'Image', widget: image, required: false }
+      - { name: featured, label: 'Featured on homepage?', widget: boolean, default: false }
+      - { name: body, label: 'Project write-up (Markdown)', widget: markdown }
+
+  - name: pages
+    label: Pages
+    files:
+      - name: company
+        label: Company Info
+        file: src/content/pages/company.json
+        format: json
+        fields:
+          - { name: name, label: 'Brand name', widget: string }
+          - { name: tagline, label: 'Tagline (EN)', widget: string }
+          - { name: taglineAr, label: 'Tagline (AR)', widget: string }
+          - { name: about, label: 'About paragraph (EN)', widget: text }
+          - { name: aboutAr, label: 'About paragraph (AR)', widget: text }
+          - { name: phone, label: 'Phone', widget: string }
+          - { name: email, label: 'Email', widget: string }
+          - { name: address, label: 'Address (EN)', widget: string }
+          - { name: addressAr, label: 'Address (AR)', widget: string }
+          - { name: mapQuery, label: 'Map address / location', widget: string, required: false, hint: 'Paste an address or place name (e.g. "Cairo, Egypt" or "123 Tahrir Square, Cairo"). The contact page renders an embedded Google Map for this location. Leave blank to hide the map.' }
+
+      - name: home
+        label: Home Page
+        file: src/content/pages/home.json
+        format: json
+        fields:
+          - label: 'Hero'
+            name: hero
+            widget: object
+            fields:
+              - { name: eyebrow, label: 'Eyebrow (EN)', widget: string, hint: 'Small caption above the title.' }
+              - { name: eyebrowAr, label: 'Eyebrow (AR)', widget: string }
+              - { name: title, label: 'Title (EN)', widget: string }
+              - { name: titleAr, label: 'Title (AR)', widget: string }
+              - { name: subtitle, label: 'Subtitle (EN)', widget: text }
+              - { name: subtitleAr, label: 'Subtitle (AR)', widget: text }
+              - { name: image, label: 'Image', widget: image, required: false, hint: 'Optional. Used if no video URL is set.' }
+              - { name: videoUrl, label: 'YouTube video URL', widget: string, required: false, hint: 'Optional. Paste any YouTube link (youtube.com or youtu.be). If set, plays instead of the image.' }
+
+          - label: 'About snippet'
+            name: aboutSnippet
+            widget: object
+            fields:
+              - { name: eyebrow, label: 'Eyebrow (EN)', widget: string }
+              - { name: eyebrowAr, label: 'Eyebrow (AR)', widget: string }
+              - { name: title, label: 'Title (EN)', widget: string }
+              - { name: titleAr, label: 'Title (AR)', widget: string }
+              - { name: body1, label: 'First paragraph (EN)', widget: text }
+              - { name: body1Ar, label: 'First paragraph (AR)', widget: text }
+              - { name: body2, label: 'Second paragraph (EN)', widget: text }
+              - { name: body2Ar, label: 'Second paragraph (AR)', widget: text }
+              - { name: image, label: 'Image', widget: image, required: false }
+              - { name: videoUrl, label: 'YouTube video URL', widget: string, required: false, hint: 'Optional. If set, plays instead of the image.' }
+
+          - label: 'Products section heading'
+            name: products
+            widget: object
+            fields:
+              - { name: eyebrow, label: 'Eyebrow (EN)', widget: string }
+              - { name: eyebrowAr, label: 'Eyebrow (AR)', widget: string }
+              - { name: title, label: 'Title (EN)', widget: string }
+              - { name: titleAr, label: 'Title (AR)', widget: string }
+              - { name: lead, label: 'Lead text (EN)', widget: text }
+              - { name: leadAr, label: 'Lead text (AR)', widget: text }
+
+          - label: 'Projects section heading'
+            name: projects
+            widget: object
+            fields:
+              - { name: eyebrow, label: 'Eyebrow (EN)', widget: string }
+              - { name: eyebrowAr, label: 'Eyebrow (AR)', widget: string }
+              - { name: title, label: 'Title (EN)', widget: string }
+              - { name: titleAr, label: 'Title (AR)', widget: string }
+              - { name: lead, label: 'Lead text (EN)', widget: text }
+              - { name: leadAr, label: 'Lead text (AR)', widget: text }
+
+      - name: about
+        label: About Page
+        file: src/content/pages/about.json
+        format: json
+        fields:
+          - label: 'Story section'
+            name: story
+            widget: object
+            fields:
+              - { name: eyebrow, label: 'Eyebrow (EN)', widget: string }
+              - { name: eyebrowAr, label: 'Eyebrow (AR)', widget: string }
+              - { name: title, label: 'Heading (EN)', widget: string }
+              - { name: titleAr, label: 'Heading (AR)', widget: string }
+              - { name: body1, label: 'Paragraph 1 (EN)', widget: text }
+              - { name: body1Ar, label: 'Paragraph 1 (AR)', widget: text }
+              - { name: body2, label: 'Paragraph 2 (EN)', widget: text }
+              - { name: body2Ar, label: 'Paragraph 2 (AR)', widget: text }
+              - { name: body3, label: 'Paragraph 3 (EN)', widget: text }
+              - { name: body3Ar, label: 'Paragraph 3 (AR)', widget: text }
+              - { name: image, label: 'Image', widget: image, required: false }
+              - { name: videoUrl, label: 'YouTube video URL', widget: string, required: false, hint: 'Optional. If set, plays instead of the image.' }
+
+          - label: '"Why Choose Us" section'
+            name: why
+            widget: object
+            fields:
+              - { name: title, label: 'Heading (EN)', widget: string }
+              - { name: titleAr, label: 'Heading (AR)', widget: string }
+              - { name: lead, label: 'Lead text (EN)', widget: text }
+              - { name: leadAr, label: 'Lead text (AR)', widget: text }
+              - { name: videoUrl, label: 'Intro YouTube video URL', widget: string, required: false, hint: 'Optional. If set, an embedded video appears between the heading and the feature cards.' }
+
+          - label: 'Feature cards (Why-Choose grid)'
+            name: features
+            widget: list
+            min: 1
+            summary: '{{fields.title}}'
+            hint: 'Add, remove, or reorder the cards displayed under "Why Choose Bitu-Tech".'
+            fields:
+              - name: icon
+                label: Icon
+                widget: select
+                options: ['shield', 'cog', 'globe', 'truck', 'flag', 'star', 'award']
+                default: 'shield'
+                hint: 'shield = QA, cog = technical, globe = coverage, truck = delivery, flag = nationwide, star = quality, award = certified'
+              - { name: title, label: 'Title (EN)', widget: string }
+              - { name: titleAr, label: 'Title (AR)', widget: string }
+              - { name: body, label: 'Body (EN)', widget: text }
+              - { name: bodyAr, label: 'Body (AR)', widget: text }

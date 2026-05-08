@@ -1,0 +1,134 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { t, localePath } from '../../i18n/ui';
+
+export async function getStaticPaths() {
+  const products = await getCollection('products');
+  return products.map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const { Content } = await render(product);
+const lang = 'en' as const;
+
+const allProducts = await getCollection('products');
+const sameCategory = allProducts
+  .filter((p) => p.id !== product.id && p.data.category === product.data.category)
+  .slice(0, 3);
+const fallback = allProducts.filter((p) => p.id !== product.id).slice(0, 3);
+const related = sameCategory.length > 0 ? sameCategory : fallback;
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.data.title,
+  description: product.data.description,
+  category: product.data.category,
+  brand: {
+    '@type': 'Brand',
+    name: 'Bitu-Tech',
+  },
+  manufacturer: {
+    '@type': 'Organization',
+    name: 'Bitu-Tech',
+    url: 'https://www.bitu-tech.com',
+  },
+  ...(product.data.image
+    ? { image: new URL(product.data.image, 'https://www.bitu-tech.com').toString() }
+    : {}),
+};
+---
+
+<Base
+  title={`${product.data.title} — Bitu-Tech`}
+  description={product.data.description}
+  lang={lang}
+  schema={productSchema}
+>
+  <Header lang={lang} />
+
+  <main id="main-content">
+    <PageHeader
+      title={product.data.title}
+      eyebrow={product.data.category}
+      lang={lang}
+      breadcrumbs={[
+        { label: t(lang, 'breadcrumb.home'), href: localePath(lang, '/') },
+        { label: t(lang, 'products.crumb'), href: localePath(lang, '/products') },
+        { label: product.data.title },
+      ]}
+    />
+
+    <section class="bg-white py-16 sm:py-20">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+        <article class="prose-bitutech lg:col-span-8">
+          <p class="text-lg font-medium leading-relaxed text-brand-charcoal">
+            {product.data.description}
+          </p>
+          <Content />
+        </article>
+
+        <aside class="lg:col-span-4">
+          <div class="sticky top-24 rounded-xl border border-brand-silver/40 bg-brand-offwhite p-6">
+            <h2 class="font-display text-xl font-bold uppercase tracking-wide text-brand-navy">
+              Need this product?
+            </h2>
+            <p class="mt-3 text-sm text-brand-charcoal/80">
+              Send us your project details and required volume — our team will reply with a supply schedule within one business day.
+            </p>
+            <div class="mt-5 flex flex-col gap-3">
+              <a
+                href={localePath(lang, '/contact')}
+                class="inline-flex items-center justify-center rounded-md bg-brand-navy px-5 py-2.5 font-bold uppercase tracking-wide text-white transition hover:bg-blue-900"
+              >
+                {t(lang, 'cta.contact')}
+              </a>
+              <a
+                href="https://wa.me/201001015365"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center rounded-md border-2 border-brand-navy px-5 py-2.5 font-bold uppercase tracking-wide text-brand-navy transition hover:bg-brand-navy hover:text-white"
+              >
+                {t(lang, 'cta.whatsapp')}
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <section class="bg-brand-offwhite py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 class="font-display text-2xl font-extrabold uppercase tracking-tight text-brand-navy sm:text-3xl">
+            {t(lang, 'products.related')}
+          </h2>
+          <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((p) => (
+              <ProductCard
+                title={p.data.title}
+                description={p.data.description}
+                slug={p.id}
+                image={p.data.image}
+                category={p.data.category}
+                lang={lang}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+  </main>
+
+  <Footer lang={lang} />
+  <WhatsAppButton lang={lang} />
+</Base>
