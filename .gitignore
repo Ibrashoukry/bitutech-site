@@ -29,6 +29,10 @@ Thumbs.db
 # Local Claude Code settings
 .claude/
 
+# TinaCMS generated files
+tina/__generated__/
+public/admin/
+
 # FTP deploy action's sync-state file (regenerated each run)
 .ftp-deploy-sync-state.json
 

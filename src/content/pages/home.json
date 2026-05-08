@@ -1,39 +1,34 @@
 {
-  "hero": {
-    "eyebrow": "Asphalt · Bitumen · Infrastructure ",
-    "eyebrowAr": "أسفلت · بيتومين · بنية تحتية",
-    "title": "Asphalt & Bitumen Solutions Across Egypt",
-    "titleAr": "حلول الأسفلت والبيتومين في جميع أنحاء مصر",
-    "subtitle": "Industrial-grade bitumen, polymer-modified binders, and asphalt products supplied to road, airport, and infrastructure projects nationwide.",
-    "subtitleAr": "بيتومين بدرجات صناعية، روابط معدلة بالبوليمر، ومنتجات أسفلت تُورد لمشاريع الطرق والمطارات والبنية التحتية على مستوى الجمهورية.",
-    "image": ""
-  },
-  "aboutSnippet": {
-    "body1Ar": "Bitu-Tech هي شركة مصرية رائدة متخصصة في حلول الأسفلت والبيتومين لبناء الطرق وتطوير البنية التحتية ومشاريع العزل المائي. مع سنوات من الخبرة في خدمة العملاء من القطاعين الحكومي والخاص، نقدم منتجات عالية الجودة مدعومة بالخبرة الفنية والخدمات اللوجستية الموثوقة على مستوى الجمهورية.",
-    "body2Ar": "من البيتومين السائب لمشاريع الطرق السريعة إلى الدرجات المؤكسدة المتخصصة لأغشية العزل المائي، تخرج كل دفعة من مرافقنا بكامل وثائق الاختبار المعملي. يحافظ أسطولنا من الصهاريج المسخّنة على المنتج وفق المواصفات من المستودع إلى موقعك.",
-    "titleAr": "هندسة لخدمة البنية التحتية المصرية",
-    "eyebrow": "About Bitu-Tech",
-    "body1": "Bitu-Tech is a leading Egyptian company specializing in asphalt and bitumen solutions for road construction, infrastructure development, and waterproofing projects. With years of experience serving both government and private sector clients, we deliver high-quality products backed by technical expertise and reliable nationwide logistics.",
-    "body2": "From bulk paving binders for highway projects to specialty oxidized grades for waterproofing membranes, every batch leaves our facility with full lab-test documentation. Our heated tanker fleet keeps product on-spec from the depot to your site.",
-    "videoUrl": "",
-    "title": "Engineered for Egypt's Infrastructure",
-    "eyebrowAr": "عن Bitu-Tech",
-    "image": ""
-  },
-  "products": {
-    "eyebrow": "What We Supply",
-    "eyebrowAr": "ماذا نوفر",
-    "title": "Our Products",
-    "titleAr": "منتجاتنا",
-    "lead": "A complete range of bitumen and asphalt products engineered to international specifications and delivered on schedule.",
-    "leadAr": "مجموعة كاملة من منتجات البيتومين والأسفلت المصممة وفق المواصفات العالمية وتُسلّم في المواعيد المتفق عليها."
-  },
-  "projects": {
-    "eyebrow": "In the Field",
-    "eyebrowAr": "في الميدان",
-    "title": "Our Projects",
-    "titleAr": "مشاريعنا",
-    "lead": "Trusted by government and private sector clients on roads, highways, and infrastructure across the country.",
-    "leadAr": "موثوقون من قبل عملاء القطاعين الحكومي والخاص في مشاريع الطرق والكباري والبنية التحتية في جميع أنحاء البلاد."
-  }
+  "heroEyebrow": "Asphalt · Bitumen · Infrastructure",
+  "heroEyebrowAr": "أسفلت · بيتومين · بنية تحتية",
+  "heroTitle": "Asphalt & Bitumen Solutions Across Egypt",
+  "heroTitleAr": "حلول الأسفلت والبيتومين في جميع أنحاء مصر",
+  "heroSubtitle": "Industrial-grade bitumen, polymer-modified binders, and asphalt products supplied to road, airport, and infrastructure projects nationwide.",
+  "heroSubtitleAr": "بيتومين بدرجات صناعية، روابط معدلة بالبوليمر، ومنتجات أسفلت تُورد لمشاريع الطرق والمطارات والبنية التحتية على مستوى الجمهورية.",
+  "heroImage": "",
+
+  "snippetEyebrow": "About Bitu-Tech",
+  "snippetEyebrowAr": "عن Bitu-Tech",
+  "snippetTitle": "Engineered for Egypt's Infrastructure",
+  "snippetTitleAr": "هندسة لخدمة البنية التحتية المصرية",
+  "snippetBody1": "Bitu-Tech is a leading Egyptian company specializing in asphalt and bitumen solutions for road construction, infrastructure development, and waterproofing projects. With years of experience serving both government and private sector clients, we deliver high-quality products backed by technical expertise and reliable nationwide logistics.",
+  "snippetBody1Ar": "Bitu-Tech هي شركة مصرية رائدة متخصصة في حلول الأسفلت والبيتومين لبناء الطرق وتطوير البنية التحتية ومشاريع العزل المائي. مع سنوات من الخبرة في خدمة العملاء من القطاعين الحكومي والخاص، نقدم منتجات عالية الجودة مدعومة بالخبرة الفنية والخدمات اللوجستية الموثوقة على مستوى الجمهورية.",
+  "snippetBody2": "From bulk paving binders for highway projects to specialty oxidized grades for waterproofing membranes, every batch leaves our facility with full lab-test documentation. Our heated tanker fleet keeps product on-spec from the depot to your site.",
+  "snippetBody2Ar": "من البيتومين السائب لمشاريع الطرق السريعة إلى الدرجات المؤكسدة المتخصصة لأغشية العزل المائي، تخرج كل دفعة من مرافقنا بكامل وثائق الاختبار المعملي. يحافظ أسطولنا من الصهاريج المسخّنة على المنتج وفق المواصفات من المستودع إلى موقعك.",
+  "snippetImage": "",
+  "snippetVideoUrl": "",
+
+  "productsEyebrow": "What We Supply",
+  "productsEyebrowAr": "ماذا نوفر",
+  "productsTitle": "Our Products",
+  "productsTitleAr": "منتجاتنا",
+  "productsLead": "A complete range of bitumen and asphalt products engineered to international specifications and delivered on schedule.",
+  "productsLeadAr": "مجموعة كاملة من منتجات البيتومين والأسفلت المصممة وفق المواصفات العالمية وتُسلّم في المواعيد المتفق عليها.",
+
+  "projectsEyebrow": "In the Field",
+  "projectsEyebrowAr": "في الميدان",
+  "projectsTitle": "Our Projects",
+  "projectsTitleAr": "مشاريعنا",
+  "projectsLead": "Trusted by government and private sector clients on roads, highways, and infrastructure across the country.",
+  "projectsLeadAr": "موثوقون من قبل عملاء القطاعين الحكومي والخاص في مشاريع الطرق والكباري والبنية التحتية في جميع أنحاء البلاد."
 }
