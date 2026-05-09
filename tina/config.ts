@@ -252,18 +252,18 @@ export default defineConfig({
             description: 'Optional. Uploads go to /images/uploads/.',
           },
           {
-            type: 'string',
+            type: 'image',
             name: 'pdfEn',
-            label: 'Datasheet PDF (EN) — paste path',
+            label: 'Datasheet PDF (EN)',
             description:
-              'Optional. Path to a PDF, e.g. /images/uploads/datasheet.pdf. PDF download shown on the English product page.',
+              'Optional. Upload a PDF — it will be linked from the English product page.',
           },
           {
-            type: 'string',
+            type: 'image',
             name: 'pdfAr',
-            label: 'Datasheet PDF (AR) — paste path',
+            label: 'Datasheet PDF (AR)',
             description:
-              'Optional. PDF download shown on the Arabic product page. If left blank, the Arabic page falls back to the English PDF.',
+              'Optional. Upload a PDF for the Arabic product page. If left blank, the Arabic page falls back to the English PDF.',
           },
           {
             type: 'number',
