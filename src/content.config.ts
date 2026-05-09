@@ -31,10 +31,6 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     titleAr: z.string(),
-    client: z.string().optional(),
-    location: z.string(),
-    locationAr: z.string(),
-    year: z.number(),
     image: z.string().optional(),
     featured: z.boolean().default(false),
   }),

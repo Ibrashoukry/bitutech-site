@@ -47,9 +47,9 @@ const categories = [...allCategories]
       <section class="bg-white pt-10 pb-4 sm:pt-12">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav class="flex flex-wrap justify-center gap-2" aria-label="فئات المنتجات">
-            {categories.map((cat, idx) => (
+            {categories.map((cat) => (
               <a
-                href={`#cat-${idx}`}
+                href={`#cat-${cat.id}`}
                 class="rounded-full border border-brand-silver/50 bg-brand-offwhite px-4 py-1.5 text-sm font-semibold text-brand-navy transition hover:border-brand-navy hover:bg-white"
               >
                 {cat.name}
@@ -62,9 +62,9 @@ const categories = [...allCategories]
 
     {categories.map((cat, idx) => (
       <section
-        id={`cat-${idx}`}
+        id={`cat-${cat.id}`}
         class:list={[
-          'py-16 sm:py-20',
+          'py-16 sm:py-20 scroll-mt-24',
           idx % 2 === 0 ? 'bg-brand-offwhite' : 'bg-white',
         ]}
       >

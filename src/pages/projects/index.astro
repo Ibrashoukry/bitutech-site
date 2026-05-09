@@ -11,7 +11,7 @@ import { t, localePath } from '../../i18n/ui';
 const lang = 'en' as const;
 
 const allProjects = await getCollection('projects');
-const projects = [...allProjects].sort((a, b) => b.data.year - a.data.year);
+const projects = [...allProjects];
 ---
 
 <Base
@@ -42,8 +42,6 @@ const projects = [...allProjects].sort((a, b) => b.data.year - a.data.year);
             {projects.map((project) => (
               <ProjectCard
                 title={project.data.title}
-                location={project.data.location}
-                year={project.data.year}
                 slug={project.id}
                 image={project.data.image}
                 lang={lang}
@@ -57,7 +55,7 @@ const projects = [...allProjects].sort((a, b) => b.data.year - a.data.year);
             </svg>
             <p class="mt-4 text-sm font-bold uppercase tracking-widest text-brand-navy">Coming Soon</p>
             <p class="mt-2 text-base text-brand-charcoal/70">
-              Our project case studies are being finalized and will be published shortly. Get in touch for references on delivered work.
+              Our services are being finalized and will be published shortly. Get in touch to learn what we can deliver.
             </p>
             <a
               href={localePath(lang, '/contact')}

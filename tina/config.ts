@@ -1,18 +1,15 @@
 import { defineConfig } from 'tinacms';
 
 const ICON_OPTIONS = [
+  { value: 'barrel', label: 'Barrel' },
+  { value: 'shovel', label: 'Shovel' },
   { value: 'road', label: 'Road' },
-  { value: 'drop', label: 'Drop / liquid' },
-  { value: 'layers', label: 'Layers' },
-  { value: 'factory', label: 'Factory' },
-  { value: 'cube', label: 'Cube / package' },
+  { value: 'grid', label: 'Grid' },
   { value: 'truck', label: 'Truck' },
-  { value: 'shield', label: 'Shield' },
-  { value: 'cog', label: 'Cog / gear' },
-  { value: 'globe', label: 'Globe' },
-  { value: 'star', label: 'Star' },
-  { value: 'award', label: 'Award' },
-  { value: 'flag', label: 'Flag' },
+  { value: 'modifier', label: 'Modifier (flask)' },
+  { value: 'concrete', label: 'Concrete mixer' },
+  { value: 'safety', label: 'Safety (hard hat)' },
+  { value: 'umbrella', label: 'Umbrella' },
 ];
 
 // On disk we store the category as a slug (e.g. "paving-bitumen") for backward
@@ -96,13 +93,13 @@ export default defineConfig({
           { type: 'string', name: 'productsLead', label: 'Products section — Lead text (EN)', ui: { component: 'textarea' } },
           { type: 'string', name: 'productsLeadAr', label: 'Products section — Lead text (AR)', ui: { component: 'textarea' } },
 
-          // Projects section heading
-          { type: 'string', name: 'projectsEyebrow', label: 'Projects section — Eyebrow (EN)' },
-          { type: 'string', name: 'projectsEyebrowAr', label: 'Projects section — Eyebrow (AR)' },
-          { type: 'string', name: 'projectsTitle', label: 'Projects section — Title (EN)' },
-          { type: 'string', name: 'projectsTitleAr', label: 'Projects section — Title (AR)' },
-          { type: 'string', name: 'projectsLead', label: 'Projects section — Lead text (EN)', ui: { component: 'textarea' } },
-          { type: 'string', name: 'projectsLeadAr', label: 'Projects section — Lead text (AR)', ui: { component: 'textarea' } },
+          // Services section heading
+          { type: 'string', name: 'projectsEyebrow', label: 'Services section — Eyebrow (EN)' },
+          { type: 'string', name: 'projectsEyebrowAr', label: 'Services section — Eyebrow (AR)' },
+          { type: 'string', name: 'projectsTitle', label: 'Services section — Title (EN)' },
+          { type: 'string', name: 'projectsTitleAr', label: 'Services section — Title (AR)' },
+          { type: 'string', name: 'projectsLead', label: 'Services section — Lead text (EN)', ui: { component: 'textarea' } },
+          { type: 'string', name: 'projectsLeadAr', label: 'Services section — Lead text (AR)', ui: { component: 'textarea' } },
         ],
       },
 
@@ -283,30 +280,21 @@ export default defineConfig({
         ],
       },
 
-      // ─── Projects ──────────────────────────────────────────────
+      // ─── Services ──────────────────────────────────────────────
       {
         name: 'project',
-        label: 'Projects',
+        label: 'Services',
         path: 'src/content/projects',
         format: 'md',
         fields: [
           { type: 'string', name: 'title', label: 'Title (EN)', required: true, isTitle: true },
           { type: 'string', name: 'titleAr', label: 'Title (AR)', required: true },
-          {
-            type: 'string',
-            name: 'client',
-            label: 'Client',
-            description: 'Optional — leave blank if confidential.',
-          },
-          { type: 'string', name: 'location', label: 'Location (EN)', required: true },
-          { type: 'string', name: 'locationAr', label: 'Location (AR)', required: true },
-          { type: 'number', name: 'year', label: 'Year', required: true },
           { type: 'image', name: 'image', label: 'Image' },
           { type: 'boolean', name: 'featured', label: 'Featured on homepage?' },
           {
             type: 'rich-text',
             name: 'body',
-            label: 'Project write-up (Markdown)',
+            label: 'Service write-up (Markdown)',
             isBody: true,
           },
         ],
