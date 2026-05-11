@@ -22,6 +22,7 @@ const products = defineCollection({
     image: z.string().optional(),
     pdfEn: z.string().optional(),
     pdfAr: z.string().optional(),
+    bodyAr: z.string().optional(),
     order: z.number().default(0),
   }),
 });

@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { marked } from 'marked';
 import Base from '../../../layouts/Base.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
@@ -23,6 +24,9 @@ const { Content } = await render(product);
 const lang = 'ar' as const;
 
 const pdfHref = product.data.pdfAr ?? product.data.pdfEn;
+const bodyArHtml = product.data.bodyAr
+  ? marked.parse(product.data.bodyAr, { async: false })
+  : null;
 
 const allCategories = await getCollection('categories');
 const categoryRecord = allCategories.find((c) => c.id === product.data.category);
@@ -86,7 +90,7 @@ const productSchema = {
           <p class="text-lg font-medium leading-relaxed text-brand-charcoal">
             {product.data.descriptionAr}
           </p>
-          <Content />
+          {bodyArHtml ? <Fragment set:html={bodyArHtml} /> : <Content />}
         </article>
 
         {pdfHref && (
