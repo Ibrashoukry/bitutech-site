@@ -6,11 +6,10 @@ export interface Props {
   description: string;
   slug: string;
   image?: string;
-  category?: string;
   lang: Lang;
 }
 
-const { title, description, slug, image, category, lang } = Astro.props;
+const { title, description, slug, image, lang } = Astro.props;
 const href = localePath(lang, `/products/${slug}`);
 ---
 
@@ -28,11 +27,6 @@ const href = localePath(lang, `/products/${slug}`);
           <span class="text-xs font-semibold uppercase tracking-widest">Product</span>
         </div>
       </div>
-    )}
-    {category && (
-      <span class="absolute end-3 top-3 rounded-full bg-brand-navy px-3 py-1 text-xs font-bold uppercase tracking-wide text-white backdrop-blur">
-        {category}
-      </span>
     )}
   </div>
 

@@ -16,6 +16,14 @@ function youtubeId(url: string): string | null {
 }
 
 const ytId = videoUrl ? youtubeId(videoUrl) : null;
+
+// For images, strip any caller-supplied aspect-ratio utility so the
+// picture renders at its natural shape without cropping. Videos and the
+// placeholder still need the aspect box to give them height.
+const imgClassName = className
+  .replace(/\baspect-\[[^\]]+\]/g, '')
+  .replace(/\baspect-(square|video|auto)\b/g, '')
+  .trim();
 ---
 
 {
@@ -34,7 +42,7 @@ const ytId = videoUrl ? youtubeId(videoUrl) : null;
     <img
       src={image}
       alt={alt}
-      class:list={['w-full object-cover', className]}
+      class:list={['w-full h-auto', imgClassName]}
       loading="lazy"
       decoding="async"
     />

@@ -56,6 +56,16 @@ html[dir="rtl"] h6 {
   letter-spacing: 0;
 }
 
+/* Hide the native scrollbar on the products carousel — navigation is via the
+   prev/next arrow buttons, with snap scrolling for touch swipe. */
+.products-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.products-scroll::-webkit-scrollbar {
+  display: none;
+}
+
 /* Subtle grain texture for dark sections */
 .bg-grain {
   background-image:
