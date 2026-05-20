@@ -4,6 +4,8 @@ titleAr: TAR-SEAL
 description: 'TAR-SEAL is a concentrated refined coal tar emulsion specifically formulated as a weather protective, gas and oil resistant coating over the asphalt pavements of airports, parking lots and driveways.'
 descriptionAr: عبارة عن مستحلب قطران الفحم المكرر المركز تم صياغته خصيصًا كطبقة واقية من الطقس ومقاومة للغاز والزيت فوق أرصفة الأسفلت في المطارات ومواقف السيارات والممرات.
 category: road-repair
+pdfEn: /images/uploads/Datasheets/Tar-Seal/Tar-Seal.pdf
+pdfAr: /images/uploads/Datasheets/Tar-Seal/Tar-Seal.pdf
 bodyAr: |-
   ### الاستخدامات
 

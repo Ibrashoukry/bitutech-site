@@ -4,6 +4,8 @@ titleAr: SHOMIX
 description: 'SHOMIX is an instant cold repair mix . Shomix is a premix of bituminous emulsion binder , special size aggregate and a mixture of special hardening material.'
 descriptionAr: شوميكس هو مزيج فوري لإصلاح البرد. Shomixعبارة عن مزيج مسبق من مادة رابطة مستحلب البيتومين ، وحجم خاص من الركام ومزيج من مادة تقسية خاصة.
 category: road-repair
+pdfEn: /images/uploads/Datasheets/Shomix/SHOMIX-EN.pdf
+pdfAr: /images/uploads/Datasheets/Shomix/SHOMIX-AR.pdf
 bodyAr: |-
   ### الاستخدامات
 

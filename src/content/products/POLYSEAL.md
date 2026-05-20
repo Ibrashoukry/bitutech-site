@@ -4,6 +4,8 @@ titleAr: POLYSEAL
 description: POLYSEAL is a cold applied Surface protection coating for asphalt . Manufactured from an Acrylic base compound with special treated minerals.
 descriptionAr: عبارة عن طلاء لحماية سطح الإسفلت يتم تطبيقه على البارد. مصنوع من مركب قاعدة أكريليك مع معادن معالجة خاصة
 category: road-repair
+pdfEn: /images/uploads/Datasheets/Poly Seal/Polyseal.pdf
+pdfAr: /images/uploads/Datasheets/Poly Seal/Polyseal.pdf
 bodyAr: |
   ### الاستخدامات
   * مُجدِّد الأسفلت لمواقف السيارات القديمة والساحات والمجمعات السكنية والتجارية.
