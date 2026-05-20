@@ -33,7 +33,7 @@ const categoryGroups = [...allCategories]
   }))
   .filter((g) => g.products.length > 0);
 
-const allProjects = await getCollection('projects');
+const allProjects = (await getCollection('projects')).filter((p) => !p.id.startsWith('_'));
 const featuredProjects = allProjects.filter((p) => p.data.featured);
 const homepageProjects = (featuredProjects.length > 0 ? featuredProjects : allProjects).slice(0, 6);
 

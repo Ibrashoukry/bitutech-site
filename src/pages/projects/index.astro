@@ -11,7 +11,7 @@ import { t, localePath } from '../../i18n/ui';
 const lang = 'en' as const;
 
 const allProjects = await getCollection('projects');
-const projects = [...allProjects];
+const projects = allProjects.filter((p) => !p.id.startsWith('_'));
 ---
 
 <Base

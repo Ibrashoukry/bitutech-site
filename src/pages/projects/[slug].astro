@@ -8,7 +8,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import { t, localePath } from '../../i18n/ui';
 
 export async function getStaticPaths() {
-  const projects = await getCollection('projects');
+  const projects = (await getCollection('projects')).filter((p) => !p.id.startsWith('_'));
   return projects.map((project) => ({
     params: { slug: project.id },
     props: { project },
