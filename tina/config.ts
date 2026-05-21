@@ -278,12 +278,12 @@ export default defineConfig({
             isBody: true,
           },
           {
-            type: 'string',
+            type: 'rich-text',
             name: 'bodyAr',
             label: 'Long description (AR)',
-            ui: { component: 'textarea' },
+            parser: { type: 'markdown' },
             description:
-              'Optional. Markdown is supported — use ##### for sub-headings (e.g. "##### المميزات") and a blank line between paragraphs. If left blank, the Arabic page falls back to the English long description.',
+              'Optional. Same toolbar as the English long description (bold, headings, lists, etc.). If left blank, the Arabic page falls back to the English long description.',
           },
         ],
       },
