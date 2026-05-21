@@ -1,14 +1,15 @@
 ---
-title: BITUMASTIC
-titleAr: BITUMASTIC
+title: BITUMASTIC H
+titleAr: BITUMASTIC H
 description: |
   Hot-poured, polymer-modified bitumen mastic designed for sealing wide cracks and surface defects in asphalt and concrete. High filler content for gap filling and surface leveling. Tough, flexible, and weather-resistant.
 descriptionAr: ماستيك بتوميني معدل بالبوليمر يُصب على الساخن، صُمم خصيصاً لسد الشقوق الواسعة وعيوب الأسطح في الأسفلت والخرسانة. يتميز بمحتوى عالٍ من المواد المالئة لسد الفجوات وتسوية الأسطح. كما أنه متين، مرن، ومقاوم للعوامل الجوية.
 category: road-repair
 pdfEn: /images/uploads/Datasheets/Bitumastic/BITUMASTIC H.pdf
 pdfAr: /images/uploads/Datasheets/Bitumastic/BITUMASTIC H.pdf
-bodyAr: |-
+bodyAr: |
   ### خصائص الأداء
+
   * مثالي للشقوق الواسعة وتسوية الأسطح.
   * يتحمل الحركة المرورية والتمدد الحراري.
   * لا يتشقق ولا يتفكك تحت الأحمال.
