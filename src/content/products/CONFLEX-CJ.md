@@ -2,7 +2,7 @@
 title: CONFLEX CJ
 titleAr: CONFLEX CJ
 description: Conflex-CJ by BITU-TECH Is manufactured from durable EPDM rubber that provides long life spam with easy & quick installation with high resistance to environmental condition & UV.
-descriptionAr: تم تصنيع Conflex-CJ من BITU-TECH من مطاط EPDM المتين الذي يوفر بريدًا عشوائيًا طويل الأمد مع تركيب سهل وسريع مع مقاومة عالية للظروف البيئية والأشعة فوق البنفسجية.
+descriptionAr: تم تصنيع Conflex-CJ من بيتو-تك من مطاط EPDM المتين الذي يوفر بريدًا عشوائيًا طويل الأمد مع تركيب سهل وسريع مع مقاومة عالية للظروف البيئية والأشعة فوق البنفسجية.
 category: expansion-joints-sealants
 pdfEn: /images/uploads/Conflex%20J-EN.pdf
 pdfAr: /images/uploads/Conflex%20J-EN.pdf
