@@ -71,6 +71,7 @@ export const ui = {
     'projects.lead':
       'A range of services Bitu-Tech delivers to road, highway, and infrastructure projects across Egypt.',
     'projects.back': 'Back to Services',
+    'projects.gallery': 'Gallery',
     'contact.title': 'Contact',
     'contact.crumb': 'Contact',
     'contact.lead': 'Tell us about your project. Our team will respond within one business day.',
@@ -167,6 +168,7 @@ export const ui = {
     'projects.lead':
       'مجموعة من الخدمات التي تقدمها Bitu-Tech لمشاريع الطرق والكباري والبنية التحتية في جميع أنحاء مصر.',
     'projects.back': 'العودة إلى الخدمات',
+    'projects.gallery': 'معرض الصور',
     'contact.title': 'تواصل معنا',
     'contact.crumb': 'تواصل معنا',
     'contact.lead': 'حدثنا عن مشروعك. سيرد فريقنا خلال يوم عمل واحد.',

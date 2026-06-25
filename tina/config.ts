@@ -297,7 +297,20 @@ export default defineConfig({
         fields: [
           { type: 'string', name: 'title', label: 'Title (EN)', required: true, isTitle: true },
           { type: 'string', name: 'titleAr', label: 'Title (AR)', required: true },
-          { type: 'image', name: 'image', label: 'Image' },
+          {
+            type: 'image',
+            name: 'image',
+            label: 'Main image',
+            description: 'Shown at the top of the service page and on the service card. Uploads go to /images/uploads/.',
+          },
+          {
+            type: 'image',
+            name: 'gallery',
+            label: 'Photo gallery',
+            list: true,
+            description:
+              'Add as many photos as you like of this service being carried out. They appear in a grid on the service page. Click "Add" to upload another photo, and drag to reorder.',
+          },
           { type: 'boolean', name: 'featured', label: 'Featured on homepage?' },
           {
             type: 'rich-text',

@@ -18,6 +18,8 @@ export async function getStaticPaths() {
 const { project } = Astro.props;
 const { Content } = await render(project);
 const lang = 'en' as const;
+
+const gallery = (project.data.gallery ?? []).filter(Boolean);
 ---
 
 <Base
@@ -40,14 +42,24 @@ const lang = 'en' as const;
 
     <section class="bg-white py-12 sm:py-16">
       <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-        <div class="placeholder-img aspect-[16/9] w-full rounded-2xl shadow-md">
-          <div class="flex flex-col items-center gap-3">
-            <svg class="h-16 w-16 text-brand-silver/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
-            <span class="text-xs font-semibold uppercase tracking-widest text-brand-silver/60">Service Photo</span>
+        {project.data.image ? (
+          <img
+            src={project.data.image}
+            alt={project.data.title}
+            class="aspect-[16/9] w-full rounded-2xl object-cover shadow-md"
+            loading="eager"
+            decoding="async"
+          />
+        ) : (
+          <div class="placeholder-img aspect-[16/9] w-full rounded-2xl shadow-md">
+            <div class="flex flex-col items-center gap-3">
+              <svg class="h-16 w-16 text-brand-silver/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-silver/60">Service Photo</span>
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
 
@@ -57,6 +69,32 @@ const lang = 'en' as const;
           <Content />
         </article>
       </div>
+
+      {gallery.length > 0 && (
+        <div class="mx-auto mt-14 max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 class="font-display text-2xl font-extrabold uppercase tracking-tight text-brand-navy sm:text-3xl">
+            {t(lang, 'projects.gallery')}
+          </h2>
+          <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {gallery.map((src, i) => (
+              <a
+                href={src}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group block overflow-hidden rounded-xl shadow-md"
+              >
+                <img
+                  src={src}
+                  alt={`${project.data.title} — photo ${i + 1}`}
+                  class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div class="mx-auto mt-12 max-w-5xl px-4 sm:px-6 lg:px-8">
         <a

@@ -33,6 +33,7 @@ const projects = defineCollection({
     title: z.string(),
     titleAr: z.string(),
     image: z.string().optional(),
+    gallery: z.array(z.string()).optional(),
     featured: z.boolean().default(false),
   }),
 });

@@ -14,6 +14,14 @@ This file is the persistent log for the Bitutech website rebuild. Update it afte
 
 **Phases 1–6 complete + CMS coverage expansion applied. Paused for user testing of the new home/about/contact CMS sections before Phase 7 polish & verify.**
 
+Revision pass 4 (later session):
+- **Homepage section order swapped:** Products section now comes BEFORE the About snippet (order is Hero → Products → About → Services/Featured-Projects). Applied to both `src/pages/index.astro` and `src/pages/ar/index.astro`. Background colors were swapped along with the sections to keep the white / off-white / white alternation (Products `bg-white`, About `bg-brand-offwhite`).
+- **Per-service photo gallery added.** "Services" = the `projects` collection (renamed in UI/labels only; collection id is still `projects`). Changes:
+  - `src/content.config.ts` — added `gallery: z.array(z.string()).optional()` to the projects schema.
+  - `tina/config.ts` — Services collection: relabeled `image` → "Main image", added a `gallery` field (`type: 'image', list: true`) so editors can upload/reorder multiple photos. (TinaCMS is the live CMS — `tina/config.ts`, not the legacy Decap `public/admin/config.yml`. Editor must rebuild Tina to see the new field.)
+  - `src/pages/projects/[slug].astro` + `src/pages/ar/projects/[slug].astro` — top image now renders `project.data.image` (falls back to placeholder if unset, previously always placeholder); added a responsive gallery grid (1/2/3 cols) below the body that renders only when `gallery` has entries. Each thumbnail links to the full image (`target=_blank`) with a hover zoom. Heading uses new i18n key `projects.gallery` ("Gallery" / "معرض الصور").
+  - Verified by render-test (temp service file with gallery → images present in built HTML), then cleaned up. `npx astro build` clean (62 pages). NOTE: full `npm run build` was blocked by a stale TinaCMS dev server on port 9000 — unrelated to these changes; free the port before running it.
+
 Revision pass 1 (already applied earlier): two-color scheme `#083f87` navy + white, no amber, no BITUTECH wordmark, no Request a Quote CTA, logo.png.
 
 Revision pass 3 (final touches before closing Phase 5):
