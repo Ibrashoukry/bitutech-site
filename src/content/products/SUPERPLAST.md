@@ -6,6 +6,7 @@ description: |-
   flexible granules.
 descriptionAr: سوبر بلاست هو مركب من لدائن ال EVA و LDPE يستخدم كمحسن للخلطة الاسفلتية،
 category: bitumen-modifiers
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (1).jpeg
 pdfEn: /images/uploads/Datasheets/Superplast/SUPERPLAST-EN.pdf
 pdfAr: /images/uploads/Datasheets/Superplast/SUPERPLAST-AR.pdf
 bodyAr: |

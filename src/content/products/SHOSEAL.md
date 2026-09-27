@@ -10,9 +10,10 @@ descriptionAr: |-
 
   تم تصميم شوزل لطلاء وحماية و / أو تجديد شباب الرصيف الحالي. تملأ SHOSEALالفراغات الموجودة على سطح الرصيف ، وبالتالي فهي توفر حلًا رائعًا لإصلاح التجديف منخفض الخطورة.
 category: road-repair
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (5).jpeg
 pdfEn: /images/uploads/Datasheets/Shoseal/SHOSEAL-ENG.pdf
 pdfAr: /images/uploads/Datasheets/Shoseal/SHOSEAL-AR.pdf
-bodyAr: |-
+bodyAr: |
   ### مميزات
 
   * يتم توفير المال والوقت ، حيث لا يلزم استخدام التدفئة أثناء أي حالة من حالات التطبيق.
@@ -25,9 +26,9 @@ bodyAr: |-
 
   ### التعبئة والتغليف
 
-   دلاء حديد 15 كيلو
+  دلاء حديد 15 كيلو
 
-   براميل حديد 200 كجم
+  براميل حديد 200 كجم
 
   1000كجم IBC
 ---

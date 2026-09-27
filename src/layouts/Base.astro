@@ -1,4 +1,19 @@
 ---
+// Self-hosted fonts (served from our own domain — no external requests to
+// fonts.googleapis.com / fonts.gstatic.com, which can be blocked/throttled in
+// some regions). Each weight file uses unicode-range, so browsers only fetch
+// the subsets a given page actually renders.
+import '@fontsource/barlow/400.css';
+import '@fontsource/barlow/500.css';
+import '@fontsource/barlow/600.css';
+import '@fontsource/barlow/700.css';
+import '@fontsource/barlow-condensed/600.css';
+import '@fontsource/barlow-condensed/700.css';
+import '@fontsource/barlow-condensed/800.css';
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/500.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '@fontsource/ibm-plex-sans-arabic/700.css';
 import '../styles/global.css';
 
 export interface Props {
@@ -83,13 +98,6 @@ const extraSchemas = schema
           ? Astro.url.pathname
           : '/ar' + (Astro.url.pathname === '/' ? '/' : Astro.url.pathname)
       }`}
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
     />
 
     <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} is:inline />

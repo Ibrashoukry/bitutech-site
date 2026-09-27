@@ -2,6 +2,27 @@
 
 This file is the persistent log for the Bitutech website rebuild. Update it after each phase so any future Claude Code session can resume from the exact current state.
 
+---
+
+## 🔑 NEXT SESSION — START HERE
+
+**Say "read the CLAUDE.md to continue" and pick up from this block.**
+
+**Active goal:** Fix the site being **unreachable from Egypt**. The site is deployed on Netlify and works via the `*.netlify.app` link for *some* people in Egypt but never loads for others. The custom domain (`bitu-tech.com`) is **not yet connected** to Netlify.
+
+**Diagnosis (from 2026-09-27 session):** Not a caching issue. Signature matches **ISP-level interference with the shared `netlify.app` hostname in Egypt** (DNS/SNI-based filtering that varies by carrier — which is why one person on one network succeeds while others hang). Caching was ruled out because a first-time visitor succeeded (a cache would help repeat visits, not first loads).
+
+**Primary fix — NOT YET DONE:** Connect the custom domain `bitu-tech.com` to Netlify (own hostname + SSL escapes shared-domain filtering). This is the highest-impact next step. User has been offered a walkthrough (DNS records + SSL) — start here if they say continue.
+
+**Done this session (defensive, secondary):** Self-hosted the Google Fonts so there are zero external runtime requests — see "Font self-hosting" under Current State.
+
+**Suggested next actions, in order:**
+1. Walk the user through connecting `bitu-tech.com` on Netlify (add domain in Netlify UI → set DNS A/CNAME or Netlify DNS → wait for auto-SSL).
+2. Have Egypt contacts re-test after the domain is live; also test with DNS set to `1.1.1.1`/`8.8.8.8` and over mobile-data vs WiFi to confirm the ISP-filtering theory.
+3. Resume Phase 7 (Polish & Verify) once access is resolved.
+
+---
+
 ## Project Snapshot
 
 - **Company:** Bitutech (bitu-tech.com) — Egyptian asphalt & bitumen solutions
@@ -13,6 +34,15 @@ This file is the persistent log for the Bitutech website rebuild. Update it afte
 ## Current State
 
 **Phases 1–6 complete + CMS coverage expansion applied. Paused for user testing of the new home/about/contact CMS sections before Phase 7 polish & verify.**
+
+**Current focus: resolving the Egypt-access problem — see "🔑 NEXT SESSION — START HERE" at the top of this file.**
+
+Font self-hosting (2026-09-27 session):
+- **Google Fonts are now self-hosted** to remove all external runtime requests (defensive fix for the Egypt-reachability problem — one fewer third-party domain that can be blocked/throttled). The site no longer calls `fonts.googleapis.com` / `fonts.gstatic.com`.
+- Installed Fontsource packages (in `package.json`): `@fontsource/barlow`, `@fontsource/barlow-condensed`, `@fontsource/ibm-plex-sans-arabic`.
+- `src/layouts/Base.astro` — added JS imports for the exact weights in use (Barlow 400/500/600/700, Barlow Condensed 600/700/800, IBM Plex Sans Arabic 400/500/600/700) at the top of the frontmatter; **removed** the two `preconnect` lines and the render-blocking `<link>` to `fonts.googleapis.com` from `<head>`.
+- `src/styles/global.css` font-family variables unchanged (same font names → identical rendering). Fonts still use `unicode-range`, so EN pages fetch only Latin and AR pages only Arabic subsets.
+- Verified: `npx astro build` clean (62 pages); `grep` for `fonts.googleapis`/`fonts.gstatic` in `dist/` returns nothing; 33 `.woff2` files bundled into `dist/_astro/` (incl. Arabic subsets), served from the site's own domain.
 
 Revision pass 4 (later session):
 - **Homepage section order swapped:** Products section now comes BEFORE the About snippet (order is Hero → Products → About → Services/Featured-Projects). Applied to both `src/pages/index.astro` and `src/pages/ar/index.astro`. Background colors were swapped along with the sections to keep the white / off-white / white alternation (Products `bg-white`, About `bg-brand-offwhite`).
