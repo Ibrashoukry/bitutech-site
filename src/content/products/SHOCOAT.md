@@ -4,6 +4,7 @@ titleAr: شوكوت
 description: 'SHOCOAT - is water based viscous bitumen emulsion.  shocoat dries to a black, tough, flexible waterproof coat capable of resisting water/vapour.'
 descriptionAr: شوكوات هو مستحلب ماء لزج من البيتومين. يجف شوكات إلى طبقة مقاومة للماء سوداء صلبة ومرنة قادرة على مقاومة الماء / البخار.
 category: waterproofing
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (7).jpeg
 pdfEn: /images/uploads/Datasheets/Shocoat/SHOCOAT-EN.pdf
 pdfAr: /images/uploads/Datasheets/Shocoat/SHOCOAT-AR.pdf
 bodyAr: |
@@ -24,7 +25,7 @@ bodyAr: |
 
 ### USES
 
-* As a damp-proof membrane.  
+* As a damp-proof membrane.
 * As a vapor seal for the hair cracks of concrete/ wood surfaces.
 * For protection of below ground concrete from salt attack.
 * As a general purposes waterproofing material.

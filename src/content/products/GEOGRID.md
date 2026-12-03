@@ -4,7 +4,7 @@ titleAr: جيو جريد
 description: 'Geogrid is a high-strength, geosynthetic material designed for soil and asphalt reinforcement. It functions as a structural grid that stabilizes sub-soil layers and increases the stiffness and durability of pavement systems.'
 descriptionAr: يتكون Bitu-Grid D من شبكة ألياف زجاجية مخصصة للأسفلت. ويتخلل الشبكة طلاء معدّل بالبوليمر، مما يعزز من قوة الشد الخاصة بها.
 category: geogrid-and-fiber-mesh
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27.jpeg
+image: ''
 pdfEn: /images/uploads/Datasheets/Geogrid/Geogrid.pdf
 pdfAr: /images/uploads/Datasheets/Geogrid/Geogrid.pdf
 bodyAr: |

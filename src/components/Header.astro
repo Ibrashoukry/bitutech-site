@@ -10,10 +10,10 @@ const { lang } = Astro.props;
 
 const navItems: { key: Parameters<typeof t>[1]; href: string }[] = [
   { key: 'nav.home', href: localePath(lang, '/') },
-  { key: 'nav.about', href: localePath(lang, '/about') },
   { key: 'nav.products', href: localePath(lang, '/products') },
   { key: 'nav.projects', href: localePath(lang, '/projects') },
   { key: 'nav.contact', href: localePath(lang, '/contact') },
+  { key: 'nav.about', href: localePath(lang, '/about') },
 ];
 
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';

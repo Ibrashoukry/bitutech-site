@@ -4,7 +4,7 @@ titleAr: شوكيور
 description: 'SHOCURE is a liquid wax based curing agent preventing concrete from premature evaporation due to hydration , sunlight and wind. SHOCURE is used widely in concrete roads, airfield, and floor screeds.'
 descriptionAr: شوكيور هو مادة إنضاج سائلة ذات أساس شمعي، تمنع التبخر المبكر للمياه من الخرسانة الناتج عن عملية الإماهة (التفاعل الكيميائي للاسمنت)، وأشعة الشمس، والرياح. يُستخدم شوكير على .نطاق واسع في الطرق الخرسانية، والمطارات، وطبقات تسوية الأرضيات (السكريد)
 category: concrete-admixtures-modifiers
-image: /images/uploads/Gemini_Generated_Image_qm54m7qm54m7qm54.jpg
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (1).jpeg
 pdfEn: /images/uploads/SHOCURE-EN.pdf
 pdfAr: /images/uploads/SHOCURE-EN.pdf
 bodyAr: |

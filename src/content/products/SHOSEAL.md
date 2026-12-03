@@ -10,7 +10,7 @@ descriptionAr: |-
 
   تم تصميم شوزل لطلاء وحماية و / أو تجديد شباب الرصيف الحالي. تملأ SHOSEALالفراغات الموجودة على سطح الرصيف ، وبالتالي فهي توفر حلًا رائعًا لإصلاح التجديف منخفض الخطورة.
 category: road-repair
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (5).jpeg
+image: /images/uploads/Gemini_Generated_Image_qm54m7qm54m7qm54.jpg
 pdfEn: /images/uploads/Datasheets/Shoseal/SHOSEAL-ENG.pdf
 pdfAr: /images/uploads/Datasheets/Shoseal/SHOSEAL-AR.pdf
 bodyAr: |

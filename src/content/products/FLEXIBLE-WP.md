@@ -4,6 +4,7 @@ titleAr: FLEXIBLE WP
 description: 'BITU FLEXIBLE WP is a pliant waterproof ade up of two components: advanced technology formulated cement based waterproof mortar added to enhance water-resistant liquid.'
 descriptionAr: 'BITU FLEXIBLE WPعبارة عن مادة مقاومة للماء مرنة مكونة من مكونين: ملاط مقاوم للماء قائم على الأسمنت بتكنولوجيا متقدمة مضاف لتعزيز السائل المقاوم للماء.'
 category: waterproofing
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.30.jpeg
 bodyAr: |
   يتوفر BITU FLEXIBLE WPباللونين الرمادي والأبيض المطبق على ألواح البناء والخرسانة والجبس. يفي بمتطلبات ASTM D 4541؛ د ٨٧٠
 
@@ -13,7 +14,7 @@ bodyAr: |
 
   * الخزانات بأنواعها المختلفة.
   * تشققات خرسانية تسربات المياه.
-  *  حمام السباحة.
+  * حمام السباحة.
   * خزانات مياه الشرب.
   * نباتات العلاج.
   * الأنفاق.

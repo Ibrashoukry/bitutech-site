@@ -4,6 +4,7 @@ titleAr: شو كوت آر
 description: 'Rubberized bituminous emulsion which dries to black, tough, flexible waterproof coating.'
 descriptionAr: مستحلب بيتوميني مُعزز بالمطاط، يجف ليشكل طبقة عازلة للماء سوداء، قوية، ومرنة.
 category: waterproofing
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (7).jpeg
 bodyAr: |
   ### الاستخدامات
 

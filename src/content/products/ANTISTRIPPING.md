@@ -4,7 +4,7 @@ titleAr: ANTISTRIPPING
 description: The anti-stripping agent is free of aromatic oils very dangerous to human health and is stable at the high storage temperatures of the bitumen.
 descriptionAr: العامل المضاد للتقشير خالي من الزيوت العطرية التي تشكل خطورة كبيرة على صحة الإنسان ومستقر عند درجات حرارة تخزين البيتومين العالية.
 category: bitumen-modifiers
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (6).jpeg
+image: ''
 pdfEn: /images/uploads/Datasheets/Antistripping/Antistripping.pdf
 pdfAr: /images/uploads/Datasheets/Antistripping/Antistripping.pdf
 bodyAr: |

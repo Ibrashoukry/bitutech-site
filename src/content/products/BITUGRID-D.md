@@ -4,6 +4,7 @@ titleAr: بيتو جريد د
 description: 'Bitu-Grid D is composed of a glass fiber grid mesh for asphalt. A polymer- modified coating penetrates the grid, enhancing its tensile strength.'
 descriptionAr: يتكون Bitu-Grid D من شبكة ألياف زجاجية مخصصة للأسفلت. ويتخلل الشبكة طلاء معدّل بالبوليمر، مما يعزز من قوة الشد الخاصة بها.
 category: geogrid-and-fiber-mesh
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27.jpeg
 pdfEn: /images/uploads/Datasheets/Bitugrid-D/Bitugrid-D Eng.pdf
 pdfAr: /images/uploads/Datasheets/Bitugrid-D/Bitugrid-D Eng.pdf
 bodyAr: |

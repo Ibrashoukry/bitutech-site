@@ -4,7 +4,8 @@ titleAr: BITUFLEX J
 description: Bituflex-J is a hot poured polymer modified bitumen plug type bridge Joint binder.
 descriptionAr: J-Bituflex عبارة عن موثق موثق من نوع جسر القار المعد ل بالبوليمر المصبوب على الساخن .
 category: expansion-joints-sealants
-bodyAr: |-
+image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (2).jpeg
+bodyAr: |
   J-Bituflex هو مادة مانعة للتسرب من الدرجة الخاصة لالستخدام في المناخات الحارة. إنه مزيج ممتاز من القار والبوليمر والحشوات المعدنية إلنتاج مركب ناعم وقوي مع أداء مطاطي محسن لتطبيق سهل وسريع. تم التخلص من مشاكل "التقاط اإلطارات" بسبب مقاومة المنتج للتشوه في درجات حرارة الطريق التي تصل إلى 90 درجة مئوية. يوفر J-Bituflex امتدادًا جيدًا على نطاق من درجات حرارة الخدمة تقريبًا من 0 درجة مئوية إلى 50 +درجة مئوية مع مقاومة عالية للتدفق ، وقابلية ممتازة في درجات الحرارة.
 
   ### الستخدامات
