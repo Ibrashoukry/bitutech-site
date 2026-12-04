@@ -20,6 +20,8 @@ bodyAr: |
   * الأنفاق.
   * المصاطب والمناطق الرطبة.
   * حماية الخرسانة من الكربنة.
+pdfEn: /images/uploads/Datasheets/Flexible-WP/Flexible-WP-EN.pdf
+pdfAr: /images/uploads/Datasheets/Flexible-WP/Flexible-WP-AR.pdf
 ---
 
 BITU FLEXIBLE WP is available in grey and white colors applied on masonry, renders, concrete, and gypsum boards. meets the requirements for ASTM D 4541; D 870

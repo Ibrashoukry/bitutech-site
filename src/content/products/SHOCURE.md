@@ -6,7 +6,7 @@ descriptionAr: شوكيور هو مادة إنضاج سائلة ذات أساس 
 category: concrete-admixtures-modifiers
 image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (1).jpeg
 pdfEn: /images/uploads/SHOCURE-EN.pdf
-pdfAr: /images/uploads/SHOCURE-EN.pdf
+pdfAr: /images/uploads/Datasheets/Shocure/Shocure-AR.pdf
 bodyAr: |
   ### الخصائص
 

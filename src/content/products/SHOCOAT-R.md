@@ -16,6 +16,8 @@ bodyAr: |
   * مادة لاصقة وربط لألواح وأغشية العزل.
   * عازل بخاري للشقوق الشعرية في الأسطح الخرسانية.
   * طلاء عزل مائي للأغراض العامة.
+pdfEn: /images/uploads/Datasheets/Shocoat-R/Shocoat-R-EN.pdf
+pdfAr: /images/uploads/Datasheets/Shocoat-R/Shocoat-R-AR.pdf
 ---
 
 ### USES

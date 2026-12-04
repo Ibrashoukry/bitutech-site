@@ -6,7 +6,7 @@ descriptionAr: يتكون Bitu-Grid D من شبكة ألياف زجاجية مخ
 category: geogrid-and-fiber-mesh
 image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27.jpeg
 pdfEn: /images/uploads/Datasheets/Bitugrid-D/Bitugrid-D Eng.pdf
-pdfAr: /images/uploads/Datasheets/Bitugrid-D/Bitugrid-D Eng.pdf
+pdfAr: /images/uploads/Datasheets/Bitugrid-D/Bitugrid-D-AR.pdf
 bodyAr: |
   ### الاستخدامات
 

@@ -1,10 +1,12 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { marked } from 'marked';
 import Base from '../../../layouts/Base.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
 import WhatsAppButton from '../../../components/WhatsAppButton.astro';
 import PageHeader from '../../../components/PageHeader.astro';
+import ServiceGallery from '../../../components/ServiceGallery.astro';
 import { t, localePath } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
@@ -17,9 +19,13 @@ export async function getStaticPaths() {
 
 const { project } = Astro.props;
 const { Content } = await render(project);
+const bodyArHtml = project.data.bodyAr
+  ? marked.parse(project.data.bodyAr, { async: false })
+  : null;
 const lang = 'ar' as const;
 
 const gallery = (project.data.gallery ?? []).filter(Boolean);
+const pdfHref = project.data.pdfAr ?? project.data.pdfEn;
 ---
 
 <Base
@@ -66,35 +72,29 @@ const gallery = (project.data.gallery ?? []).filter(Boolean);
     <section class="bg-white pb-16 sm:pb-20">
       <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <article class="prose-bitutech">
-          <Content />
+          {bodyArHtml ? <Fragment set:html={bodyArHtml} /> : <Content />}
         </article>
       </div>
 
-      {gallery.length > 0 && (
-        <div class="mx-auto mt-14 max-w-5xl px-4 sm:px-6 lg:px-8">
-          <h2 class="font-display text-2xl font-extrabold tracking-tight text-brand-navy sm:text-3xl">
-            {t(lang, 'projects.gallery')}
-          </h2>
-          <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {gallery.map((src, i) => (
-              <a
-                href={src}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group block overflow-hidden rounded-xl shadow-md"
-              >
-                <img
-                  src={src}
-                  alt={`${project.data.titleAr} — ${i + 1}`}
-                  class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-            ))}
+      {pdfHref && (
+        <div class="mx-auto mt-12 max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="border-t border-brand-silver/40 pt-8">
+            <a
+              href={pdfHref}
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-3 rounded-md bg-brand-navy px-6 py-3 font-bold tracking-wide text-white transition hover:bg-blue-900"
+            >
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              {t(lang, 'products.downloadPdf')}
+            </a>
           </div>
         </div>
       )}
+
+      <ServiceGallery images={gallery} alt={project.data.titleAr} lang={lang} />
 
       <div class="mx-auto mt-12 max-w-5xl px-4 sm:px-6 lg:px-8">
         <a

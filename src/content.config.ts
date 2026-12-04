@@ -34,6 +34,9 @@ const projects = defineCollection({
     titleAr: z.string(),
     image: z.string().optional(),
     gallery: z.array(z.string()).optional(),
+    pdfEn: z.string().optional(),
+    pdfAr: z.string().optional(),
+    bodyAr: z.string().optional(),
     featured: z.boolean().default(false),
   }),
 });

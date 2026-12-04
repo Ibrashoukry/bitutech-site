@@ -5,3 +5,14 @@
 [build.environment]
   NODE_VERSION = "22"
   NODE_OPTIONS = "--max-old-space-size=4096"
+
+# Old URL of the Chip Seal service (was a test entry)
+[[redirects]]
+  from = "/projects/gfhjgfj"
+  to = "/projects/chip-seal"
+  status = 301
+
+[[redirects]]
+  from = "/ar/projects/gfhjgfj"
+  to = "/ar/projects/chip-seal"
+  status = 301

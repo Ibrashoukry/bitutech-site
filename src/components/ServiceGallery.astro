@@ -1,0 +1,165 @@
+---
+/**
+ * Service photo gallery: thumbnail grid + full-screen viewer (lightbox).
+ * Clicking a photo opens it large; browse with the arrows, keyboard (← → Esc)
+ * or swipe on touch screens. Without JavaScript, thumbnails open the image file.
+ */
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  images: string[];
+  alt: string;
+  lang: Lang;
+}
+
+const { images, alt, lang } = Astro.props;
+const isAr = lang === 'ar';
+---
+
+{images.length > 0 && (
+  <div class="mx-auto mt-14 max-w-5xl px-4 sm:px-6 lg:px-8" data-service-gallery>
+    <h2 class:list={[
+      'font-display text-2xl font-extrabold tracking-tight text-brand-navy sm:text-3xl',
+      !isAr && 'uppercase',
+    ]}>
+      {t(lang, 'projects.gallery')}
+    </h2>
+    <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {images.map((src, i) => (
+        <a
+          href={src}
+          data-gallery-index={i}
+          aria-label={`${t(lang, 'gallery.open')} ${i + 1}`}
+          class="group block overflow-hidden rounded-xl shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"
+        >
+          <img
+            src={src}
+            alt={`${alt} — ${i + 1}`}
+            class="aspect-[4/3] w-full cursor-zoom-in object-cover transition duration-300 group-hover:scale-105"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      ))}
+    </div>
+
+    <dialog
+      class="gallery-dialog m-0 h-full max-h-none w-full max-w-none bg-transparent p-0 backdrop:bg-black/90"
+      aria-label={t(lang, 'projects.gallery')}
+    >
+      <div class="relative flex h-full w-full items-center justify-center" data-gallery-stage>
+        <img
+          data-gallery-image
+          src={images[0]}
+          alt={`${alt} — 1`}
+          loading="lazy"
+          class="max-h-[70vh] max-w-[92vw] sm:max-h-[85vh] select-none rounded-lg object-contain shadow-2xl"
+        />
+
+        <p class="absolute top-4 start-4 rounded-md bg-black/50 px-3 py-1 text-sm font-semibold text-white">
+          <span data-gallery-counter dir="ltr"></span>
+        </p>
+
+        <button
+          type="button"
+          data-gallery-close
+          aria-label={t(lang, 'gallery.close')}
+          class="absolute top-3 end-3 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/25"
+        >
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        {images.length > 1 && (
+          <>
+            <button
+              type="button"
+              data-gallery-prev
+              aria-label={t(lang, 'gallery.prev')}
+              class="absolute bottom-24 start-6 flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-white transition hover:bg-white/25 sm:bottom-auto sm:top-1/2 sm:start-4 sm:-translate-y-1/2"
+            >
+              <svg class="h-6 w-6 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              data-gallery-next
+              aria-label={t(lang, 'gallery.next')}
+              class="absolute bottom-24 end-6 flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-white transition hover:bg-white/25 sm:bottom-auto sm:top-1/2 sm:end-4 sm:-translate-y-1/2"
+            >
+              <svg class="h-6 w-6 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </>
+        )}
+      </div>
+    </dialog>
+  </div>
+)}
+
+<style>
+  .gallery-dialog[open] {
+    display: block;
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-service-gallery]').forEach((root) => {
+    const links = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-gallery-index]'));
+    const dialog = root.querySelector('dialog') as HTMLDialogElement | null;
+    const img = root.querySelector<HTMLImageElement>('[data-gallery-image]');
+    const counter = root.querySelector<HTMLElement>('[data-gallery-counter]');
+    const stage = root.querySelector<HTMLElement>('[data-gallery-stage]');
+    if (!dialog || !img || !counter || !stage || links.length === 0) return;
+
+    const isRtl = document.documentElement.dir === 'rtl';
+    let current = 0;
+
+    const show = (i: number) => {
+      current = (i + links.length) % links.length;
+      const thumb = links[current].querySelector('img');
+      img.src = links[current].href;
+      img.alt = thumb?.alt ?? '';
+      counter.textContent = `${current + 1} / ${links.length}`;
+    };
+
+    links.forEach((link, i) =>
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        show(i);
+        dialog.showModal();
+      }),
+    );
+
+    root.querySelector('[data-gallery-prev]')?.addEventListener('click', () => show(current - 1));
+    root.querySelector('[data-gallery-next]')?.addEventListener('click', () => show(current + 1));
+    root.querySelector('[data-gallery-close]')?.addEventListener('click', () => dialog.close());
+
+    // Click on the dark background (not the photo or buttons) closes the viewer.
+    stage.addEventListener('click', (e) => {
+      if (e.target === stage) dialog.close();
+    });
+
+    // Arrow keys follow reading direction: in Arabic, ← goes to the next photo.
+    dialog.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') show(current + (isRtl ? -1 : 1));
+      else if (e.key === 'ArrowLeft') show(current + (isRtl ? 1 : -1));
+    });
+
+    // Swipe on touch screens.
+    let startX = 0;
+    stage.addEventListener('touchstart', (e) => (startX = e.touches[0].clientX), { passive: true });
+    stage.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) < 50) return;
+      const forward = isRtl ? dx > 0 : dx < 0;
+      show(current + (forward ? 1 : -1));
+    });
+
+    // Return focus to the thumbnail that was opened.
+    dialog.addEventListener('close', () => links[current]?.focus());
+  });
+</script>

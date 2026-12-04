@@ -6,7 +6,7 @@ description: |
 descriptionAr: ماستيك بتوميني معدل بالبوليمر يُصب على الساخن، صُمم خصيصاً لسد الشقوق الواسعة وعيوب الأسطح في الأسفلت والخرسانة. يتميز بمحتوى عالٍ من المواد المالئة لسد الفجوات وتسوية الأسطح. كما أنه متين، مرن، ومقاوم للعوامل الجوية.
 category: road-repair
 pdfEn: /images/uploads/Datasheets/Bitumastic/BITUMASTIC H.pdf
-pdfAr: /images/uploads/Datasheets/Bitumastic/BITUMASTIC H.pdf
+pdfAr: /images/uploads/Datasheets/Bitumastic/Bitumastic-H-AR.pdf
 bodyAr: |
   ### خصائص الأداء
 

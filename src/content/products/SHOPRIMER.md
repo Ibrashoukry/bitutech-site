@@ -4,8 +4,6 @@ titleAr: شو برايمر
 description: 'A low viscosity, solvent-based primer which dries to form high quality bituminous film.'
 descriptionAr: طبقة أساس (برايمر) منخفضة اللزوجة، تعتمد على المذيبات وتجف لتشكل طبقة بيتومينية عالية الجودة.
 category: ''
-pdfEn: /images/uploads/Datasheets/Showprimer/SHOPRIME-EN .pdf
-pdfAr: /images/uploads/Datasheets/Shoprime/SHOPRIME-AR .pdf
 bodyAr: |
   ### الاستخدامات
 
@@ -16,6 +14,8 @@ bodyAr: |
   * كمادة لحماية خزانات المياه وخطوط الأنابيب.
   * كحاجز للبخار.
   * كعازل بخاري لسد الشقوق الشعرية في الأسطح الخرسانية.
+pdfEn: /images/uploads/Datasheets/Shoprimer/Shoprimer-SB-EN.pdf
+pdfAr: /images/uploads/Datasheets/Shoprimer/Shoprimer-SB-AR.pdf
 ---
 
 ### USES

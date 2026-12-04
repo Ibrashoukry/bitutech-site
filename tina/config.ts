@@ -311,12 +311,33 @@ export default defineConfig({
             description:
               'Add as many photos as you like of this service being carried out. They appear in a grid on the service page. Click "Add" to upload another photo, and drag to reorder.',
           },
+          {
+            type: 'image',
+            name: 'pdfEn',
+            label: 'Datasheet PDF (EN)',
+            description: 'Optional. Upload a PDF — it will be linked from the English service page.',
+          },
+          {
+            type: 'image',
+            name: 'pdfAr',
+            label: 'Datasheet PDF (AR)',
+            description:
+              'Optional. Upload a PDF for the Arabic service page. If left blank, the Arabic page falls back to the English PDF.',
+          },
           { type: 'boolean', name: 'featured', label: 'Featured on homepage?' },
           {
             type: 'rich-text',
             name: 'body',
-            label: 'Service write-up (Markdown)',
+            label: 'Service write-up (EN)',
             isBody: true,
+          },
+          {
+            type: 'rich-text',
+            name: 'bodyAr',
+            label: 'Service write-up (AR)',
+            parser: { type: 'markdown' },
+            description:
+              'Optional. Same toolbar as the English write-up (bold, headings, lists, etc.). If left blank, the Arabic page falls back to the English write-up.',
           },
         ],
       },

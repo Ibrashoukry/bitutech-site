@@ -14,6 +14,8 @@ bodyAr: |
   * مقاومة ممتازة للإجهاد والأوزون.
   * تدعم حركات التمدد الكبيرة.
   * مناسبة لأسطح الجسور، والهياكل الخرسانية، ووصلات الطرق.
+pdfEn: /images/uploads/Datasheets/Bitujoint/Shojoint-EN.pdf
+pdfAr: /images/uploads/Datasheets/Bitujoint/Shojoint-AR.pdf
 ---
 
 It is composed of rubber material reinforced with vulcanized steel plates, allowing vertical movement or height differences alongside horizontal expansion. This joint provides exceptional corrosion resistance and ensures a longer service life in harsh environmental conditions.
