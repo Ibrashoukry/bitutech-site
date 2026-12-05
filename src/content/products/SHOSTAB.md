@@ -4,6 +4,7 @@ titleAr: SHOSTAB
 description: 'SHO-STAB is an environmentally safe, water-based liquid soil stabilizer. It is diluted with water and sprayed onto the soil, where it binds fine particles to increase soil strength and control dust and erosion on unpaved surfaces.'
 descriptionAr: شوستاب مثبت تربة سائل آمن بيئياً ومائي الأساس. يُخفف بالماء ويُرش على التربة فيربط الحبيبات الدقيقة ليزيد من قوة التربة ويحد من الأتربة والتآكل في الطرق والأسطح غير الممهدة.
 category: road-paving-emulsions
+image: /images/uploads/PXL_20240521_143618770.jpg
 pdfEn: /images/uploads/Datasheets/Shostab/Shostab-EN.pdf
 pdfAr: /images/uploads/Datasheets/Shostab/Shostab-AR.pdf
 bodyAr: |
