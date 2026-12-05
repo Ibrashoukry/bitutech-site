@@ -95,6 +95,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-05 (e):** Services cards (Services page + homepage Featured Services) are a 2-column grid on mobile; `ProjectCard` title/padding scaled down on mobile.
 - **2026-12-05 (d):** Products category pills + mobile dropdown now **filter** (show one category or all) instead of jumping to it.
 - **2026-12-05 (c):** Desktop navbar restored to original size (80px logos, py-3); mobile stays compact. Alsherouk logo now a transparent PNG.
 - **2026-12-05 (b):** Products page: mobile category dropdown (pills on sm+). Navbar reduced to ~2/3 height (logos 40px mobile / 56px desktop, py-1.5).

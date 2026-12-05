@@ -18,21 +18,21 @@
   "whyVideoUrl": "",
   "features": [
     {
-      "icon": "shield",
+      "icon": "barrel",
       "title": "Quality Assurance",
       "titleAr": "ضمان الجودة",
       "body": "Every batch is tested against penetration, softening point, and viscosity specs before it leaves the depot.",
       "bodyAr": "يتم اختبار كل دفعة وفق مواصفات الاختراق ونقطة اللين واللزوجة قبل خروجها من المستودع."
     },
     {
-      "icon": "cog",
+      "icon": "shovel",
       "title": "Technical Expertise",
       "titleAr": "الخبرة الفنية",
       "body": "Our engineers advise on grade selection, mix design, and application technique for each site condition.",
       "bodyAr": "يقدم مهندسونا الاستشارة في اختيار الدرجة وتصميم الخلطة وتقنية التطبيق وفق ظروف كل موقع."
     },
     {
-      "icon": "globe",
+      "icon": "road",
       "title": "Nationwide Coverage",
       "titleAr": "تغطية على مستوى الجمهورية",
       "body": "Logistics network reaching every governorate in Egypt — from the Delta to Upper Egypt and the Red Sea coast.",
