@@ -7,6 +7,7 @@ category: road-paving-emulsions
 image: /images/uploads/PXL_20240521_143618770.jpg
 pdfEn: /images/uploads/Datasheets/Shostab/Shostab-EN.pdf
 pdfAr: /images/uploads/Datasheets/Shostab/Shostab-AR.pdf
+order: 5
 bodyAr: |
   ### الخصائص
 
