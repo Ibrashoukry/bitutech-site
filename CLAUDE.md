@@ -12,6 +12,7 @@ Persistent log for the Bitu-Tech website. Update it after each work session so a
 
 - **Diagnosis (2026-09-27):** not caching (first-time visitors succeeded). Matches ISP-level DNS/SNI filtering of the shared `netlify.app` hostname, varying by carrier.
 - **Primary fix — NOT YET DONE:** connect `bitu-tech.com` in Netlify (add domain → set DNS A/CNAME or use Netlify DNS → wait for auto-SSL). Own hostname escapes shared-domain filtering.
+- **2026-12-04:** user is connecting **`ghatako.com`** (DNS hosted in cPanel Zone Editor) to Netlify, not bitu-tech.com. Status (verified 2026-12-04): DNS → 75.2.60.5 only (old cPanel A record 192.250.229.216 removed), Let's Encrypt cert live for ghatako.com + www, http→https and www→apex 301s working. Primary (temporary) = `https://ghatako.com`. Tina admin needs HTTPS (uses crypto.subtle) and ghatako.com in Tina Cloud "Site URLs". **ghatako.com is TEMPORARY** (staging while editing); the site will later move to the real domain. Keep `site` in `astro.config.mjs`, `public/robots.txt` and the Base.astro JSON-LD pointing at www.bitu-tech.com — do NOT switch them to ghatako.com. When the real domain goes live: connect it in Netlify (same DNS steps), add it to Tina Cloud Site URLs, and confirm those three files match it.
 - Then have Egypt contacts re-test (also with DNS `1.1.1.1`/`8.8.8.8`, and mobile data vs WiFi).
 - Already done defensively: Google Fonts self-hosted (no external runtime requests).
 
@@ -77,7 +78,7 @@ public/admin/                    # Tina build output (gitignored)
 ## Page Behaviour Notes
 
 - **Home:** Hero (background image, navy text panel, no logo overlay) → Products by category → About snippet → Featured Services.
-- **Products listing:** row of category pill links at the top (anchor-jump to `#cat-<id>`). Each category is a `<section>` with a horizontal snap carousel + prev/next arrows. (A dropdown filter replacing the pills was tried 2026-12-03 and reverted at user request.)
+- **Products listing:** category **filter** at the top: pill buttons on sm+ and a native `<select>` on mobile, both with an "All categories" option. Choosing one hides the other category sections (`[data-category-section]`) and sets `#cat-<id>` in the URL; `/products#cat-<id>` links (from the homepage) open pre-filtered. Each category is a `<section>` with a horizontal snap carousel + prev/next arrows.
 - **Product detail:** body + sticky sidebar, datasheet PDF links (AR falls back to EN PDF), related products, Product JSON-LD.
 - **Service detail:** main image + body + optional datasheet download button + gallery grid (`ServiceGallery.astro`: click opens full-screen viewer with arrows, ←/→/Esc, swipe; RTL-aware).
 - **Contact:** info cards + embedded Google Map from `company.json:mapQuery` (no API key).
@@ -85,7 +86,7 @@ public/admin/                    # Tina build output (gitignored)
 ## Key Decisions (locked)
 
 - **Colors:** `#083f87` navy + white only. `brand-navy` / `brand-blue` / `brand-blue-light` all = `#083f87`. Neutrals allowed: `brand-dark`, `brand-charcoal`, `brand-silver`, `brand-offwhite`. Exception: WhatsApp green `#25D366` on WhatsApp icons/button only.
-- **No "BITUTECH" wordmark** — logo image only. Header logo 80px, footer 96px.
+- **No "BITUTECH" wordmark** — logo image only. Header shows **Alsherouk logo | divider | Bitu-Tech logo** (`dir="ltr"`, so Alsherouk is on the left in AR too; `public/images/alsherouk-logo.png`, transparent, made from the white-background JPEG via ffmpeg colorkey), each 40px mobile / 80px desktop (navbar ~52px mobile, ~104px desktop). Footer 96px.
 - **No "Request a Quote" CTA.** Use "Contact Us" / "View All Products".
 - **No CTABanner, no About stats bar.**
 - Arabic: zero letter-spacing on RTL text (connected letterforms); Arabic small text one size up.
@@ -94,6 +95,11 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-05 (e):** Services cards (Services page + homepage Featured Services) are a 2-column grid on mobile; `ProjectCard` title/padding scaled down on mobile.
+- **2026-12-05 (d):** Products category pills + mobile dropdown now **filter** (show one category or all) instead of jumping to it.
+- **2026-12-05 (c):** Desktop navbar restored to original size (80px logos, py-3); mobile stays compact. Alsherouk logo now a transparent PNG.
+- **2026-12-05 (b):** Products page: mobile category dropdown (pills on sm+). Navbar reduced to ~2/3 height (logos 40px mobile / 56px desktop, py-1.5).
+- **2026-12-05:** Alsherouk logo added left of Bitu-Tech logo in navbar (divider line). Home hero made smaller (text, pill, height — 42vh on mobile) and products section moved closer to the hero so products show on load. Service gallery is 2 columns on mobile (3 from sm).
 - **2026-12-03 (datasheets):** Synced with `~/Downloads/Data Sheet 2025`. Updated ANTISTRIPPING (now EN+AR), BITUFLEX C, POLYSEAL (EN+AR); added datasheets to BITUFLEX J, BITUJOINT (file is titled "SHOJOINT"), THERMATEX, FLEXIBLE WP, SHOCOAT R; fixed SHOPRIMER (was wrongly linked to SHOPRIME, now SHOPRIMER SB). Then added 7 new products from that folder (details limited to **Properties + Uses only** per user — no application/packaging/specs; no images yet): SHOSTAB (road-paving-emulsions), SHOMARK 2K + SHOMARK AC (road-safety-and-road-marking), SHOCRETE 750, SHOCRETE AIR, SHO PP FIBER, GLASS FIBER (concrete-admixtures-modifiers). Second sync: added Arabic datasheets for GLASS FIBER, SHOCRETE AIR, SHOCURE, CONFLEX CJ, BITUJOINT, BITUGRID D, BITUFLEX C, BITUMASTIC (GLASS FIBER/SHOCRETE AIR Arabic text now taken from the official AR sheets). Every product with a datasheet in the folder now has both EN and AR. User said **do not add the rest yet**: Bitu-Grid GF115, SHOXID, SHoSilica, SHOMUL S, SHOMIX EMUL, SHOTACK K1-60/K1-70, SHOCRETE, Bitu-Tech Polypropylene Fiber (AR sheet, monofilament — different from SHO PP FIBER), Chip Seal (EN+AR, a service).
 - **2026-12-03:** "About" moved to last navbar item; logo removed from home hero (EN + AR). CLAUDE.md rewritten to reflect TinaCMS/Netlify reality (previous version described the old Decap CMS + FTP deploy, both gone).
 - **2026-09-27:** Self-hosted Google Fonts. Diagnosed Egypt reachability issue.

@@ -24,13 +24,13 @@ const isAr = lang === 'ar';
     ]}>
       {t(lang, 'projects.gallery')}
     </h2>
-    <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-4">
       {images.map((src, i) => (
         <a
           href={src}
           data-gallery-index={i}
           aria-label={`${t(lang, 'gallery.open')} ${i + 1}`}
-          class="group block overflow-hidden rounded-xl shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"
+          class="group block overflow-hidden rounded-lg shadow-md sm:rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"
         >
           <img
             src={src}
