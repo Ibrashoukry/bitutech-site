@@ -7,7 +7,8 @@ category: road-paving-emulsions
 image: /images/uploads/WhatsApp Image 2026-05-13 at 15.08.35.jpeg
 pdfEn: /images/uploads/Datasheets/Shotack/SHOTACK-EN.pdf
 pdfAr: /images/uploads/Datasheets/Shotack/SHOTACK-AR.pdf
-bodyAr: |-
+order: 2
+bodyAr: |
   ### مزايا
 
   * تأثير تسريع عالي يؤدي إلى تحسين الخواص الميكانيكية للطريق.
