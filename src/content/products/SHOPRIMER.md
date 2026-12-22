@@ -1,29 +1,35 @@
 ---
-title: SHOPRIMER
-titleAr: شو برايمر
-description: 'A low viscosity, solvent-based primer which dries to form high quality bituminous film.'
-descriptionAr: طبقة أساس (برايمر) منخفضة اللزوجة، تعتمد على المذيبات وتجف لتشكل طبقة بيتومينية عالية الجودة.
-category: ''
+title: "SHOPRIMER"
+titleAr: "شو برايمر"
+description: "SHOPRIMER is a low-viscosity, solvent-based primer that dries to form a high-quality bituminous film."
+descriptionAr: "شو برايمر طبقة أساس منخفضة اللزوجة ذات أساس مذيب، تجف لتشكل طبقة بيتومينية عالية الجودة."
+category: ""
+pdfEn: "/images/uploads/Datasheets/shoprimer-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shoprimer-tds-ar.pdf"
 bodyAr: |
+  ### المميزات الرئيسية
+
+  * يُستخدم على البارد دون تسخين.
+  * مقاوم لأملاح الكلوريدات والكبريتات الموجودة بالمياه.
+  * التصاق عالٍ بلفائف العزل المطبقة باللهب.
+
   ### الاستخدامات
 
-  يُستخدم شو برايمر في الحالات التالية:
-
-  * كطبقة أساس (برايمر) تحت أغشية العزل المائي.
-  * كمادة معالجة (Curing compound) لمختلف أنواع الأسطح.
-  * كمادة لحماية خزانات المياه وخطوط الأنابيب.
-  * كحاجز للبخار.
-  * كعازل بخاري لسد الشقوق الشعرية في الأسطح الخرسانية.
-pdfEn: /images/uploads/Datasheets/Shoprimer/Shoprimer-SB-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shoprimer/Shoprimer-SB-AR.pdf
+  * طبقة أساس تحت أغشية العزل المائي.
+  * مادة معالجة لمختلف الأسطح.
+  * حماية خزانات المياه وخطوط الأنابيب.
+  * حاجز للبخار، بما في ذلك فوق الشروخ الشعرية في الخرسانة.
 ---
 
-### USES
+### Key features
 
-SHOPRIMER is used:
+* Cold applied, with no heating required.
+* Resists chloride and sulphate salts in water.
+* High bond with torch-applied waterproofing membranes.
 
-* As a primer under waterproofing membranes.
-* As curing compound for different sorts of surfaces.
-* As water tank and pipe line protection material.
-* As vapour barrier.
-* As vapour seal for the hair cracks of concrete surfaces
+### Applications
+
+* Primer under waterproofing membranes.
+* Curing compound for different surfaces.
+* Protection of water tanks and pipelines.
+* Vapour barrier, including over hair cracks in concrete.

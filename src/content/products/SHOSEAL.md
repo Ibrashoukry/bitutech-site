@@ -1,58 +1,38 @@
 ---
-title: SHOSEAL
-titleAr: SHOSEAL
-description: |-
-  Slow setting and low viscosity emulsified asphalt based on road bitumen, water, resins and special emulsifiers. SHOSEAL is designed to coat, protect, and/or rejuvenate the existing pavement.
-
-  SHOSEAL fill the voids in the surface of the pavement , thus it's a great solution to repair Low-Medium severity raveling.
-descriptionAr: |-
-  لإعداد البطيء والإسفلت المستحلب منخفض اللزوجة على أساس البيتومين والماء والراتنجات والمستحلبات الخاصة.
-
-  تم تصميم شوزل لطلاء وحماية و / أو تجديد شباب الرصيف الحالي. تملأ SHOSEALالفراغات الموجودة على سطح الرصيف ، وبالتالي فهي توفر حلًا رائعًا لإصلاح التجديف منخفض الخطورة.
-category: road-repair
-image: /images/uploads/Gemini_Generated_Image_qm54m7qm54m7qm54.jpg
-pdfEn: /images/uploads/Datasheets/Shoseal/SHOSEAL-ENG.pdf
-pdfAr: /images/uploads/Datasheets/Shoseal/SHOSEAL-AR.pdf
+title: "SHOSEAL"
+titleAr: "SHOSEAL"
+description: "SHOSEAL is a slow-setting, low-viscosity emulsified asphalt based on road bitumen, water, resins and special emulsifiers. It coats, protects and rejuvenates existing pavement."
+descriptionAr: "SHOSEAL مستحلب أسفلتي بطيء الشك ومنخفض اللزوجة، أساسه بيتومين الطرق والماء والراتنجات ومستحلبات خاصة. يُستخدم لتغطية الرصف القائم وحمايته وتجديده."
+category: "road-repair"
+image: "/images/uploads/shoseal-drum.jpg"
+pdfEn: "/images/uploads/Datasheets/shoseal-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shoseal-tds-ar.pdf"
 bodyAr: |
-  ### مميزات
+  ### المميزات الرئيسية
 
-  * يتم توفير المال والوقت ، حيث لا يلزم استخدام التدفئة أثناء أي حالة من حالات التطبيق.
-  * استهلاك أقل في التطبيق.
-  * لا يؤثر على الرصيف القديم
+  * يملأ الفراغات السطحية لمعالجة تطاير الركام منخفض إلى متوسط الشدة.
+  * يُطبق على البارد دون تسخين.
+  * استهلاك منخفض في التطبيق.
+  * يحسن عزل السطح للمياه ويبطئ التقادم.
+  * لا يؤثر على الرصف القديم.
 
   ### الاستخدامات
 
-  متوسطة / منخفضة الشدة جرف أسفلت مصقول لأسطح الأسفلت
-
-  ### التعبئة والتغليف
-
-  دلاء حديد 15 كيلو
-
-  براميل حديد 200 كجم
-
-  1000كجم IBC
+  * الأسفلت المتأثر بتطاير الركام منخفض إلى متوسط الشدة.
+  * أسطح الأسفلت المصقولة.
+  * حماية أسطح الأسفلت الجديدة.
 ---
 
-### ADVANTAGE
+### Key features
 
-• Money and time saving is achieved, as no use of heating is required
+* Fills surface voids to repair low to medium severity ravelling.
+* Cold applied, with no heating required.
+* Low consumption in application.
+* Improves surface waterproofing and slows ageing.
+* Does not affect the old pavement.
 
-during any state of application.
+### Applications
 
-• Less consumption in application.
-
-• Does not affect the old pavement
-
-### USES
-
-Medium/Low severity ravelling Asphalt
-
-Polished Asphalt Surfaces
-
-### PACKAGING
-
-15 KG Steel Pails
-
-200 KG Steel Drums
-
-1000 KG IBC
+* Asphalt with low to medium severity ravelling.
+* Polished asphalt surfaces.
+* Protection of new asphalt surfaces.

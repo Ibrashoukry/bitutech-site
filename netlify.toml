@@ -9,10 +9,91 @@
 # Old URL of the Chip Seal service (was a test entry)
 [[redirects]]
   from = "/projects/gfhjgfj"
-  to = "/projects/chip-seal"
+  to = "/services/chip-seal"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/ar/projects/gfhjgfj"
-  to = "/ar/projects/chip-seal"
+  to = "/ar/services/chip-seal"
   status = 301
+  force = true
+
+# /projects was renamed to /services
+[[redirects]]
+  from = "/projects/*"
+  to = "/services/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ar/projects/*"
+  to = "/ar/services/:splat"
+  status = 301
+  force = true
+
+# Pages of the old PHP site (Arabic first: the most specific rule must match first)
+[[redirects]]
+  from = "/index.php"
+  to = "/ar/"
+  query = {lang = "ar"}
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.php"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/aboutus.php"
+  to = "/ar/about"
+  query = {lang = "ar"}
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/aboutus.php"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/product.php"
+  to = "/ar/products"
+  query = {lang = "ar"}
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/product.php"
+  to = "/products"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/project.php"
+  to = "/ar/services"
+  query = {lang = "ar"}
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/project.php"
+  to = "/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact_us.php"
+  to = "/ar/contact"
+  query = {lang = "ar"}
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact_us.php"
+  to = "/contact"
+  status = 301
+  force = true

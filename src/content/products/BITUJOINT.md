@@ -1,28 +1,36 @@
 ---
-title: BITUJOINT
-titleAr: BITUJOINT
-description: 'BituJoint is a high-performance elastomeric expansion joint designed for bridges, roads, and structures requiring both longitudinal and transverse movement absorption.'
-descriptionAr: بيتو جوينت (BituJoint) عبارة عن وصلة تمدد مطاطية (إيلاستومرية) عالية الأداء، مُصممة للجسور والطرق والمنشآت التي تتطلب امتصاصاً للحركة الطولية والعرضية.
-category: expansion-joints-sealants
-image: /images/uploads/69f23211a503d20260429043009.png
+title: "BITUJOINT"
+titleAr: "BITUJOINT"
+description: "BITUJOINT is a high-performance elastomeric expansion joint for bridges, roads and structures that need to absorb both longitudinal and transverse movement. It is made of rubber reinforced with vulcanised steel plates."
+descriptionAr: "BITUJOINT فاصل تمدد مطاطي عالي الأداء للكباري والطرق والمنشآت التي تتطلب امتصاص الحركة الطولية والعرضية. يتكون من مطاط مقوى بألواح فولاذية مفلكنة."
+category: "expansion-joints-sealants"
+image: "/images/uploads/bitujoint-expansion-joint.png"
+pdfEn: "/images/uploads/Datasheets/bitujoint-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/bitujoint-tds-ar.pdf"
 bodyAr: |
-  تتكون من مادة مطاطية مقواة بألواح فولاذية مبركنة، مما يسمح بالحركة الرأسية أو اختلافات الارتفاع إلى جانب التمدد الأفقي. توفر هذه الوصلة مقاومة استثنائية للتآكل وتضمن عمراً افتراضياً أطول في الظروف البيئية القاسية.
+  ### المميزات الرئيسية
 
-  ### الميزات الرئيسية
-
-  * متانة عالية ومقاومة للعوامل الجوية.
+  * يستوعب حركات التمدد الكبيرة وفروق الارتفاع.
   * مقاومة ممتازة للإجهاد والأوزون.
-  * تدعم حركات التمدد الكبيرة.
-  * مناسبة لأسطح الجسور، والهياكل الخرسانية، ووصلات الطرق.
-pdfEn: /images/uploads/Datasheets/Bitujoint/Shojoint-EN.pdf
-pdfAr: /images/uploads/Datasheets/Bitujoint/Shojoint-AR.pdf
+  * مقاومة استثنائية للتآكل.
+  * متانة عالية وعمر خدمة طويل في الظروف القاسية.
+
+  ### الاستخدامات
+
+  * أسطح الكباري.
+  * المنشآت الخرسانية.
+  * فواصل الطرق.
 ---
 
-It is composed of rubber material reinforced with vulcanized steel plates, allowing vertical movement or height differences alongside horizontal expansion. This joint provides exceptional corrosion resistance and ensures a longer service life in harsh environmental conditions.
+### Key features
 
-### Key Features
-
-* High durability and weather resistance.
+* Supports large expansion movements and height differences.
 * Excellent fatigue and ozone resistance.
-* Supports large expansion movements.
-* Suitable for bridge decks, concrete structures, and road joints.
+* Exceptional corrosion resistance.
+* High durability and long service life in harsh conditions.
+
+### Applications
+
+* Bridge decks.
+* Concrete structures.
+* Road joints.

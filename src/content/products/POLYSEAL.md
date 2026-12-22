@@ -1,45 +1,38 @@
 ---
-title: POLYSEAL
-titleAr: POLYSEAL
-description: POLYSEAL is a cold applied Surface protection coating for asphalt . Manufactured from an Acrylic base compound with special treated minerals.
-descriptionAr: عبارة عن طلاء لحماية سطح الإسفلت يتم تطبيقه على البارد. مصنوع من مركب قاعدة أكريليك مع معادن معالجة خاصة
-category: road-repair
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (7).jpeg
+title: "POLYSEAL"
+titleAr: "POLYSEAL"
+description: "POLYSEAL is a cold-applied surface protection coating for asphalt pavements. It is an emulsion based on polymeric resins, mineral fillers, pigments and special additives."
+descriptionAr: "POLYSEAL طلاء لحماية أسطح الأسفلت يُطبق على البارد، وهو مستحلب أساسه الراتنجات البوليمرية والمواد المالئة المعدنية والأصباغ والإضافات الخاصة."
+category: "road-repair"
+image: "/images/uploads/polyseal-application.jpeg"
+pdfEn: "/images/uploads/Datasheets/polyseal-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/polyseal-tds-ar.pdf"
 bodyAr: |
+  ### المميزات الرئيسية
+
+  * يطيل عمر الأسفلت ويقلل تكاليف الصيانة.
+  * يحمي الرصف من المياه وأشعة الشمس والأكسدة.
+  * يمنح سطحًا أسود بمظهر جديد مقاومًا للانزلاق وسهل التنظيف.
+  * مقاومة عالية للبري بعد التصلد.
+
   ### الاستخدامات
 
-  * مُجدِّد الأسفلت لمواقف السيارات القديمة والساحات والمجمعات السكنية والتجارية.
-  * حماية الطرق المنخفضة والمتوسطة المقطوعة.
-  * Poly Sealيعطي مظهرًا لامعًا للطرق التراكمية المصقولة.
-  * يحمي الأسفلت من التآكل بسبب الظروف الجوية.
-
-  ### التعبئة والتغليف
-
-  دلاء حديد 15 كيلو
-
-  براميل حديد 200 كجم
-
-  1000كجم IBC
-pdfEn: /images/uploads/Datasheets/Poly Seal/Polyseal-EN.pdf
-pdfAr: /images/uploads/Datasheets/Poly Seal/Polyseal-AR.pdf
+  * ساحات الانتظار والمجمعات السكنية والتجارية.
+  * محطات الخدمة والمواقع الصناعية ومستودعات المصافي.
+  * المطارات وساحات وقوف الطائرات.
+  * تجديد أسطح الأسفلت القديمة أو المصقولة.
 ---
 
-### USES
+### Key features
 
-· Asphalt rejenuvator for old parking lots , aprons , residential and commercial
+* Extends the service life of asphalt and reduces maintenance costs.
+* Protects pavements from water, sunlight and oxidation.
+* Gives a new-looking black surface that is skid resistant and easy to clean.
+* High abrasion resistance once hardened.
 
-complex.
+### Applications
 
-· Protection of Low/Medium severed roads.
-
-· Poly Seal gives a shinny look for polished aggregate roads.
-
-· Protects asphalt from wearing due to weather conditions.
-
-### PACKAGING
-
-15 KG Steel Pails
-
-200 KG Steel Drums
-
-1000 KG IBC
+* Parking areas, residential and commercial complexes.
+* Service stations, industrial sites and refinery depots.
+* Airfields and airport aprons.
+* Renewing old or polished asphalt surfaces.

@@ -1,45 +1,42 @@
 ---
-title: SHOMIX
-titleAr: SHOMIX
-description: 'SHOMIX is an instant cold repair mix . Shomix is a premix of bituminous emulsion binder , special size aggregate and a mixture of special hardening material.'
-descriptionAr: شوميكس هو مزيج فوري لإصلاح البرد. Shomixعبارة عن مزيج مسبق من مادة رابطة مستحلب البيتومين ، وحجم خاص من الركام ومزيج من مادة تقسية خاصة.
-category: road-repair
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (8).jpeg
-pdfEn: /images/uploads/Datasheets/Shomix/SHOMIX-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shomix/SHOMIX-AR.pdf
+title: "SHOMIX"
+titleAr: "SHOMIX"
+description: "SHOMIX is an instant, cold-applied road repair mix. It combines a bituminous emulsion binder, specially sized aggregate and a special hardening material."
+descriptionAr: "SHOMIX خلطة فورية لإصلاح الطرق تُطبق على البارد، تتكون من رابط من المستحلب البيتوميني وركام بمقاسات خاصة ومادة تقسية خاصة."
+category: "road-repair"
+image: "/images/uploads/shomix-bag.jpeg"
+pdfEn: "/images/uploads/Datasheets/shomix-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shomix-tds-ar.pdf"
 bodyAr: |
+  ### المميزات الرئيسية
+
+  * جاهزة للاستخدام دون معدات أو عمالة خاصة.
+  * يمكن فتح الأسطح المعالجة للمرور فورًا.
+  * دون هدر في المواد.
+  * لا تتأثر بدرجات الحرارة العالية أو المنخفضة أو الصقيع أو الأمطار.
+  * تظل مرنة لفترة طويلة بعد التطبيق.
+
   ### الاستخدامات
 
-  للإصلاح الدائم والفوري والأضرار في:
-
-  * إصلاح الأسطح الخرسانية للحفر.
-  * إصلاح النوى المأخوذة لأخذ عينات الأسفلت.
-  * إصلاحات قطع المرافق ، وفتحات الكابلات ، والخنادق ، إلخ.
-  * الطرق الوطنية أو القرى أو المدينة.
-  * مفاصل الجسر.
-  * إصلاح الطرق في المناطق النائية
-
-  ### تعبئة
-
-  أكياس 25 كيلو
+  * الحفر في أسطح الطرق الأسفلتية والخرسانية.
+  * فتحات عينات الأسفلت (الكور).
+  * قطوع المرافق وفتحات الكابلات والخنادق.
+  * فواصل الكباري.
+  * إصلاح الطرق في المناطق النائية.
 ---
 
-### USES
+### Key features
 
-For the permanent and instant repair and damages in:
+* Ready to use, with no special equipment or personnel.
+* Repaired surfaces can open to traffic immediately.
+* No material waste.
+* Not affected by high or low temperatures, frost or rain.
+* Stays elastic long after application.
 
-• Repair of concrete road surfaces potholes.
+### Applications
 
-• Repair of cores taken for asphalt sampling.
-
-• Repairs of utility cuts, cable slots, trenches, etc.
-
-• National, village or city roads.
-
-• Bridge joints.
-
-• Repair of roads in remote area
-
-### PACKAGING
-
-25 KG Bags
+* Potholes in asphalt and concrete road surfaces.
+* Holes left by asphalt core sampling.
+* Utility cuts, cable slots and trenches.
+* Bridge joints.
+* Road repairs in remote areas.

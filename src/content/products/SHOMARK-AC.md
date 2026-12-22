@@ -1,37 +1,37 @@
 ---
-title: SHOMARK AC
-titleAr: SHOMARK AC
-description: 'SHOMARK-AC is a fast drying acrylic road marking paint for asphalt and concrete. It is based on light-fast, weather resistant pigments with inert extenders, giving a durable coating with strong mechanical performance.'
-descriptionAr: شومارك أس اي بوية أكريليك سريعة الجفاف لعلامات الطرق على الأسفلت والخرسانة. تعتمد على أصباغ ثابتة للضوء ومقاومة للعوامل الجوية مع مواد مالئة خاملة، لتعطي طبقة متينة ذات أداء ميكانيكي عالٍ.
-category: road-safety-and-road-marking
-pdfEn: /images/uploads/Datasheets/Shomark-AC/Shomark-AC-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shomark-AC/Shomark-AC-AR.pdf
+title: "SHOMARK AC"
+titleAr: "SHOMARK AC"
+description: "SHOMARK AC is a fast-drying acrylic road marking paint for asphalt and concrete. It gives a durable coating with strong mechanical performance."
+descriptionAr: "SHOMARK AC دهان أكريليك سريع الجفاف لعلامات الطرق على الأسفلت والخرسانة، يعطي طبقة متينة ذات أداء ميكانيكي عالٍ."
+category: "road-safety-and-road-marking"
+pdfEn: "/images/uploads/Datasheets/shomark-ac-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shomark-ac-tds-ar.pdf"
 bodyAr: |
-  ### الخصائص
+  ### المميزات الرئيسية
 
-  * مقاومة للعوامل الجوية: أصباغ مقاومة للأشعة فوق البنفسجية.
-  * سريعة الجفاف: تقلل من تعطيل حركة المرور.
-  * مقاومة كيميائية: تقاوم الماء والزيوت والبنزين.
-  * متانة ميكانيكية: مقاومة عالية للتآكل والاحتكاك.
-  * الانعكاسية: متوافقة مع الخرز الزجاجي.
+  * أصباغ مقاومة للأشعة فوق البنفسجية والعوامل الجوية.
+  * سريع الجفاف لتقليل تعطيل المرور.
+  * يقاوم المياه والزيوت والبنزين.
+  * مقاومة عالية للتآكل.
+  * متوافق مع الخرز الزجاجي العاكس.
 
   ### الاستخدامات
 
   * الطرق الداخلية والسريعة وتقاطعات المرور.
-  * الأرصفة ومحطات الخدمة ومواقف السيارات.
+  * البردورات ومحطات الخدمة ومواقف السيارات.
   * المطارات المدنية والعسكرية.
 ---
 
-### Properties
+### Key features
 
-* Weather resistant: UV resistant pigments.
-* Fast drying: reduces traffic disruption.
-* Chemical resistance: resists water, oils and gasoline.
-* Mechanical strength: high abrasion resistance.
-* Reflectorizing: compatible with glass beads.
+* UV-resistant, weather-resistant pigments.
+* Fast drying to reduce traffic disruption.
+* Resists water, oils and gasoline.
+* High abrasion resistance.
+* Compatible with glass beads for reflectivity.
 
-### Uses
+### Applications
 
 * Internal roads, highways and traffic crossings.
-* Curbs, service stations and parking lots.
+* Kerbs, service stations and parking areas.
 * Civil and military airports.

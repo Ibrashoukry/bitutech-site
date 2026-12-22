@@ -1,0 +1,168 @@
+---
+import WhatsAppIcon from './WhatsAppIcon.astro';
+import { getCollection } from 'astro:content';
+import { t, type Lang } from '../i18n/ui';
+import contact from '../content/pages/contact.json';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ar = lang === 'ar';
+
+const categories = (await getCollection('categories'))
+  .filter((c) => c.id !== 'no-category')
+  .sort((a, b) => a.data.order - b.data.order);
+const allProducts = (await getCollection('products')).sort((a, b) => a.data.order - b.data.order);
+const productGroups = categories
+  .map((c) => ({
+    label: ar ? c.data.titleAr : c.data.title,
+    products: allProducts.filter((p) => p.data.category === c.id),
+  }))
+  .filter((g) => g.products.length > 0);
+
+const labelClass = ['block text-sm font-bold text-brand-navy', !ar && 'uppercase tracking-wide'];
+const inputClass =
+  'mt-2 block w-full rounded-md border border-brand-silver/60 bg-white px-3 py-2.5 text-sm text-brand-charcoal shadow-sm focus:border-brand-navy focus:outline-none focus:ring-2 focus:ring-brand-navy/30';
+const buttonClass = [
+  'inline-flex items-center justify-center gap-2 rounded-md px-6 py-3 font-bold transition',
+  !ar && 'uppercase tracking-wide',
+];
+---
+
+<!-- Submissions are handled by Netlify Forms (detected in the built HTML at deploy time). -->
+<form
+  id="contact-form"
+  name="contact"
+  method="post"
+  data-netlify="true"
+  netlify-honeypot="website"
+  data-contact-form
+  data-wa-number={contact.whatsappNumber}
+  data-wa-greeting={t(lang, 'contact.whatsappGreeting')}
+  class="mt-6 grid scroll-mt-28 gap-5 rounded-xl border border-brand-silver/40 bg-brand-offwhite p-6 sm:p-8"
+>
+  <input type="hidden" name="form-name" value="contact" />
+  <input type="hidden" name="language" value={lang} />
+  <p class="hidden" aria-hidden="true">
+    <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label>
+  </p>
+
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div>
+      <label for="name" class:list={labelClass}>{t(lang, 'contact.fieldName')} *</label>
+      <input id="name" name="name" type="text" required autocomplete="name" class={inputClass} />
+    </div>
+    <div>
+      <label for="company" class:list={labelClass}>{t(lang, 'contact.fieldCompany')}</label>
+      <input id="company" name="company" type="text" autocomplete="organization" class={inputClass} />
+    </div>
+    <div>
+      <label for="email" class:list={labelClass}>{t(lang, 'contact.fieldEmail')} *</label>
+      <input id="email" name="email" type="email" required autocomplete="email" dir="ltr" class:list={[inputClass, ar && 'text-right']} />
+    </div>
+    <div>
+      <label for="phone" class:list={labelClass}>{t(lang, 'contact.fieldPhone')} *</label>
+      <input id="phone" name="phone" type="tel" required autocomplete="tel" dir="ltr" class:list={[inputClass, ar && 'text-right']} />
+    </div>
+    <div>
+      <label for="country" class:list={labelClass}>{t(lang, 'contact.fieldCountry')}</label>
+      <input id="country" name="country" type="text" autocomplete="country-name" class={inputClass} />
+    </div>
+    <div>
+      <label for="product" class:list={labelClass}>{t(lang, 'contact.fieldProduct')}</label>
+      <select id="product" name="product" class={inputClass}>
+        <option value="General enquiry">{t(lang, 'contact.productAny')}</option>
+        {productGroups.map((g) => (
+          <optgroup label={g.label}>
+            {g.products.map((p) => (
+              <option value={p.data.title} data-product-id={p.id}>{ar ? p.data.titleAr : p.data.title}</option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+    </div>
+  </div>
+  <div>
+    <label for="message" class:list={labelClass}>{t(lang, 'contact.fieldMessage')} *</label>
+    <textarea id="message" name="message" rows="5" required class={inputClass}></textarea>
+  </div>
+
+  <div>
+    <div class="flex flex-wrap gap-3">
+      <button type="submit" class:list={[buttonClass, 'bg-brand-navy text-white hover:bg-blue-900 disabled:opacity-60']}>
+        {t(lang, 'contact.submit')}
+      </button>
+      <a
+        href={`https://wa.me/${contact.whatsappNumber}`}
+        target="_blank"
+        rel="noopener"
+        data-whatsapp-send
+        class:list={[buttonClass, 'border-2 border-brand-navy bg-white text-brand-navy hover:bg-brand-navy/5']}
+      >
+        <WhatsAppIcon class="h-5 w-5 text-[#25D366]" />
+        {t(lang, 'contact.whatsappSend')}
+      </a>
+    </div>
+    <p
+      data-form-status
+      role="status"
+      data-sending={t(lang, 'contact.sending')}
+      data-success={t(lang, 'contact.success')}
+      data-error={t(lang, 'contact.error')}
+      class="mt-4 text-sm font-semibold text-brand-navy empty:hidden"
+    ></p>
+    <p class="mt-3 text-xs text-brand-charcoal/70">{t(lang, 'contact.privacy')}</p>
+  </div>
+</form>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('form[data-contact-form]').forEach((form) => {
+    const status = form.querySelector<HTMLElement>('[data-form-status]')!;
+    const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const select = form.querySelector<HTMLSelectElement>('select[name="product"]')!;
+
+    // "Request a Quote" links arrive as /contact?product=<product id>
+    const preselect = () => {
+      const id = new URLSearchParams(location.search).get('product');
+      const option = [...select.options].find((o) => id && o.dataset.productId === id);
+      if (option) option.selected = true;
+    };
+    preselect();
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      submit.disabled = true;
+      status.textContent = status.dataset.sending!;
+      try {
+        const body = new URLSearchParams();
+        new FormData(form).forEach((value, key) => body.append(key, String(value)));
+        const res = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: body.toString(),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        form.reset();
+        status.textContent = status.dataset.success!;
+      } catch {
+        status.textContent = status.dataset.error!;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+
+    // The WhatsApp button carries over whatever has been filled in so far.
+    form.querySelector<HTMLAnchorElement>('[data-whatsapp-send]')!.addEventListener('click', (event) => {
+      const lines = [`*${form.dataset.waGreeting}*`, ''];
+      form.querySelectorAll<HTMLInputElement>('input[id], select[id], textarea[id]').forEach((field) => {
+        const value = field.value.trim();
+        const label = form.querySelector(`label[for="${field.id}"]`)?.textContent?.replace('*', '').trim();
+        if (value && label) lines.push(`*${label}:* ${value}`);
+      });
+      (event.currentTarget as HTMLAnchorElement).href =
+        `https://wa.me/${form.dataset.waNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+    });
+  });
+</script>

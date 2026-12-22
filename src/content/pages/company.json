@@ -1,12 +1,8 @@
 {
-  "addressAr": "القاهرة، مصر",
   "name": "Bitu-Tech",
-  "mapQuery": "Al Sherouk Chemicals SAE . ,شركه الشروق للكيماويات Al Khankah, Al-Qalyubia Governorate 634826",
-  "about": "Bitu-Tech is a leading Egyptian company specializing in asphalt and bitumen solutions for road construction, infrastructure development, and waterproofing projects. With years of experience serving both government and private sector clients, we deliver high-quality products backed by technical expertise and reliable nationwide logistics.",
-  "phone": "0100-101-5365",
-  "tagline": "Road Maintainance Solutions Across The Middle East and Africa",
-  "address": "Cairo, Egypt",
-  "email": "info@alsherouk.com",
-  "aboutAr": "Bitu-Tech هي شركة مصرية رائدة متخصصة في حلول الأسفلت والبيتومين لبناء الطرق وتطوير البنية التحتية ومشاريع العزل المائي. مع سنوات من الخبرة في خدمة العملاء من القطاعين الحكومي والخاص، نقدم منتجات عالية الجودة مدعومة بالخبرة الفنية والخدمات اللوجستية الموثوقة على مستوى الجمهورية.",
-  "taglineAr": "حلول صيانة الطرق في جميع أنحاء الشرق الأوسط وأفريقيا"
+  "nameAr": "بيتو-تيك",
+  "tagline": "Road Maintenance Solutions Across the Middle East, Africa and the USA",
+  "taglineAr": "حلول رصف وصيانة الطرق في الشرق الأوسط وأفريقيا والولايات المتحدة",
+  "about": "Bitu-Tech, by Al Sherouk Chemicals S.A.E, manufactures road paving, repair, road marking and waterproofing materials and exports them to the Middle East, Africa and the USA.",
+  "aboutAr": "بيتو-تيك من شركة الشروق للكيماويات ش.م.م: مواد متخصصة في حلول رصف وصيانة الطرق والعزل المائي وعلامات الطرق، نصدّرها إلى الشرق الأوسط وأفريقيا والولايات المتحدة."
 }

@@ -13,7 +13,7 @@ import homeData from '../../content/pages/home.json';
 
 const lang = 'ar' as const;
 
-const company = companyData as { name: string; taglineAr: string; aboutAr: string };
+const company = companyData as { nameAr: string; taglineAr: string; aboutAr: string };
 
 const allProducts = await getCollection('products');
 const allCategories = await getCollection('categories');
@@ -41,7 +41,7 @@ const home = homeData;
 ---
 
 <Base
-  title={`${company.name} — ${company.taglineAr}`}
+  title={`${company.nameAr} — ${company.taglineAr}`}
   description={company.aboutAr}
   lang={lang}
 >
@@ -52,7 +52,7 @@ const home = homeData;
     <section class="relative isolate overflow-hidden bg-brand-navy">
       <img
         src={home.heroImage || '/images/hero-image.jpeg'}
-        alt=""
+        alt={t(lang, 'home.heroAlt')}
         class="absolute inset-0 h-full w-full object-cover"
         loading="eager"
         decoding="async"
@@ -60,10 +60,10 @@ const home = homeData;
       <div class="absolute inset-0 bg-gradient-to-r from-brand-navy/30 via-transparent to-transparent rtl:bg-gradient-to-l"></div>
 
       <div class="relative flex min-h-[42vh] items-center py-8 sm:min-h-[460px] sm:py-12 lg:min-h-[520px]">
-        <div class="max-w-[clamp(14rem,62vw,34rem)] rounded-e-full bg-brand-navy/75 py-[clamp(1rem,2.2vw,2.75rem)] pe-[clamp(2.5rem,7vw,6rem)] ps-[clamp(0.875rem,2.5vw,3rem)] text-white shadow-2xl backdrop-blur-md">
-          <p class="text-[clamp(0.75rem,1.2vw,0.875rem)] font-bold text-white">
+        <div class="max-w-[clamp(14rem,62vw,34rem)] rounded-e-[3.5rem] sm:rounded-e-full bg-brand-navy/75 py-[clamp(1rem,2.2vw,2.75rem)] pe-[clamp(2.5rem,7vw,6rem)] ps-[clamp(0.875rem,2.5vw,3rem)] text-white shadow-2xl backdrop-blur-md">
+          {bi(home, lang, 'heroEyebrow') && (<p class="text-[clamp(0.75rem,1.2vw,0.875rem)] font-bold text-white">
             {bi(home, lang, 'heroEyebrow')}
-          </p>
+          </p>)}
           <h1 class="mt-2 font-display text-[clamp(1.125rem,3.3vw,2.375rem)] sm:mt-3 font-extrabold leading-[1.15] tracking-tight text-white">
             {bi(home, lang, 'heroTitle')}
           </h1>
@@ -95,10 +95,10 @@ const home = homeData;
     <section class="bg-white pb-20 pt-8 sm:pb-24 sm:pt-12">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-2xl text-center">
-          <p class="text-base font-bold text-brand-navy">
+          {bi(home, lang, 'productsEyebrow') && (<p class="text-base font-bold text-brand-navy">
             {bi(home, lang, 'productsEyebrow')}
-          </p>
-          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
+          </p>)}
+          <h2 class="mt-3 font-display text-3xl font-extrabold !leading-snug tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
             {bi(home, lang, 'productsTitle')}
           </h2>
           <p class="mt-4 text-base text-brand-charcoal/80">
@@ -163,10 +163,10 @@ const home = homeData;
     <section class="bg-brand-offwhite py-20 sm:py-24">
       <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
         <div>
-          <p class="text-base font-bold text-brand-navy">
+          {bi(home, lang, 'snippetEyebrow') && (<p class="text-base font-bold text-brand-navy">
             {bi(home, lang, 'snippetEyebrow')}
-          </p>
-          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
+          </p>)}
+          <h2 class="mt-3 font-display text-3xl font-extrabold !leading-snug tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
             {bi(home, lang, 'snippetTitle')}
           </h2>
           <div class="prose-bitutech mt-6 space-y-4">
@@ -204,10 +204,10 @@ const home = homeData;
     <section class="bg-white py-20 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-2xl text-center">
-          <p class="text-base font-bold text-brand-navy">
+          {bi(home, lang, 'projectsEyebrow') && (<p class="text-base font-bold text-brand-navy">
             {bi(home, lang, 'projectsEyebrow')}
-          </p>
-          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
+          </p>)}
+          <h2 class="mt-3 font-display text-3xl font-extrabold !leading-snug tracking-tight text-brand-navy sm:text-4xl lg:text-5xl">
             {bi(home, lang, 'projectsTitle')}
           </h2>
           <p class="mt-4 text-base text-brand-charcoal/80">
@@ -238,7 +238,7 @@ const home = homeData;
         {homepageProjects.length > 0 && (
           <div class="mt-12 text-center">
             <a
-              href={localePath(lang, '/projects')}
+              href={localePath(lang, '/services')}
               class="inline-flex items-center justify-center gap-2 rounded-md border-2 border-brand-navy px-6 py-3 font-bold text-brand-navy transition hover:bg-brand-navy hover:text-white"
             >
               {t(lang, 'cta.viewAllProjects')}

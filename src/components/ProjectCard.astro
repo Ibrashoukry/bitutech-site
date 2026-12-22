@@ -9,7 +9,7 @@ export interface Props {
 }
 
 const { title, slug, image, lang } = Astro.props;
-const href = localePath(lang, `/projects/${slug}`);
+const href = localePath(lang, `/services/${slug}`);
 ---
 
 <a
@@ -19,7 +19,7 @@ const href = localePath(lang, `/projects/${slug}`);
   {image ? (
     <img
       src={image}
-      alt={title}
+      alt=""
       class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
       loading="lazy"
     />

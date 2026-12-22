@@ -11,35 +11,27 @@ const { lang } = Astro.props;
 const navItems: { key: Parameters<typeof t>[1]; href: string }[] = [
   { key: 'nav.home', href: localePath(lang, '/') },
   { key: 'nav.products', href: localePath(lang, '/products') },
-  { key: 'nav.projects', href: localePath(lang, '/projects') },
+  { key: 'nav.projects', href: localePath(lang, '/services') },
   { key: 'nav.contact', href: localePath(lang, '/contact') },
   { key: 'nav.about', href: localePath(lang, '/about') },
 ];
+
+const logo = lang === 'ar' ? { src: '/images/logo-ar.png', width: 718 } : { src: '/images/logo-en.png', width: 715 };
 
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---
 
 <header class="sticky top-0 z-50 border-b border-brand-navy/10 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/70">
   <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1.5 sm:px-6 lg:px-8 lg:py-3" aria-label={t(lang, 'nav.menu')}>
-    <div class="flex items-center gap-2.5 lg:gap-4" dir="ltr">
+    <a href={localePath(lang, '/')} class="flex-shrink-0">
       <img
-        src="/images/alsherouk-logo.png"
-        alt="Alsherouk"
-        width="80"
-        height="80"
-        class="h-10 w-10 object-contain lg:h-20 lg:w-20"
+        src={logo.src}
+        alt={t(lang, 'brand.logoAlt')}
+        width={logo.width}
+        height="240"
+        class="h-10 w-auto lg:h-14"
       />
-      <span class="h-8 w-px bg-brand-navy/25 lg:h-16" aria-hidden="true"></span>
-      <a href={localePath(lang, '/')} class="flex items-center" aria-label="Bitu-Tech">
-        <img
-          src="/images/logo.png"
-          alt="Bitu-Tech"
-          width="80"
-          height="80"
-          class="h-10 w-10 object-contain lg:h-20 lg:w-20"
-        />
-      </a>
-    </div>
+    </a>
 
     <ul class="hidden items-center gap-1 lg:flex">
       {navItems.map(({ key, href }) => {

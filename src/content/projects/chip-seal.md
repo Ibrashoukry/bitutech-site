@@ -1,68 +1,50 @@
 ---
 title: Chip Seal
 titleAr: شيب سيل
-image: /images/uploads/WhatsApp Image 2026-05-13 at 15.04.53.jpeg
+image: /images/uploads/chip-seal-application.jpeg
 gallery:
-  - /images/uploads/WhatsApp Image 2026-08-27 at 02.04.26 (2).jpeg
-  - /images/uploads/IMG_6095.png
-  - /images/uploads/WhatsApp Image 2026-08-27 at 02.04.26 (4).jpeg
-  - /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27.jpeg
-  - /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (5).jpeg
-pdfEn: /images/uploads/Datasheets/Services/Chip Seal EN.pdf
-pdfAr: /images/uploads/Datasheets/Services/Chip Seal AR.pdf
+  - /images/uploads/preformed-thermoplastic-road-signs.jpeg
+  - /images/uploads/chip-seal-emulsion-sprayer.png
+  - /images/uploads/surface-treatment-paving-machine.jpeg
+  - /images/uploads/bitugrid-d-mesh.jpeg
+  - /images/uploads/bituflex-carton.jpeg
+pdfEn: /images/uploads/Datasheets/chip-seal-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/chip-seal-tds-ar.pdf
 featured: true
 bodyAr: |
-  ##### هي معالجة سطحية تجمع بين مستحلب الأسفلت المعدّل (المعدّل بالبوليمر) والركام بهدف تكوين طبقة متينة ومقاومة للانزلاق.
+  الشيب سيل معالجة سطحية تجمع بين مستحلب أسفلتي معدل بالبوليمر والركام لتكوين طبقة سطحية متينة ومقاومة للانزلاق.
 
-  ## اﻟﻤﺰاﻳﺎ
+  ## الطرق الحضرية الجديدة منخفضة التكلفة
 
-  ##### • مشاريع الطرق الحضرية منخفضة التكلفة الجديدة:
+  * مثالي للشوارع السكنية وطرق الخدمة والوصلات الريفية.
+  * تنفيذ سريع باستخدام معدات بسيطة.
+  * يقلل تكلفة الإنشاء الأولية بنسبة تصل إلى 50٪ مقارنة بالأسفلت الساخن.
+  * مناسب لحركة المرور المنخفضة إلى المتوسطة.
+  * يمكن تنفيذ عدة طبقات لزيادة السماكة والمتانة في المناطق ذات الحركة الكثيفة.
 
-  ##### • مثالي للشوارع السكنية والطرق الخدمية والروابط الريفية .
+  ## المعالجة السطحية للأسفلت القديم
 
-  ##### • تنفيذ سريع باستخدام معدات بسيطة.
-
-  ##### • يقلل التكلفة الإنشائية الأولية بنسبة تصل إلى %50
-
-  ##### مقارنةً ابلأسفلت الساخن .
-
-  ##### • مناسب لحركة مرور منخفضة إلى متوسطة.
-
-  ##### • يمكن استخدام عدة طبقات من التشيب سيل لبناء سماكة ومتانة إضافية في المناطق ذات الحركة
-
-  ##### الكثيفة.
-
-  ##### • معالجة سطحية للأسفلت القديم:
-
-  ##### • يسد الشقوق ويمنع تسرب المياه.
-
-  ##### • يعيد ملمس السطح ومقاومة الانزلاق.
-
-  ##### • يعدّد عمر الرصيف من 3 إلى 5 سنوات.
-
-  ##### • يمكن تطبيقه على الأسطح الأسفلتية المؤكسدة أو المتدهورة.
-
-  ##### • توفر طبقتان أو ثلاث من التشيب سيل أداءً محسنًا على الأرصفة المتدهورة.
+  * يسد الشروخ ويمنع تسرب المياه.
+  * يعيد ملمس السطح ومقاومة الانزلاق.
+  * يطيل عمر الرصف من 3 إلى 5 سنوات.
+  * يمكن تطبيقه على الأسطح الأسفلتية المؤكسدة أو المتدهورة.
+  * توفر طبقتان أو ثلاث طبقات أداءً أفضل على الرصف المتضرر.
 ---
 
-##### Chip seal is a surface treatment that combines a polymer-modified asphalt emulsion with aggregate to build a durable, skid-resistant wearing course.
+Chip seal is a surface treatment that combines a polymer-modified asphalt emulsion with aggregate to build a durable, skid-resistant wearing course.
 
-## Advantages
+## New low-cost urban roads
 
-##### • New low-cost urban road projects: ideal for residential streets, service roads and rural links.
+* Ideal for residential streets, service roads and rural links.
+* Fast to build with simple equipment.
+* Cuts initial construction cost by up to 50% compared with hot mix asphalt.
+* Suitable for low to medium traffic.
+* Several layers can be built up for extra thickness and durability in heavier-traffic areas.
 
-##### • Fast to build with simple equipment.
+## Surface treatment of old asphalt
 
-##### • Cuts initial construction cost by up to 50% compared with hot-mix asphalt.
-
-##### • Suitable for low to medium traffic.
-
-##### • Several chip seal layers can be built up for extra thickness and durability on heavier-traffic areas.
-
-##### • Surface treatment of old asphalt: seals cracks and stops water getting in.
-
-##### • Restores surface texture and skid resistance.
-
-##### • Extends pavement life by 3 to 5 years.
-
-##### • Can be applied on oxidized or worn asphalt surfaces; two or three layers give better performance on damaged pavements.
+* Seals cracks and stops water getting in.
+* Restores surface texture and skid resistance.
+* Extends pavement life by 3 to 5 years.
+* Can be applied on oxidised or worn asphalt surfaces.
+* Two or three layers give better performance on damaged pavements.

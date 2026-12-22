@@ -1,38 +1,40 @@
 ---
-title: SHOCOAT
-titleAr: شوكوت
-description: 'SHOCOAT - is water based viscous bitumen emulsion.  shocoat dries to a black, tough, flexible waterproof coat capable of resisting water/vapour.'
-descriptionAr: شوكوات هو مستحلب ماء لزج من البيتومين. يجف شوكات إلى طبقة مقاومة للماء سوداء صلبة ومرنة قادرة على مقاومة الماء / البخار.
-category: waterproofing
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (7).jpeg
-pdfEn: /images/uploads/Datasheets/Shocoat/SHOCOAT-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shocoat/SHOCOAT-AR.pdf
+title: "SHOCOAT"
+titleAr: "شوكوت"
+description: "SHOCOAT is a water-based, viscous bitumen emulsion. It dries to a black, tough, flexible waterproof coat that resists water and vapour."
+descriptionAr: "شوكوت مستحلب بيتوميني لزج مائي الأساس، يجف ليشكل طبقة سوداء قوية ومرنة تقاوم المياه والبخار."
+category: "waterproofing"
+image: "/images/uploads/shocoat-packaging-range.jpeg"
+pdfEn: "/images/uploads/Datasheets/shocoat-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shocoat-tds-ar.pdf"
 bodyAr: |
+  ### المميزات الرئيسية
+
+  * سهل التطبيق دون تسخين.
+  * مادة مائية الأساس منخفضة التكلفة.
+  * يقاوم أيونات الكلوريد والكبريتات في المياه الجوفية.
+  * يلتصق بالخرسانة والمعدن والخشب والفلين ومعظم ألواح العزل.
+  * غير قابل للاشتعال.
+
   ### الاستخدامات
 
-  * كغشاء مقاوم للرطوبة.
-  * بمثابة بخار مانع للتسرب من أجل تشققات الشعر في الأسطح الخرسانية / الخشبية.
-  * لحماية الخرسانة تحت الأرض من هجوم الملح.
-  * كمادة عازلة للأغراض العامة.
-
-  ### مزايا
-
-  * سهل التطبيق: يستخدم المنتج بدون تسخين.
-  * منخفضة التكلفة: أساس مائي
-  * مقاوم للمواد الكيميائية : يقاوم هجوم أيونات الكلوريد والكبريتات الموجودة في المياه الجوفية.
-  * متعدد الاستخدامات : يلتصق بمجموعة كبيرة من المواد بما في ذلك الخرسانة والمعدن والخشب والفلين ومعظم الألواح العازلة. آمن: المنتج غير قابل للاشتعال
+  * غشاء مانع للرطوبة.
+  * عازل بخار للشروخ الشعرية في الأسطح الخرسانية والخشبية.
+  * حماية الخرسانة تحت الأرض من تأثير الأملاح.
+  * العزل المائي للأغراض العامة.
 ---
 
-### USES
+### Key features
 
-* As a damp-proof membrane.
-* As a vapor seal for the hair cracks of concrete/ wood surfaces.
-* For protection of below ground concrete from salt attack.
-* As a general purposes waterproofing material.
+* Easy to apply, with no heating needed.
+* Low-cost, water-based material.
+* Resists chloride and sulphate ions in ground water.
+* Adheres to concrete, metal, wood, cork and most insulating boards.
+* Non-flammable.
 
-### ADVANTAGES
+### Applications
 
-* Easy to apply: Product is used without heating.
-* Low cost: Water based
-* Chemical resistant: Resists attack by chloride and sulphate ions present in ground water.
-* Versatile: Adhere to a wide range of materials including concrete, metal, wood, cork and most insulating boards. Safe: Product is non-flammable
+* Damp-proof membrane.
+* Vapour seal for hair cracks in concrete and wood surfaces.
+* Protection of below-ground concrete from salt attack.
+* General-purpose waterproofing.

@@ -1,49 +1,107 @@
 {
-  "storyEyebrow": "Our Story",
-  "storyEyebrowAr": "قصتنا",
-  "storyTitle": "Built for Egypt's roads.",
-  "storyTitleAr": "مصنوعون لطرق مصر.",
-  "storyBody1": "Al Sherouk. Chemical Company S.A.E. was established in 2002 in. Cairo, Egypt. It started as bitumen traders and exporters to almost all over the World. By 2004 owned our own cargo vessels as to facilitate - our trading business especially in the region of Africa and the Middle East. Later by 2004 it developed quickly in the industry for manufacturing high quality modified bitumen for construction in the field of waterproofing as well as road paving, with an Italian technology under an Egyptian",
-  "storyBody1Ar": "Bitu-Tech هي شركة مصرية رائدة متخصصة في حلول الأسفلت والبيتومين لبناء الطرق وتطوير البنية التحتية ومشاريع العزل المائي. مع سنوات من الخبرة في خدمة العملاء من القطاعين الحكومي والخاص، نقدم منتجات عالية الجودة مدعومة بالخبرة الفنية والخدمات اللوجستية الموثوقة على مستوى الجمهورية.",
-  "storyBody2": "",
-  "storyBody2Ar": "",
-  "storyBody3": "",
-  "storyBody3Ar": "",
+  "heading": "About Bitu-Tech",
+  "headingAr": "عن بيتو-تيك",
+  "lead": "Road and waterproofing solutions, trusted across the Middle East, Africa and the USA since 2002.",
+  "leadAr": "حلول الطرق والعزل المائي الموثوقة في الشرق الأوسط وأفريقيا والولايات المتحدة منذ عام 2002.",
+  "whoTitle": "Who we are",
+  "whoTitleAr": "من نحن",
+  "whoBody1": "Bitu-Tech is the brand of Al Sherouk Chemicals S.A.E, a manufacturer and exporter of materials for road construction, maintenance and waterproofing.",
+  "whoBody1Ar": "بيتو-تيك هي العلامة التجارية لشركة الشروق للكيماويات ش.م.م، وهي شركة مصنعة ومصدرة لمواد إنشاء الطرق وصيانتها والعزل المائي.",
+  "whoBody2": "From our facility in Al Khankah, Qalyubia, we produce and supply paving emulsions, road repair materials, joint sealants, geogrids, asphalt modifiers, concrete admixtures, road marking products and waterproofing systems. We serve contractors, distributors, government authorities and private developers in export markets across the Middle East, Africa and the USA, as well as at home in Egypt.",
+  "whoBody2Ar": "من مصنعنا في الخانكة بمحافظة القليوبية، ننتج ونورد مستحلبات الرصف ومواد إصلاح الطرق ومواد ملء الفواصل وشبكات التسليح ومحسنات الأسفلت وإضافات الخرسانة ومنتجات علامات الطرق وأنظمة العزل المائي. نخدم المقاولين والموزعين والجهات الحكومية والمطورين من القطاع الخاص في أسواق التصدير بالشرق الأوسط وأفريقيا والولايات المتحدة، إلى جانب السوق المصرية.",
+  "storyTitle": "Our story",
+  "storyTitleAr": "قصتنا",
+  "storyBody1": "Al Sherouk Chemicals was founded in Cairo in 2002 as a bitumen trading and export company, so international trade has been part of our business from day one. By 2004, we had invested in our own cargo vessels to secure reliable shipments for our customers abroad.",
+  "storyBody1Ar": "تأسست شركة الشروق للكيماويات في القاهرة عام 2002 كشركة لتجارة وتصدير البيتومين، ولذلك كانت التجارة الدولية جزءًا من أعمالنا منذ اليوم الأول. وبحلول عام 2004 كنا قد استثمرنا في سفن شحن خاصة بنا لضمان وصول الشحنات بانتظام إلى عملائنا في الخارج.",
+  "storyBody2": "That experience in road materials led us into manufacturing. Using Italian technology, we began producing our own specialised road and waterproofing materials. Today, under the Bitu-Tech brand, we offer more than 30 products across eight categories and export them to customers in the Middle East, Africa and the USA.",
+  "storyBody2Ar": "قادتنا هذه الخبرة في مواد الطرق إلى التصنيع. وباستخدام تكنولوجيا إيطالية بدأنا إنتاج موادنا المتخصصة للطرق والعزل المائي. واليوم، تحت العلامة التجارية بيتو-تيك، نقدم أكثر من 30 منتجًا في ثماني فئات ونصدرها إلى عملائنا في الشرق الأوسط وأفريقيا والولايات المتحدة.",
   "storyImage": "",
   "storyVideoUrl": "",
-  "whyTitle": "Why Choose Bitu-Tech",
-  "whyTitleAr": "لماذا تختار Bitu-Tech",
-  "whyLead": "A combination of technical depth, supply reliability, and nationwide reach that infrastructure projects depend on.",
-  "whyLeadAr": "مزيج من العمق التقني وموثوقية التوريد والتغطية على مستوى الجمهورية تعتمد عليه مشاريع البنية التحتية.",
+  "whatTitle": "What we do",
+  "whatTitleAr": "ماذا نفعل",
+  "whatItems": [
+    {
+      "title": "Manufacturing and export",
+      "titleAr": "التصنيع والتصدير",
+      "body": "Road and waterproofing materials produced at our own facility and shipped to the Middle East, Africa and the USA, with full export packing and documentation.",
+      "bodyAr": "مواد للطرق والعزل المائي ننتجها في مصنعنا ونشحنها إلى الشرق الأوسط وأفريقيا والولايات المتحدة، مع تغليف ومستندات التصدير كاملة."
+    },
+    {
+      "title": "Complete product range",
+      "titleAr": "مجموعة منتجات متكاملة",
+      "body": "Paving emulsions, road repairs, expansion joints and sealants, geogrid and fiber mesh, asphalt modifiers, concrete admixtures, road safety and marking, and waterproofing.",
+      "bodyAr": "مستحلبات الرصف، وإصلاح الطرق، وفواصل التمدد وموانع التسرب، وشبك تسليح الطرق، ومحسنات الأسفلت، وإضافات الخرسانة، وسلامة وعلامات الطرق، والعزل المائي."
+    },
+    {
+      "title": "Application services",
+      "titleAr": "خدمات التنفيذ",
+      "body": "On-site application in Egypt, including chip seal.",
+      "bodyAr": "التنفيذ بالموقع داخل مصر، بما في ذلك الشيب سيل."
+    },
+    {
+      "title": "Technical support",
+      "titleAr": "الدعم الفني",
+      "body": "Help with product selection, specifications and on-site application.",
+      "bodyAr": "المساعدة في اختيار المنتج والمواصفات والتطبيق في الموقع."
+    }
+  ],
+  "missionTitle": "Our mission",
+  "missionTitleAr": "رسالتنا",
+  "missionBody": "To give road builders wherever they work reliable, high-performance materials and the technical support to use them well, so roads last longer and cost less to maintain.",
+  "missionBodyAr": "أن نوفر لشركات إنشاء الطرق أينما عملت مواد موثوقة عالية الأداء والدعم الفني اللازم لاستخدامها على أفضل وجه، لتدوم الطرق عمرًا أطول وبتكلفة صيانة أقل.",
+  "visionTitle": "Our vision",
+  "visionTitleAr": "رؤيتنا",
+  "visionBody": "To be a trusted international name in road construction and maintenance materials, growing from our base in Egypt into new markets across the Middle East, Africa and the Americas.",
+  "visionBodyAr": "أن نكون اسمًا دوليًا موثوقًا في مواد إنشاء الطرق وصيانتها، انطلاقًا من قاعدتنا في مصر إلى أسواق جديدة في الشرق الأوسط وأفريقيا والأمريكتين.",
+  "whyTitle": "Why choose Bitu-Tech",
+  "whyTitleAr": "لماذا تختار بيتو-تيك",
   "whyVideoUrl": "",
   "features": [
     {
-      "icon": "barrel",
-      "title": "Quality Assurance",
-      "titleAr": "ضمان الجودة",
-      "body": "Every batch is tested against penetration, softening point, and viscosity specs before it leaves the depot.",
-      "bodyAr": "يتم اختبار كل دفعة وفق مواصفات الاختراق ونقطة اللين واللزوجة قبل خروجها من المستودع."
+      "icon": "grid",
+      "title": "One source for the whole job",
+      "titleAr": "مصدر واحد للمشروع كله",
+      "body": "From prime and tack coats to crack sealing, road marking and waterproofing, one supplier covers every stage.",
+      "bodyAr": "من طبقات التشريب واللصق إلى ملء الشروخ وعلامات الطرق والعزل المائي، مورد واحد يغطي كل مرحلة."
     },
     {
-      "icon": "shovel",
-      "title": "Technical Expertise",
-      "titleAr": "الخبرة الفنية",
-      "body": "Our engineers advise on grade selection, mix design, and application technique for each site condition.",
-      "bodyAr": "يقدم مهندسونا الاستشارة في اختيار الدرجة وتصميم الخلطة وتقنية التطبيق وفق ظروف كل موقع."
-    },
-    {
-      "icon": "road",
-      "title": "Nationwide Coverage",
-      "titleAr": "تغطية على مستوى الجمهورية",
-      "body": "Logistics network reaching every governorate in Egypt — from the Delta to Upper Egypt and the Red Sea coast.",
-      "bodyAr": "شبكة لوجستية تصل إلى كل محافظات مصر — من الدلتا إلى الصعيد وساحل البحر الأحمر."
+      "icon": "modifier",
+      "title": "Tested quality",
+      "titleAr": "جودة مختبرة",
+      "body": "Every batch is checked in our laboratory against ASTM and Egyptian specifications before it leaves the factory.",
+      "bodyAr": "تُفحص كل دفعة في معملنا وفق المواصفات الأمريكية (ASTM) والمواصفات المصرية قبل خروجها من المصنع."
     },
     {
       "icon": "truck",
-      "title": "Reliable Delivery",
-      "titleAr": "توريد موثوق",
-      "body": "Heated tankers and on-time scheduling keep your paving crews productive and project timelines intact.",
-      "bodyAr": "صهاريج مسخّنة وجدولة في الموعد تحافظ على إنتاجية فرق الرصف وعلى مواعيد المشروع."
+      "title": "Proven export experience",
+      "titleAr": "خبرة تصديرية مثبتة",
+      "body": "Exporting since 2002, we ship regularly to customers in the Middle East, Africa and the USA.",
+      "bodyAr": "نصدّر منذ عام 2002، ونشحن بانتظام إلى عملائنا في الشرق الأوسط وأفريقيا والولايات المتحدة."
+    },
+    {
+      "icon": "safety",
+      "title": "Technical expertise",
+      "titleAr": "خبرة فنية",
+      "body": "Our engineers help you choose the right product and support application on site.",
+      "bodyAr": "يساعدك مهندسونا في اختيار المنتج المناسب ويدعمون التطبيق في الموقع."
+    },
+    {
+      "icon": "barrel",
+      "title": "Export-ready service",
+      "titleAr": "خدمة جاهزة للتصدير",
+      "body": "We handle export packing, certificates of origin, product documentation and shipping, and we also deliver to projects across Egypt.",
+      "bodyAr": "نتولى تغليف التصدير وشهادات المنشأ ومستندات المنتجات والشحن، كما نورد للمشاريع في جميع أنحاء مصر."
+    },
+    {
+      "icon": "road",
+      "title": "Over 20 years of experience",
+      "titleAr": "أكثر من 20 عامًا من الخبرة",
+      "body": "We have supplied road projects at home and abroad since 2002.",
+      "bodyAr": "نورد لمشاريع الطرق داخل مصر وخارجها منذ عام 2002."
     }
-  ]
+  ],
+  "closingTitle": "Planning a road or waterproofing project?",
+  "closingTitleAr": "هل تخطط لمشروع طرق أو عزل مائي؟",
+  "closingBody": "Whether you are in Egypt or abroad, talk to our team for product advice, export pricing and a quotation.",
+  "closingBodyAr": "سواء كنت داخل مصر أو خارجها، تحدث إلى فريقنا للحصول على استشارة بشأن المنتجات وأسعار التصدير وعرض سعر."
 }

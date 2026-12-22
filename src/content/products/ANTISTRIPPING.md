@@ -1,14 +1,35 @@
 ---
-title: ANTISTRIPPING
-titleAr: ANTISTRIPPING
-description: The anti-stripping agent is free of aromatic oils very dangerous to human health and is stable at the high storage temperatures of the bitumen.
-descriptionAr: العامل المضاد للتقشير خالي من الزيوت العطرية التي تشكل خطورة كبيرة على صحة الإنسان ومستقر عند درجات حرارة تخزين البيتومين العالية.
-category: bitumen-modifiers
-image: ''
+title: "ANTISTRIPPING"
+titleAr: "ANTISTRIPPING"
+description: "ANTISTRIPPING is a liquid anti-stripping agent for hot mix asphalt. It gives a strong, lasting bond between bitumen and aggregate in all application conditions."
+descriptionAr: "ANTISTRIPPING مادة سائلة مانعة للتقشر للخلطات الأسفلتية الساخنة، تمنح ترابطًا قويًا ودائمًا بين البيتومين والركام في جميع ظروف التطبيق."
+category: "asphalt-modifiers"
+pdfEn: "/images/uploads/Datasheets/antistripping-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/antistripping-tds-ar.pdf"
 bodyAr: |
-  يضمن أعلى معايير الأداء ورابط إجمالي ثابت تمامًا في أي حالة من حالات التطبيق ؛ علاوة على ذلك ، يحسن المنتج قابلية تشغيل الخرسانة الإسفلتية
-pdfEn: /images/uploads/Datasheets/Antistripping/Antistripping-EN.pdf
-pdfAr: /images/uploads/Datasheets/Antistripping/Antistripping-AR.pdf
+  ### المميزات الرئيسية
+
+  * ترابط ثابت بين البيتومين والركام يقاوم أضرار الرطوبة.
+  * ثبات عند درجات حرارة تخزين البيتومين العالية.
+  * تحسين قابلية تشغيل الخلطة الأسفلتية.
+  * خالية من الزيوت العطرية الضارة بصحة الإنسان.
+
+  ### الاستخدامات
+
+  * طبقات الأسفلت الساخن السطحية والرابطة والأساس.
+  * البيتومين العادي والمعدل بالبوليمر.
+  * الخلطات ذات الركام المعرض للتقشر.
 ---
 
-It ensures the highest standards of performance and a perfectly stable bitumen-aggregate bond in any condition of application; furthermore, the product improves the workability of the asphalt concrete.
+### Key features
+
+* Stable bitumen-aggregate bond that resists moisture damage.
+* Stable at the high storage temperatures of bitumen.
+* Improves the workability of the asphalt mix.
+* Free of aromatic oils harmful to human health.
+
+### Applications
+
+* Hot mix asphalt wearing, binder and base courses.
+* Normal and polymer-modified bitumen.
+* Mixes with aggregates prone to stripping.

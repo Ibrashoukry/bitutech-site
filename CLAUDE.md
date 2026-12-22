@@ -16,10 +16,12 @@ Persistent log for the Bitu-Tech website. Update it after each work session so a
 - Then have Egypt contacts re-test (also with DNS `1.1.1.1`/`8.8.8.8`, and mobile data vs WiFi).
 - Already done defensively: Google Fonts self-hosted (no external runtime requests).
 
-**Open content issues (fix in TinaCMS or ask user):**
-- Chip Seal service (`src/content/projects/chip-seal.md`, renamed from test entry `gfhjgfj.md`; 301 redirects in `netlify.toml`) has no Arabic write-up yet.
-- `GEOGRID.md` `descriptionAr` is a copy of Bitugrid-D's Arabic text (wrong product).
-- `ANTISTRIPPING` and `GEOGRID` currently have no image; `SHOCOAT` and `SHOCOAT-R` share the same photo.
+**Review of 2026-12-15 (`bitu-website-review.docx`) — implemented 2026-12-22. Still open, needs the user:**
+- **Netlify Forms:** enable form detection and add an email notification to info@bitu-tech.com, then send a test message after deploy.
+- **MX before domain move:** `bitu-tech.com` MX points to the apex (192.250.229.216, old cPanel). Pointing the apex at Netlify without first moving MX to a hostname that still resolves to the old mail server **breaks info@bitu-tech.com**.
+- Photos missing for 13 products (BITUFLEX C, BITUMASTIC H, BITUROLL, CONFLEX CJ, GEOGRID, ANTISTRIPPING, GLASS FIBER, SHO PP FIBER, SHOCRETE 750, SHOCRETE AIR, SHOMARK 2K, SHOMARK AC, THERMATEX); SHOCOAT and SHOCOAT R share one. GREEN MIX photo shows another brand ("RECYC-EMULSE"). Chip Seal gallery contains unrelated photos (road signs, BITUFLEX box, geogrid).
+- No TDS for ROAD STUDS and Surface Treatment Emulsions. BITUJOINT's TDS is titled "SHOJOINT". TDS PDFs still show alsherouk.com contacts.
+- More services with text/photos; native Arabic proofread; vector / white / one-colour logos ("S.A.E." full stop).
 
 **After that:** Phase 7 polish & verify (see bottom).
 
@@ -27,11 +29,11 @@ Persistent log for the Bitu-Tech website. Update it after each work session so a
 
 ## Project Snapshot
 
-- **Company:** Bitu-Tech (bitu-tech.com) — Egyptian road-maintenance / asphalt, bitumen, waterproofing & construction-chemicals products. Brand name is always written **"Bitu-Tech"** (with hyphen), including inside Arabic copy.
+- **Company:** Bitu-Tech (bitu-tech.com) — Egyptian road-maintenance / asphalt, bitumen, waterproofing & construction-chemicals products. Brand of **Al Sherouk Chemicals S.A.E**. Written **"Bitu-Tech"** in English and **"بيتو-تيك"** in Arabic (company: الشروق للكيماويات ش.م.م). The company does **not** sell bitumen: never describe it as a bitumen supplier (company history and product ingredients are fine).
 - **Stack:** Astro 6 + Tailwind v4 (`@tailwindcss/vite`, CSS-first `@theme` in `src/styles/global.css`) + **TinaCMS** + `@astrojs/sitemap` + `marked` (renders Arabic markdown bodies).
 - **Hosting:** **Netlify** — `netlify.toml` runs `npm run build` (= `tinacms build && astro build`), publishes `dist/`, Node 22. Netlify env needs `TINA_PUBLIC_CLIENT_ID` / `TINA_TOKEN` (Tina Cloud). Content edits made in Tina are committed to `main` ("TinaCMS content update") and trigger a redeploy.
 - **Site URL (configured):** https://www.bitu-tech.com
-- **Contact:** phone `0100-101-5365` · email `info@alsherouk.com` · WhatsApp `201001015365` (all editable in `contact.json`).
+- **Contact:** phone `+20 100 101 5365` · email `info@bitu-tech.com` · WhatsApp `201001015365` (all editable in `contact.json`).
 - **Languages:** English at `/…`, Arabic at `/ar/…` (Astro i18n, `prefixDefaultLocale: false`). Every page has an EN file and a near-identical AR file under `src/pages/ar/` — **always change both.**
 
 ## Commands
@@ -49,12 +51,12 @@ Schemas: `src/content.config.ts` (Astro) and `tina/config.ts` (CMS editor UI) �
 
 | Collection | Location | Notes |
 |---|---|---|
-| `categories` | `src/content/categories/*.json` | `title`, `titleAr`, `icon`, `order`. 9 categories. `no-category.json` is special: products assigned to it are **hidden** from the public site. |
-| `products` | `src/content/products/*.md` | 33 products. `title`, `titleAr` (product names stay English even in AR), `description(Ar)`, `category` (category file slug), `image`, `pdfEn`, `pdfAr` (datasheets), `order`, Markdown body (EN), `bodyAr` (Arabic markdown, falls back to EN body). In Tina, `category` is a reference field transformed to/from slug. |
+| `categories` | `src/content/categories/*.json` | `title`, `titleAr`, `icon`, `order`. 9 categories (`bitumen-modifiers` was renamed `asphalt-modifiers`). `no-category.json` is special: products assigned to it are **hidden** from the public site. |
+| `products` | `src/content/products/*.md` | 33 products. `title`, `titleAr` (product names stay English even in AR), `description(Ar)`, `category` (category file slug), `image`, `pdfEn`, `pdfAr` (datasheets), `order`, Markdown body (EN: `### Key features` 3-5 bullets + `### Applications`; no packaging/specs, those live in the TDS), `bodyAr` (Arabic markdown, falls back to EN body). In Tina, `category` is a reference field transformed to/from slug. |
 | `projects` (shown as **"Services"** in UI) | `src/content/projects/*.md` | `title`, `titleAr`, `image`, `gallery[]`, `pdfEn`, `pdfAr` (datasheets, optional; AR falls back to EN), `bodyAr` (Arabic markdown write-up, falls back to EN body), `featured`, body. `_placeholder.md` must stay (keeps collection non-empty; `_`-prefixed ids are filtered out). |
-| Page singletons | `src/content/pages/{home,about,contact,footer,company}.json` | Imported directly as JSON. `home`/`about`/`contact`/`footer` are editable in Tina; `company.json` (name, about, tagline, address, mapQuery) is **not** in Tina. Bilingual fields use the `foo` / `fooAr` convention, read via `bi(obj, lang, 'foo')` in `src/i18n/ui.ts`. |
+| Page singletons | `src/content/pages/{home,about,contact,footer,company}.json` | Imported directly as JSON. `home`/`about`/`contact`/`footer` are editable in Tina; `company.json` (name, tagline, about = home title/meta description) is **not** in Tina. Bilingual fields use the `foo` / `fooAr` convention, read via `bi(obj, lang, 'foo')` in `src/i18n/ui.ts`. |
 
-Media uploads: `public/images/uploads/` (datasheet PDFs under `Datasheets/`). Hero default image `public/images/hero-image.jpeg`; logo `public/images/logo.png`.
+Media uploads: `public/images/uploads/` (datasheets: `Datasheets/<product>-tds-<en|ar>.pdf`; images named after their product). Hero default image `public/images/hero-image.jpeg`; logos `logo-en.png` / `logo-ar.png` (navbar), `logo-stacked-white.png` (footer), `favicon.png`, `og-image.png`.
 
 ## Key Files
 
@@ -67,11 +69,13 @@ src/components/
   Header.astro (nav order: Home, Products, Services, Contact, About)
   Footer.astro · PageHeader.astro · ProductCard.astro · ProjectCard.astro
   ServiceGallery.astro · WhatsAppButton.astro · LanguageSwitch.astro · MediaSlot.astro · FeatureIcon.astro
+  ContactForm.astro (Netlify Forms, `?product=<id>` preselects) · AboutContent.astro (whole About body, EN+AR)
+  WhatsAppIcon.astro (official glyph, use for every WhatsApp icon)
   CTABanner.astro (unused — do not reintroduce)
 src/pages/ (+ mirrored under src/pages/ar/)
   index.astro · about.astro · contact.astro
   products/index.astro · products/[slug].astro
-  projects/index.astro · projects/[slug].astro
+  services/index.astro · services/[slug].astro   # content collection is still called "projects"
 public/admin/                    # Tina build output (gitignored)
 ```
 
@@ -81,20 +85,22 @@ public/admin/                    # Tina build output (gitignored)
 - **Products listing:** category **filter** at the top: pill buttons on sm+ and a native `<select>` on mobile, both with an "All categories" option. Choosing one hides the other category sections (`[data-category-section]`) and sets `#cat-<id>` in the URL; `/products#cat-<id>` links (from the homepage) open pre-filtered. Each category is a `<section>` with a horizontal snap carousel + prev/next arrows.
 - **Product detail:** body + sticky sidebar, datasheet PDF links (AR falls back to EN PDF), related products, Product JSON-LD.
 - **Service detail:** main image + body + optional datasheet download button + gallery grid (`ServiceGallery.astro`: click opens full-screen viewer with arrows, ←/→/Esc, swipe; RTL-aware).
-- **Contact:** info cards + embedded Google Map from `company.json:mapQuery` (no API key).
+- **Contact:** Netlify form (`name="contact"`, honeypot `website`; does not work locally) + separate WhatsApp button that carries over the fields + info cards + embedded Google Map from `contact.json:mapQuery` (no API key).
 
 ## Key Decisions (locked)
 
 - **Colors:** `#083f87` navy + white only. `brand-navy` / `brand-blue` / `brand-blue-light` all = `#083f87`. Neutrals allowed: `brand-dark`, `brand-charcoal`, `brand-silver`, `brand-offwhite`. Exception: WhatsApp green `#25D366` on WhatsApp icons/button only.
-- **No "BITUTECH" wordmark** — logo image only. Header shows **Alsherouk logo | divider | Bitu-Tech logo** (`dir="ltr"`, so Alsherouk is on the left in AR too; `public/images/alsherouk-logo.png`, transparent, made from the white-background JPEG via ffmpeg colorkey), each 40px mobile / 80px desktop (navbar ~52px mobile, ~104px desktop). Footer 96px.
-- **No "Request a Quote" CTA.** Use "Contact Us" / "View All Products".
-- **No CTABanner, no About stats bar.**
+- **Logo:** merged logo image only, English file on EN pages and Arabic file on AR pages (40px mobile / 56px desktop). Stacked white-text version in the footer. All cut from JPEGs, replace when vectors arrive.
+- **"Request a Quote"** on product cards, product pages and About (user decision 2026-12-22, reverses the old rule). Links to the contact form with the product preselected.
+- **Claims:** one market statement, "Exporting to the Middle East, Africa and the USA since 2002." No "Number 1" / "Egypt's first" claims. British spelling. Product names in capitals without hyphens.
+- **No CTABanner component, no About stats bar.** (About has its own closing section.)
 - Arabic: zero letter-spacing on RTL text (connected letterforms); Arabic small text one size up.
 - Service/project content is user-supplied — never invent case studies.
 - Fonts self-hosted via Fontsource (Barlow, Barlow Condensed, IBM Plex Sans Arabic) — no Google Fonts requests.
 
 ## Change Log
 
+- **2026-12-22:** Implemented the website review: merged logos, bitumen wording removed, new hero, new About page, `/projects` → `/services` (301s, plus old PHP site URLs, in `netlify.toml`), all 33 products rewritten to one structure from their datasheets, images/PDFs renamed, real contact form, address/hours/email updated, unique meta descriptions, LinkedIn added (taken from the old site). After changing `tina/config.ts`, run `tinacms dev` once: only it regenerates `tina/tina-lock.json`, which Tina Cloud needs.
 - **2026-12-05 (e):** Services cards (Services page + homepage Featured Services) are a 2-column grid on mobile; `ProjectCard` title/padding scaled down on mobile.
 - **2026-12-05 (d):** Products category pills + mobile dropdown now **filter** (show one category or all) instead of jumping to it.
 - **2026-12-05 (c):** Desktop navbar restored to original size (80px logos, py-3); mobile stays compact. Alsherouk logo now a transparent PNG.

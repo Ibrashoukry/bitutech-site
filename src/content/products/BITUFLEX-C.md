@@ -1,16 +1,37 @@
 ---
-title: BITUFLEX C
-titleAr: BITUFLEX C
-description: Bituflex C is one of the component rubberised cold applied asphalt emulsion crack sealant designed for filling cracks in pavement surfaces Bituflex C provides a protective barrier against moisture intrusion into pavement surfaces Bituflex C is both economical and easy to use
-descriptionAr: C   هو أحد مكونات مانع التسرب المطاطي المطبق على البارد لمستحلب الإسفلت المصمم لملء الشقوق في أسطح الرصيف. يوفر Bituflex cحاجزًا وقائيًا ضد تسرب الرطوبة إلى أسطح الرصيف. يعتبر Bituflex Cاقتصاديًا وسهل الاستخدام
-category: road-repair
-bodyAr: |-
-  ### التعبئة والتغليف
-  دلاء الصلب 12 كجم
-pdfEn: /images/uploads/Datasheets/Bituflex C/Bituflex-C-EN.pdf
-pdfAr: /images/uploads/Datasheets/Bituflex C/Bituflex-C-AR.pdf
+title: "BITUFLEX C"
+titleAr: "BITUFLEX C"
+description: "BITUFLEX C is a one-component, rubberised, cold-applied asphalt emulsion crack sealant. It is designed for filling cracks up to 2 cm wide in pavement surfaces."
+descriptionAr: "BITUFLEX C مادة مطاطية من مكون واحد لملء الشروخ، أساسها مستحلب أسفلتي وتُطبق على البارد. صُممت لملء الشروخ حتى عرض 2 سم في أسطح الرصف."
+category: "road-repair"
+pdfEn: "/images/uploads/Datasheets/bituflex-c-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/bituflex-c-tds-ar.pdf"
+bodyAr: |
+  ### المميزات الرئيسية
+
+  * جاهزة للاستخدام دون خلط أو تخفيف.
+  * تظل مرنة دون تشقق أو تقشر.
+  * تشكل حاجزًا واقيًا ضد تسرب الرطوبة.
+  * مقاومة جيدة للأحماض والقلويات المخففة.
+  * اقتصادية وسهلة الاستخدام.
+
+  ### الاستخدامات
+
+  * ملء الشروخ والفواصل في الطرق الخرسانية والأسفلتية.
+  * ملء الشروخ والفواصل في ممرات المطارات.
+  * معالجة الشروخ الشبكية (التمساحية).
 ---
 
-### PACKAGING
+### Key features
 
-12 KG Steel Pails
+* Ready to use, with no mixing or dilution required.
+* Stays flexible, with no cracking or flaking.
+* Forms a protective barrier against moisture intrusion.
+* Good resistance to dilute acids and alkalis.
+* Economical and easy to use.
+
+### Applications
+
+* Sealing cracks and joints in concrete and asphalt roads.
+* Sealing cracks and joints in runways.
+* Treating alligator (map) cracking.

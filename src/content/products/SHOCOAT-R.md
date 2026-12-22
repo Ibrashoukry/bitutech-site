@@ -1,31 +1,40 @@
 ---
-title: SHOCOAT R
-titleAr: شو كوت آر
-description: 'Rubberized bituminous emulsion which dries to black, tough, flexible waterproof coating.'
-descriptionAr: مستحلب بيتوميني مُعزز بالمطاط، يجف ليشكل طبقة عازلة للماء سوداء، قوية، ومرنة.
-category: waterproofing
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.29 (7).jpeg
+title: "SHOCOAT R"
+titleAr: "شو كوت آر"
+description: "SHOCOAT R is a rubberised bituminous emulsion that dries to a black, tough, flexible waterproof coating."
+descriptionAr: "شو كوت آر مستحلب بيتوميني معزز بالمطاط، يجف ليشكل طبقة عازلة للمياه سوداء وقوية ومرنة."
+category: "waterproofing"
+image: "/images/uploads/shocoat-packaging-range.jpeg"
+pdfEn: "/images/uploads/Datasheets/shocoat-r-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shocoat-r-tds-ar.pdf"
 bodyAr: |
+  ### المميزات الرئيسية
+
+  * سهل التطبيق دون الحاجة إلى لهب.
+  * مادة مائية الأساس منخفضة التكلفة.
+  * يقاوم أيونات الكلوريد والكبريتات في المياه الجوفية.
+  * يلتصق بالخرسانة والمعدن والخشب والفلين وألواح العزل.
+
   ### الاستخدامات
 
-  يُستخدم شو كوت آر في الحالات التالية:
-
-  * طلاء عازل للرطوبة.
-  * طلاء للواجهات الخرسانية المعرضة لاحتمالية حدوث شقوق شعرية.
-  * حماية الخرسانة تحت الأرض من التآكل الناتج عن الأملاح.
-  * مادة لاصقة وربط لألواح وأغشية العزل.
-  * عازل بخاري للشقوق الشعرية في الأسطح الخرسانية.
-  * طلاء عزل مائي للأغراض العامة.
-pdfEn: /images/uploads/Datasheets/Shocoat-R/Shocoat-R-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shocoat-R/Shocoat-R-AR.pdf
+  * طلاء مانع للرطوبة، بما في ذلك الواجهات الخرسانية المعرضة للشروخ الشعرية.
+  * حماية الخرسانة تحت الأرض من تأثير الأملاح.
+  * مادة لاصقة لألواح وأغشية العزل.
+  * عازل بخار للشروخ الشعرية في الأسطح الخرسانية.
+  * العزل المائي للأغراض العامة.
 ---
 
-### USES
+### Key features
 
-SHOCOAT R is used as:
+* Easy to apply, with no flame needed.
+* Low-cost, water-based material.
+* Resists chloride and sulphate ions in ground water.
+* Adheres to concrete, metal, wood, cork and insulating boards.
 
-* Damp proof coating. Coating of concrete facades that is subjected to possibility of hair crack occurrence.
-* Protection of below ground concrete from salt attack.
-* Adhesive and bonding agent for insulating boards and membranes.
-* Vapour seal for the hair cracks of the concrete surfaces.
-* General purpose waterproofing coating
+### Applications
+
+* Damp-proof coating, including concrete facades prone to hair cracks.
+* Protection of below-ground concrete from salt attack.
+* Bonding agent for insulating boards and membranes.
+* Vapour seal for hair cracks in concrete surfaces.
+* General-purpose waterproofing.

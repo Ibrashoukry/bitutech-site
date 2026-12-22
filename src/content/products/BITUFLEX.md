@@ -1,30 +1,36 @@
 ---
-title: BITUFLEX
-titleAr: BITUFLEX
-description: Bituflex is a hot poured polymer modified bitumen Crack / Joint sealant special designed for hot climates.
-descriptionAr: ' Bituflex  عبارة عن مادة مانعة للتسرب من البيتومين مُعدَّل بالبوليمر مُعدَّلة على الساخن ومصممة خصيصًا للمناخات الحارة.'
-category: road-repair
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.27 (5).jpeg
-pdfEn: /images/uploads/Datasheets/Bituflex/BITUFLEX-ENG.pdf
-pdfAr: /images/uploads/Datasheets/Bituflex/BITUFLEX-AR .pdf
+title: "BITUFLEX"
+titleAr: "BITUFLEX"
+description: "BITUFLEX is a hot-poured, polymer-modified bitumen crack and joint sealant specially designed for hot climates."
+descriptionAr: "BITUFLEX مادة بيتومينية معدلة بالبوليمر تُصب على الساخن لملء الشروخ والفواصل، ومصممة خصيصًا للمناخ الحار."
+category: "road-repair"
+image: "/images/uploads/bituflex-crack-sealant.jpeg"
+pdfEn: "/images/uploads/Datasheets/bituflex-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/bituflex-tds-ar.pdf"
 bodyAr: |
-  Bituflexعبارة عن مزيج ممتاز من حشوات البيتومين والبوليمر والمعادن لإنتاج مركب ناعم وقوي مع أداء مرن محسن لتطبيق سهل وسريع. تم حل مشاكل "التقاط الإطارات" بسبب مقاومة المنتج للتشوه عند درجات حرارة الطريق التي تصل إلى 90 درجة مئوية.
+  ### المميزات الرئيسية
 
-  ### التعبئة
-
-  كرتون صندوق 15 كيلو
+  * مركب ناعم وقوي من البيتومين والبوليمر والمواد المالئة المعدنية.
+  * أداء مرن محسّن.
+  * تطبيق سهل وسريع.
+  * تقاوم التشوه والالتصاق بالإطارات عند درجات حرارة طريق تصل إلى 90 درجة مئوية.
 
   ### الاستخدامات
 
-  يعتبر Bituflex مثاليًا لسد الشقوق / الفواصل في الطرق الخرسانية والأسفلتية والممرات
+  * ملء الشروخ والفواصل في الطرق الخرسانية.
+  * ملء الشروخ والفواصل في الطرق الأسفلتية.
+  * ملء الشروخ والفواصل في ممرات المطارات.
 ---
 
-Bituflex is a superior blend of bitumen, polymer and mineral fillers to produce a smooth, tough compound with improved elastomeric performance for easy and rapid application. The problems of ‹tyre pick-up› are eliminated because of its product resistance to deformation at road temperatures reaching °90C.
+### Key features
 
-### PACKAGING
+* Smooth, tough compound of bitumen, polymer and mineral fillers.
+* Improved elastomeric performance.
+* Easy and rapid application.
+* Resists deformation and tyre pick-up at road temperatures up to 90°C.
 
-15 KG Carton Box
+### Applications
 
-### USES
-
-Bituflex is ideal for the sealing of Cracks/Joints in concrete, asphalt roads and runaways
+* Sealing cracks and joints in concrete roads.
+* Sealing cracks and joints in asphalt roads.
+* Sealing cracks and joints in runways.

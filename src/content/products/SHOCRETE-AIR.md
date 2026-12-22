@@ -1,20 +1,19 @@
 ---
-title: SHOCRETE AIR
-titleAr: SHOCRETE AIR
-description: 'SHOCRETE AIR is a highly effective air entraining agent creating microscopic bubbles to enhance the plasticity of fresh concrete and to reduce water penetration.'
-descriptionAr: شوكريت إير مادة مولدة للهواء عالية الفاعلية، تكوّن فقاعات هوائية دقيقة تحسن لدونة الخرسانة الطازجة وتقلل نفاذ المياه إلى الخرسانة بعد تصلدها.
-category: concrete-admixtures-modifiers
-pdfEn: /images/uploads/Datasheets/Shocrete-Air/Shocrete-Air-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shocrete-Air/Shocrete-Air-AR.pdf
+title: "SHOCRETE AIR"
+titleAr: "SHOCRETE AIR"
+description: "SHOCRETE AIR is an air-entraining agent for concrete. It creates microscopic bubbles that improve the plasticity of fresh concrete and reduce water penetration."
+descriptionAr: "SHOCRETE AIR مادة مولدة للهواء في الخرسانة، تكوّن فقاعات دقيقة تحسن لدونة الخرسانة الطازجة وتقلل نفاذ المياه."
+category: "concrete-admixtures-modifiers"
+pdfEn: "/images/uploads/Datasheets/shocrete-air-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shocrete-air-tds-ar.pdf"
 bodyAr: |
-  ### الخصائص
+  ### المميزات الرئيسية
 
   * تنتج خرسانة مولدة للهواء ذات قابلية تشغيل مناسبة.
-  * مخصصة للخرسانة غير المحمية والمعرضة للعوامل الجوية.
+  * للخرسانة غير المحمية والمعرضة للعوامل الجوية.
   * مناسبة للخرسانة ذات المحتوى الأسمنتي المنخفض.
   * مناسبة للمناخ الحار وظروف الطقس المتقلبة.
-  * تحتوي على مكون ملدن يحسن قابلية التشغيل والمقاومة المبكرة.
-  * قوة التصاق عالية بأسطح الخرسانة والمعادن والأسفلت.
+  * تحتوي على مادة ملدنة.
 
   ### الاستخدامات
 
@@ -22,22 +21,21 @@ bodyAr: |
   * إنشاء الطرق الخرسانية.
   * الخرسانة ذات المحتوى العالي من الركام الناعم.
   * المنشآت التي تتطلب تقليل نضح الخرسانة.
-  * الخرسانة التي تتطلب تماسكاً ودمكاً أفضل.
+  * الخرسانة التي تتطلب تماسكًا ودمكًا أفضل.
 ---
 
-### Properties
+### Key features
 
-* Admixture to produce air entraining concrete to provide suitable workability.
-* Specifically used for unprotected concrete exposed to weather elements.
+* Produces air-entrained concrete with suitable workability.
+* For unprotected concrete exposed to the weather.
 * Suitable for concrete with low cement content.
-* Suitable for hot climates and volatile weather conditions.
-* Contains a plasticizer additive.
-* High adhesion strength to concrete, metal and asphalt surfaces.
+* Suitable for hot climates and changeable weather.
+* Contains a plasticiser additive.
 
-### Uses
+### Applications
 
-* Aviation areas.
-* Concrete road constructions.
-* Concrete with high content of fine aggregates.
-* Constructions which require reduced bleeding of concrete.
-* Concrete which requires improved coherence and compaction.
+* Airfield pavements.
+* Concrete road construction.
+* Concrete with a high content of fine aggregates.
+* Structures that require reduced bleeding.
+* Concrete that requires better cohesion and compaction.

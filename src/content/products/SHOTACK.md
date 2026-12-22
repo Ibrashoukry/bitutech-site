@@ -1,43 +1,37 @@
 ---
-title: SHOTACK
-titleAr: SHOTACK
-description: 'Low viscosity emulsified asphalt based on road bitumen, water, resins and special emulsifiers. Bituminous emulsion SHOTACK is used instead of RC’s cutback for HMA.'
-descriptionAr: إسفلت مستحلب منخفض اللزوجة يعتمد على قار الطريق والماء والراتنجات والمستحلبات الخاصة. يستخدم مستحلب البيتومين SHOTACKبدلاً من خفض RCلـ HMA.
-category: road-paving-emulsions
-image: /images/uploads/WhatsApp Image 2026-05-13 at 15.08.35.jpeg
-pdfEn: /images/uploads/Datasheets/Shotack/SHOTACK-EN.pdf
-pdfAr: /images/uploads/Datasheets/Shotack/SHOTACK-AR.pdf
+title: "SHOTACK"
+titleAr: "SHOTACK"
+description: "SHOTACK is a low-viscosity emulsified asphalt based on road bitumen, water, resins and special emulsifiers. It is used as a tack coat instead of RC cutbacks for hot mix asphalt."
+descriptionAr: "SHOTACK مستحلب أسفلتي منخفض اللزوجة أساسه بيتومين الطرق والماء والراتنجات ومستحلبات خاصة، ويُستخدم كطبقة لاصقة بدلًا من الأسفلت السائل RC مع الخلطات الأسفلتية الساخنة."
+category: "road-paving-emulsions"
+image: "/images/uploads/shotack-emulsion-sprayer.jpeg"
+pdfEn: "/images/uploads/Datasheets/shotack-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shotack-tds-ar.pdf"
 order: 2
 bodyAr: |
-  ### مزايا
+  ### المميزات الرئيسية
 
-  * تأثير تسريع عالي يؤدي إلى تحسين الخواص الميكانيكية للطريق.
-  * يتم توفير المال والوقت ، حيث لا يلزم استخدام التدفئة اللطيف أثناء أي حالة من حالات التطبيق.
-  * استهلاك أقل في التطبيق من التخفيضات.
-  * لا يؤثر على خصائص البيتومين الأساسي
+  * قوة لصق عالية تحسن الخواص الميكانيكية للطريق.
+  * لا يحتاج إلى تسخين أو يحتاج إلى تسخين بسيط، مما يوفر الوقت والتكلفة.
+  * استهلاك أقل من الأسفلت السائل.
+  * لا يؤثر على خصائص البيتومين الأساسي.
 
-  ### التعبئة والتغليف
+  ### الاستخدامات
 
-  براميل حديد 200 كيلو جرام
-
-  1000لتر اي بي سي
+  * طبقات لاصقة بين طبقات الرصف الأسفلتي.
+  * طبقات الرش الخفيف (Fog Seal).
+  * طبقات ربط للميكروسيرفيسينج والسلاري سيل.
 ---
 
-### ADVANTAGES
+### Key features
 
-* High tacking effect leading to improved of mechanical properties of the road.
-* Money and time saving is achieved, as no/gentle use of heating is required during any state of application.
-* Less consumption in application than cutbacks.
-* Does not affect the base bitumen properties
+* High tacking effect that improves the mechanical properties of the road.
+* Little or no heating required, which saves time and money.
+* Lower consumption than cutbacks.
+* Does not affect the properties of the base bitumen.
 
-### PACKAGING
+### Applications
 
-200 KG Steel Drums
-
-1000 Liter IBC
-
-### USES
-
-* Tack coats between asphalt pavement layers
-* Fog Seals
-* Bond coats for Microsrfacing and/or Slurry seal
+* Tack coats between asphalt pavement layers.
+* Fog seals.
+* Bond coats for microsurfacing and slurry seal.

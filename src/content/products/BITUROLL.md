@@ -1,30 +1,39 @@
 ---
-title: BITUROLL
-titleAr: BITUROLL
-description: |
-  Bituroll is ready prefabricated polymer modified bitumen joint sealant specialy designed for hot climates.
-descriptionAr: بيترول قطاع بيتوميني ذات مرونة عالية يستخدم لملئ الفواصل الخرسانية و الأسفلتية.
-category: road-repair
-pdfEn: /images/uploads/Datasheets/Bituroll/Bituroll-EN.pdf
-pdfAr: /images/uploads/Datasheets/Bituroll/Bituroll-Ar.pdf
+title: "BITUROLL"
+titleAr: "BITUROLL"
+description: "BITUROLL is a ready-to-use, prefabricated, polymer-modified bitumen joint sealant specially designed for hot climates."
+descriptionAr: "BITUROLL شريط بيتوميني مسبق التصنيع ومعدل بالبوليمر لملء الفواصل، جاهز للاستخدام ومصمم خصيصًا للمناخ الحار."
+category: "road-repair"
+pdfEn: "/images/uploads/Datasheets/bituroll-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/bituroll-tds-ar.pdf"
 bodyAr: |
-  ### استخدامات
+  ### المميزات الرئيسية
 
-  * ملئ شروخ الطرق والأسطح الأسفلتية
+  * مزيج ناعم وقوي من البيتومين والبوليمر والمواد المالئة المعدنية.
+  * أداء مرن محسّن.
+  * تطبيق سهل وسريع.
+  * استطالة جيدة في درجات حرارة الجو من 0 إلى 50 درجة مئوية تقريبًا.
+  * مقاومة عالية للسيلان.
 
-  * إصلاح ساحات المطارات الخرسانية
+  ### الاستخدامات
 
-  * صيانة الطرق السريعة، الشوارع، المطارات و ساحات الانتظار.نت
-
-  * ملئ فواصل الانشاءات.نت
-
-  * ملئ فواصل البلاطات الخرسانية.نت
+  * ملء الفواصل الخرسانية وفواصل الإنشاءات.
+  * ملء شروخ الطرق والأسطح الأسفلتية.
+  * إصلاح ساحات المطارات الخرسانية.
+  * صيانة الطرق السريعة والشوارع وساحات الانتظار.
 ---
 
-Bituroll is a superior blend of bitumen, polymer and mineral fillers to produce a smooth, tough compound with improved elastomeric performance for easy and rapid application.
+### Key features
 
-Bituroll offers good extension over a range of service temperatures (air) approximately 0°c to +50°c with a high resistance to flow.
+* Smooth, tough blend of bitumen, polymer and mineral fillers.
+* Improved elastomeric performance.
+* Easy and rapid application.
+* Good extension at air temperatures from about 0°C to +50°C.
+* High resistance to flow.
 
-### USE
+### Applications
 
-Bituroll is ideal for the sealing of joints in concrete, roof, asphalt roads and runway aprons.
+* Joints in concrete.
+* Joints in roofs.
+* Joints in asphalt roads.
+* Joints in runway aprons.

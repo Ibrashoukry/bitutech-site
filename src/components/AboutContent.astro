@@ -1,0 +1,110 @@
+---
+import MediaSlot from './MediaSlot.astro';
+import FeatureIcon from './FeatureIcon.astro';
+import { t, localePath, bi, type Lang } from '../i18n/ui';
+import about from '../content/pages/about.json';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const upper = lang === 'en' && 'uppercase';
+const h2 = ['font-display text-3xl font-extrabold tracking-tight text-brand-navy sm:text-4xl', upper];
+const hasMedia = Boolean(about.storyImage || about.storyVideoUrl);
+---
+
+<!-- Who we are + story -->
+<section class="bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <p class="max-w-4xl text-xl font-semibold leading-relaxed text-brand-navy sm:text-2xl">{bi(about, lang, 'lead')}</p>
+    <div class="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div class="prose-bitutech">
+        <h2 class:list={h2} style="margin-top:0">{bi(about, lang, 'whoTitle')}</h2>
+        <p>{bi(about, lang, 'whoBody1')}</p>
+        <p>{bi(about, lang, 'whoBody2')}</p>
+      </div>
+      <div class="prose-bitutech">
+        <h2 class:list={h2} style="margin-top:0">{bi(about, lang, 'storyTitle')}</h2>
+        <p>{bi(about, lang, 'storyBody1')}</p>
+        <p>{bi(about, lang, 'storyBody2')}</p>
+      </div>
+    </div>
+    {hasMedia && (
+      <MediaSlot
+        image={about.storyImage}
+        videoUrl={about.storyVideoUrl}
+        alt={bi(about, lang, 'storyTitle')}
+        class="mx-auto mt-12 aspect-video max-w-4xl rounded-2xl shadow-lg"
+      />
+    )}
+  </div>
+</section>
+
+<!-- What we do -->
+<section class="bg-brand-offwhite py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <h2 class:list={h2}>{bi(about, lang, 'whatTitle')}</h2>
+    <dl class="mt-8 grid gap-x-16 gap-y-8 sm:grid-cols-2">
+      {about.whatItems.map((item) => (
+        <div class="border-t-2 border-brand-navy pt-4">
+          <dt class:list={['font-display text-xl font-bold text-brand-navy', upper]}>{bi(item, lang, 'title')}</dt>
+          <dd class="mt-2 leading-relaxed text-brand-charcoal/85">{bi(item, lang, 'body')}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<!-- Mission + vision -->
+<section class="bg-white py-16 sm:py-20">
+  <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+    {(['mission', 'vision'] as const).map((key) => (
+      <div>
+        <h2 class:list={h2}>{bi(about, lang, `${key}Title`)}</h2>
+        <p class="mt-4 text-lg leading-relaxed text-brand-charcoal">{bi(about, lang, `${key}Body`)}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="bg-brand-offwhite py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <h2 class:list={h2}>{bi(about, lang, 'whyTitle')}</h2>
+    {about.whyVideoUrl && (
+      <MediaSlot
+        videoUrl={about.whyVideoUrl}
+        alt={bi(about, lang, 'whyTitle')}
+        class="mx-auto mt-10 aspect-video max-w-4xl rounded-2xl shadow-lg"
+      />
+    )}
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {about.features.map((f) => (
+        <div class="rounded-xl border border-brand-silver/40 bg-white p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-brand-navy text-white">
+            <FeatureIcon icon={f.icon} />
+          </div>
+          <h3 class:list={['mt-4 font-display text-lg font-bold text-brand-navy', upper]}>{bi(f, lang, 'title')}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">{bi(f, lang, 'body')}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- Closing -->
+<section class="bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+    <h2 class:list={h2}>{bi(about, lang, 'closingTitle')}</h2>
+    <p class="mt-4 text-lg leading-relaxed text-brand-charcoal">{bi(about, lang, 'closingBody')}</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href={`${localePath(lang, '/contact')}#contact-form`} class:list={['rounded-md border-2 border-brand-navy bg-brand-navy px-6 py-3 font-bold text-white transition hover:bg-blue-900', upper]}>
+        {t(lang, 'cta.quote')}
+      </a>
+      <a href={localePath(lang, '/contact')} class:list={['rounded-md border-2 border-brand-navy px-6 py-3 font-bold text-brand-navy transition hover:bg-brand-navy hover:text-white', upper]}>
+        {t(lang, 'cta.contact')}
+      </a>
+    </div>
+  </div>
+</section>

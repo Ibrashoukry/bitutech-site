@@ -1,9 +1,11 @@
 {
-  "phone": "+201001015365",
-  "email": "info@alsherouk.com",
+  "phone": "+20 100 101 5365",
+  "email": "info@bitu-tech.com",
   "whatsappNumber": "201001015365",
-  "whatsappDisplay": "+201001015365",
-  "address": "Cairo, Egypt",
-  "addressAr": "القاهرة، مصر",
-  "mapQuery": "Al Sherouk Chemicals SAE . ,شركه الشروق للكيماويات Al Khankah, Al-Qalyubia Governorate 634826"
+  "whatsappDisplay": "+20 100 101 5365",
+  "address": "Sherouk Industrial Zone, Al Khankah, Qalyubia, Egypt",
+  "addressAr": "منطقة الشروق الصناعية، الخانكة، القليوبية، مصر",
+  "hours": "Sunday to Thursday, 9:00 to 17:00 (Cairo time)",
+  "hoursAr": "من الأحد إلى الخميس، من 9:00 إلى 17:00 (بتوقيت القاهرة)",
+  "mapQuery": "Al Sherouk Chemicals SAE, شركه الشروق للكيماويات, Al Khankah, Al-Qalyubia Governorate 634826"
 }

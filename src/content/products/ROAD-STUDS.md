@@ -1,36 +1,30 @@
 ---
-title: ROAD STUDS
-titleAr: محددات الطرق
-description: We provide studs with epoxy adhesive for fixation
-descriptionAr: نحن نوفر عيون القطط (المحددات الأرضية) مع لاصق الإيبوكسي للتثبيت.
-category: road-safety-and-road-marking
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.26 (3).jpeg
+title: "ROAD STUDS"
+titleAr: "محددات الطرق"
+description: "ROAD STUDS are reflective road markers supplied with epoxy adhesive for fixing. They are available in acrylic and aluminium alloy."
+descriptionAr: "محددات الطرق (عيون القطط) علامات أرضية عاكسة تُورد مع لاصق إيبوكسي للتثبيت، ومتوفرة من الأكريليك وسبائك الألومنيوم."
+category: "road-safety-and-road-marking"
+image: "/images/uploads/road-studs-reflective.jpeg"
 bodyAr: |
-  نحن ننتج عيون قطط (محددات طرق) مزودة بعواكس معتمدة، ذات وجه واحد أو وجهين، وتتوفر بالأنواع والمقاسات التالية
+  ### المميزات الرئيسية
 
-  #### الأكريليك:
+  * عواكس معتمدة بوجه واحد أو وجهين.
+  * جسم من الأكريليك أو سبائك الألومنيوم.
+  * ثلاثة مقاسات: 10 × 10 سم و15 × 15 سم و20 × 20 سم.
+  * تُورد مع لاصق إيبوكسي.
 
-  * 10×10 سم
-  * 15×15 سم
-  * 20×20 سم
+  ### الاستخدامات
 
-  #### سبائك الألومنيوم:
-
-  * 10×10 سم
-  * 15×15 سم
-  * 20×20 سم
+  * التحديد العاكس للطرق.
 ---
 
-We produce hypes with single side and double side approved reflectors to road studs
+### Key features
 
-#### Acrylic
+* Single-sided or double-sided approved reflectors.
+* Acrylic or aluminium alloy body.
+* Three sizes: 10 × 10 cm, 15 × 15 cm and 20 × 20 cm.
+* Supplied with epoxy adhesive.
 
-* 10X10 cm
-* 15X15 cm
-* 20X20 cm
+### Applications
 
-#### Aluminum Alloy
-
-* 10X10 cm
-* 15x15 cm
-* 20X20 cm
+* Reflective marking of roads.

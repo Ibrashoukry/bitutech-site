@@ -1,40 +1,42 @@
 ---
-title: FLEXIBLE WP
-titleAr: FLEXIBLE WP
-description: 'BITU FLEXIBLE WP is a pliant waterproof ade up of two components: advanced technology formulated cement based waterproof mortar added to enhance water-resistant liquid.'
-descriptionAr: 'BITU FLEXIBLE WPعبارة عن مادة مقاومة للماء مرنة مكونة من مكونين: ملاط مقاوم للماء قائم على الأسمنت بتكنولوجيا متقدمة مضاف لتعزيز السائل المقاوم للماء.'
-category: waterproofing
-image: /images/uploads/WhatsApp Image 2026-08-27 at 02.04.30.jpeg
+title: "FLEXIBLE WP"
+titleAr: "FLEXIBLE WP"
+description: "FLEXIBLE WP is a flexible, two-component, cement-based waterproofing slurry for concrete, masonry, renders and gypsum boards. It is available in grey and white and meets ASTM D4541 and D870."
+descriptionAr: "FLEXIBLE WP مونة عزل مائي مرنة من مكونين أساسها الأسمنت، للخرسانة والمباني واللياسة وألواح الجبس. متوفرة باللونين الرمادي والأبيض ومطابقة لمواصفتي ASTM D4541 و D870."
+category: "waterproofing"
+image: "/images/uploads/flexible-wp-pail.jpeg"
+pdfEn: "/images/uploads/Datasheets/flexible-wp-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/flexible-wp-tds-ar.pdf"
 bodyAr: |
-  يتوفر BITU FLEXIBLE WPباللونين الرمادي والأبيض المطبق على ألواح البناء والخرسانة والجبس. يفي بمتطلبات ASTM D 4541؛ د ٨٧٠
+  ### المميزات الرئيسية
 
-  ### مزايا
+  * معبأة بنسب جاهزة وسهلة الخلط والتطبيق.
+  * مرنة وتغطي الشروخ.
+  * قوة التصاق عالية.
+  * مقاومة للكيماويات والمياه والأشعة فوق البنفسجية.
+  * غير سامة ومناسبة لمياه الشرب.
 
-  BITU FLEXIBLE WPعبارة عن فيلم مانع لتسرب المياه ذو قاعدة أسمنتية عالية الأداء للتطبيق التالي:
+  ### الاستخدامات
 
-  * الخزانات بأنواعها المختلفة.
-  * تشققات خرسانية تسربات المياه.
-  * حمام السباحة.
-  * خزانات مياه الشرب.
-  * نباتات العلاج.
-  * الأنفاق.
-  * المصاطب والمناطق الرطبة.
+  * حمامات السباحة والخزانات بأنواعها، بما فيها خزانات مياه الشرب.
+  * البدرومات والأنفاق ومحطات المعالجة.
+  * الشرفات والمناطق الرطبة.
+  * معالجة تسرب المياه من شروخ الخرسانة.
   * حماية الخرسانة من الكربنة.
-pdfEn: /images/uploads/Datasheets/Flexible-WP/Flexible-WP-EN.pdf
-pdfAr: /images/uploads/Datasheets/Flexible-WP/Flexible-WP-AR.pdf
 ---
 
-BITU FLEXIBLE WP is available in grey and white colors applied on masonry, renders, concrete, and gypsum boards. meets the requirements for ASTM D 4541; D 870
+### Key features
 
-### ADVANTAGES
+* Pre-batched and easy to mix and apply.
+* Flexible and crack-bridging.
+* High bond strength for excellent adhesion.
+* Resistant to chemicals, water and UV.
+* Non-toxic and suitable for drinking water.
 
-BITU FLEXIBLE WP is a high performance cement base waterproofing film for the following application:
+### Applications
 
-* Different kinds of tanks and reservoirs.
-* Concrete crack water leaks.
-* Swimming pool.
-* Drinking water tanks.
-* Treatment plants.
-* Tunnels.
+* Swimming pools, tanks and reservoirs, including drinking water tanks.
+* Basements, tunnels and treatment plants.
 * Terraces and damp areas.
-* Protection of concrete from carbonation.
+* Sealing water leaks through concrete cracks.
+* Protecting concrete from carbonation.

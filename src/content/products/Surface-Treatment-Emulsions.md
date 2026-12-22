@@ -1,19 +1,35 @@
 ---
-title: Surface Treatment Emulsions
-titleAr: Surface Treatment Emulsions
-description: 'Asphalt emulsions used for road repair are water‑based mixtures of bitumen, emulsifiers, and additives designed to provide fast, clean, and economical pavement maintenance.'
-descriptionAr: المستحلبات الاسفاتيه لأعمال صيانة الطرق هي مزيج مائي من البيتومين والمستحلبات والمواد المضافة، صُمّمت لتقدّيم حلولاً سريعة ونظيفة واقتصادية لأعمال الصيانة.تطبَّق باردًا مما يجعله أكثر أمانًا وأسهل في الاستخدام،
-category: road-paving-emulsions
-image: /images/uploads/20220201_172216_3.jpg
+title: "SURFACE TREATMENT EMULSIONS"
+titleAr: "SURFACE TREATMENT EMULSIONS"
+description: "SURFACE TREATMENT EMULSIONS are water-based mixtures of bitumen, emulsifiers and additives for fast, clean and economical pavement maintenance."
+descriptionAr: "مستحلبات المعالجة السطحية خليط مائي من البيتومين والمستحلبات والإضافات لصيانة الطرق بشكل سريع ونظيف واقتصادي."
+category: "road-paving-emulsions"
+image: "/images/uploads/surface-treatment-spreader-truck.jpg"
 order: 4
 bodyAr: |
-  ### تقدم شركة بيتو-تك (Bitu-tech) خدمات:
+  ### المميزات الرئيسية
 
-  * التوريد: رابط مستحلب البيتومين (Bitumen Emulsion Binder) الخاص بـ: المايكروسيرفيسينغ (Microsurfacing)، والمعالجة السطحية بالحصى (Chipseal)، والخلطة الإسفلتية الناعمة (Slurry Seal).
-  * التنفيذ/التطبيق: باستخدام معداتنا المعايرة وطاقم عملنا المدرب على أعلى مستوى - جميع المواد مطابقة لمواصفات الجمعية الدولية لإعادة التدوير والمعالجة السطحية (ISSA A143) والمواصفات الأمريكية لـ (ASTM D6372).
+  * سريعة ونظيفة واقتصادية.
+  * تُطبق على البارد، مما يجعلها أكثر أمانًا وأسهل استخدامًا.
+  * المواد مطابقة لمواصفات ISSA A143 و ASTM D6372.
+  * توريد فقط، أو توريد وتنفيذ بواسطة طاقمنا المدرب ومعداتنا المعايرة.
+
+  ### الاستخدامات
+
+  * الميكروسيرفيسينج.
+  * الشيب سيل.
+  * السلاري سيل.
 ---
 
-### Bitu-tech Offer the service of :
+### Key features
 
-* **SUPPLY:** Bitumen Emulsion Binder for microsurfacing, Chipseal, Slurry Seal
-* **APPLY:** with our calibrated machines and well trained crew - All materials complies with ISSA specification A143/ASTM D6372
+* Fast, clean and economical.
+* Cold applied, which makes them safer and easier to use.
+* Materials comply with ISSA A143 and ASTM D6372.
+* Supply only, or supply and application by our trained crew with calibrated machines.
+
+### Applications
+
+* Microsurfacing.
+* Chip seal.
+* Slurry seal.

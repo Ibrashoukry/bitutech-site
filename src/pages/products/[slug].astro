@@ -82,14 +82,15 @@ const productSchema = {
         )}
 
         <article class="prose-bitutech">
+          <h3 style="margin-top:0">{t(lang, 'products.description')}</h3>
           <p class="text-lg font-medium leading-relaxed text-brand-charcoal">
             {product.data.description}
           </p>
           <Content />
         </article>
 
-        {pdfHref && (
-          <div class="mt-12 border-t border-brand-silver/40 pt-8">
+        <div class="mt-12 flex flex-wrap gap-3 border-t border-brand-silver/40 pt-8">
+          {pdfHref && (
             <a
               href={pdfHref}
               target="_blank"
@@ -101,8 +102,14 @@ const productSchema = {
               </svg>
               {t(lang, 'products.downloadPdf')}
             </a>
-          </div>
-        )}
+          )}
+          <a
+            href={`${localePath(lang, '/contact')}?product=${product.id}#contact-form`}
+            class="inline-flex items-center rounded-md border-2 border-brand-navy px-6 py-3 font-bold uppercase tracking-wide text-brand-navy transition hover:bg-brand-navy hover:text-white"
+          >
+            {t(lang, 'cta.quote')}
+          </a>
+        </div>
       </div>
     </section>
   </main>

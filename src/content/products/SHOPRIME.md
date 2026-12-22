@@ -1,49 +1,37 @@
 ---
-title: SHOPRIME
-titleAr: SHOPRIME
-description: 'Low viscosity asphalt emulsion composed of bitumen asphalt, water and special emulsifiers. SHOPRIME is used instead of cutback asphalt MC’s for HMA.'
-descriptionAr: مستحلب إسفلتي منخفض اللزوجة يتكون من الأسفلت القار والماء والمستحلبات الخاصة. يتم استخدام SHOPRIMEبدلاً من قطع الأسفلت MC'sلـ HMA.
-category: road-paving-emulsions
-image: /images/uploads/WhatsApp Image 2026-05-13 at 15.09.14.jpeg
-pdfEn: /images/uploads/Datasheets/Shoprime/SHOPRIME-EN .pdf
-pdfAr: /images/uploads/Datasheets/Shoprime/SHOPRIME-AR .pdf
+title: "SHOPRIME"
+titleAr: "SHOPRIME"
+description: "SHOPRIME is a low-viscosity asphalt emulsion made of bitumen, water and special emulsifiers. It is used as a prime coat instead of MC cutbacks for hot mix asphalt."
+descriptionAr: "SHOPRIME مستحلب أسفلتي منخفض اللزوجة يتكون من البيتومين والماء ومستحلبات خاصة، ويُستخدم كطبقة تشريب بدلًا من الأسفلت السائل MC مع الخلطات الأسفلتية الساخنة."
+category: "road-paving-emulsions"
+image: "/images/uploads/shoprime-emulsion-sprayer.jpeg"
+pdfEn: "/images/uploads/Datasheets/shoprime-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/shoprime-tds-ar.pdf"
 order: 1
 bodyAr: |
-  ### مزايا
+  ### المميزات الرئيسية
 
-  * يتم توفير المال والوقت ، حيث لا يلزم استخدام التدفئة
-  * استهلاك أقل في التطبيق من التخفيضات
-  * لا يؤثر على خصائص البيتومين الأساسي
-  * يمكن استخدامها مع الركام البارد وكذلك الحار ، ومع الركام الجاف أو الرطب
-
-  ### التعبئة والتغليف
-
-  براميل حديد 200 كيلو جرام
-
-  1000لتر اي بي سي
+  * لا يحتاج إلى تسخين، مما يوفر الوقت والتكلفة.
+  * استهلاك أقل من الأسفلت السائل.
+  * لا يؤثر على خصائص البيتومين الأساسي.
+  * يُستخدم مع الركام البارد أو الساخن، الجاف أو الرطب.
 
   ### الاستخدامات
 
-  * قاعدة الطلاء التمهيدي
-  * العزل المائي للبنية التحتية
-  * الخلط المسبق للركام للمعالجة السطحية
+  * طبقة تشريب فوق طبقات الأساس.
+  * العزل المائي للمنشآت السفلية.
+  * التغليف المسبق للركام في المعالجات السطحية.
 ---
 
-### ADVANTAGES
+### Key features
 
-* Money and time saving is achieved, as no use of heating is required.
-* Less consumption in application than cutbacks.
-* Does not affect the base bitumen properties.
-* They can be used with cold as well as heated aggregates, and with aggregate that is dry or damp.
+* No heating required, which saves time and money.
+* Lower consumption than cutbacks.
+* Does not affect the properties of the base bitumen.
+* Works with cold or heated, dry or damp aggregates.
 
-### PACKAGING
+### Applications
 
-200 KG Steel Drums
-
-1000 Liter IBC
-
-### USES
-
-* Base pre-coating primer
-* Waterproofing for substructure
-* Pre-mixture of aggregates for surface treatments
+* Prime coat on base layers.
+* Waterproofing of substructures.
+* Pre-coating of aggregates for surface treatments.

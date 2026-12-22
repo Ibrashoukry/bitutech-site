@@ -1,36 +1,35 @@
 ---
-title: GEOGRID
-titleAr: جيو جريد
-description: 'Geogrid is a high-strength, geosynthetic material designed for soil and asphalt reinforcement. It functions as a structural grid that stabilizes sub-soil layers and increases the stiffness and durability of pavement systems.'
-descriptionAr: يتكون Bitu-Grid D من شبكة ألياف زجاجية مخصصة للأسفلت. ويتخلل الشبكة طلاء معدّل بالبوليمر، مما يعزز من قوة الشد الخاصة بها.
-category: geogrid-and-fiber-mesh
-image: ''
-pdfEn: /images/uploads/Datasheets/Geogrid/Geogrid.pdf
-pdfAr: /images/uploads/Datasheets/Geogrid/Geogrid.pdf
+title: "GEOGRID"
+titleAr: "جيو جريد"
+description: "GEOGRID is a high-strength geosynthetic material for soil and asphalt reinforcement. It stabilises sub-soil layers and increases the stiffness and durability of pavement systems."
+descriptionAr: "جيو جريد مادة جيوصناعية عالية القوة لتسليح التربة والأسفلت، تعمل على تثبيت طبقات التربة السفلية وزيادة صلابة ومتانة طبقات الرصف."
+category: "geogrid-and-fiber-mesh"
+pdfEn: "/images/uploads/Datasheets/geogrid-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/geogrid-tds-en.pdf"
 bodyAr: |
-  نحن نقدم عدة أنواع من Geogridsلتقوية طبقات التربة التحتية وكذلك زيادة صلابة طبقة الإسفلت:
+  ### المميزات الرئيسية
 
-  * شبكات جيولوجية مبثوقة من مادة البولي بروبيلين: أحادي / ثنائي المحور
-  * شبكات الألياف الزجاجية لتقوية طبقات الأسفلت
-  * الشبكات المركبة: بالنسبة للمشاريع الخاصة ، يشمل ذلك شبكة الألياف المنسوجة + أقمشة الجيوتكستيل غير المنسوجة
+  * شبكات من البولي بروبيلين المبثوق أحادية وثنائية المحور.
+  * شبكات من الألياف الزجاجية لتسليح طبقات الأسفلت.
+  * شبكات مركبة للمشاريع الخاصة تجمع بين شبكة الألياف المنسوجة والجيوتكستايل غير المنسوج.
 
   ### الاستخدامات
 
-  * منع
-  * تقوية التربة
-  * مطامر
-  * تحت الأساس القياسي
+  * تسليح التربة.
+  * حوائط البلوك.
+  * المدافن الصحية.
+  * أسفل الأساسات القياسية.
 ---
 
-We offer several types of Geogrids for the reinforcement of the sub-soil layers as well as increase stiffness of Asphalt layer:
+### Key features
 
-* Polypropylene extruded geo-grids : Uni/Bi Axial
-* Glass fiber grids for reinforcement of asphalt layers
-* Composite grids : for special projects this includes woven fiber mesh + non-woven geotextiles
+* Uniaxial and biaxial grids in extruded polypropylene.
+* Glass fibre grids for reinforcing asphalt layers.
+* Composite grids for special projects, combining woven fibre mesh and non-woven geotextiles.
 
-### Uses
+### Applications
 
-* Block
-* Reinforcement to soil
-* Landfills
-* Underneath standard foundation
+* Soil reinforcement.
+* Block walls.
+* Landfills.
+* Underneath standard foundations.

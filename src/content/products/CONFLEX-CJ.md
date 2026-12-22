@@ -1,35 +1,37 @@
 ---
-title: CONFLEX CJ
-titleAr: CONFLEX CJ
-description: Conflex-CJ by BITU-TECH Is manufactured from durable EPDM rubber that provides long life spam with easy & quick installation with high resistance to environmental condition & UV.
-descriptionAr: تم تصنيع Conflex-CJ من بيتو-تك من مطاط EPDM المتين الذي يوفر بريدًا عشوائيًا طويل الأمد مع تركيب سهل وسريع مع مقاومة عالية للظروف البيئية والأشعة فوق البنفسجية.
-category: expansion-joints-sealants
-pdfEn: /images/uploads/Conflex%20J-EN.pdf
-pdfAr: /images/uploads/Datasheets/Conflex-J/Conflex-J-AR.pdf
+title: "CONFLEX CJ"
+titleAr: "CONFLEX CJ"
+description: "CONFLEX CJ is a concrete joint sealant manufactured from durable EPDM rubber. It resists the differential movements and extreme conditions found in high-impact structures."
+descriptionAr: "CONFLEX CJ مادة لملء فواصل الخرسانة مصنوعة من مطاط EPDM المتين، وتقاوم الحركات التفاضلية والظروف القاسية في المنشآت المعرضة لأحمال عالية."
+category: "expansion-joints-sealants"
+pdfEn: "/images/uploads/Datasheets/conflex-cj-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/conflex-cj-tds-ar.pdf"
 bodyAr: |
-  توفر Conflex-CJ مقاومة فعالة وفعالة للحركات التفاضلية والظروف القاسية الموجودة في الهياكل عالية التأثير.
+  ### المميزات الرئيسية
 
-  ### تغليف
-
-  م لفة30
+  * عمر افتراضي طويل.
+  * تركيب سهل وسريع.
+  * مقاومة عالية للظروف البيئية والأشعة فوق البنفسجية.
+  * مقاومة فعالة للحركات التفاضلية.
 
   ### الاستخدامات
 
-  * الوصلات الطولية والعرضية في الرصف الخرساني
-  * مفاصل البناء
-  * فواصل التمدد
-  * مآزر خرسانية
+  * الفواصل الطولية والعرضية في الرصف الخرساني.
+  * فواصل الإنشاء.
+  * فواصل التمدد.
+  * الساحات الخرسانية.
 ---
 
-Conflex-CJ provides an effective and efficient resistance to the differential movements and extreme conditions found in high impact structures.
+### Key features
 
-### PACKAGING
+* Long life span.
+* Easy and quick installation.
+* High resistance to environmental conditions and UV.
+* Effective resistance to differential movement.
 
-30m Roll
+### Applications
 
-### USES
-
-* Longitudinal & transverse joints in concrete pavement
-* Construction joints
-* Expansion joints
-* Concrete Aprons
+* Longitudinal and transverse joints in concrete pavements.
+* Construction joints.
+* Expansion joints.
+* Concrete aprons.

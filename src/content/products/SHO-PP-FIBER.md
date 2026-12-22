@@ -1,19 +1,18 @@
 ---
-title: SHO PP FIBER
-titleAr: SHO PP FIBER
-description: 'SHO PP FIBER is a fibrillated micro-synthetic fiber made from 100% virgin polypropylene. It disperses evenly through concrete, mortar, plaster and screeds, reducing plastic and drying shrinkage cracks and improving durability.'
-descriptionAr: شو بي بي فايبر ألياف صناعية دقيقة مُشعّرة مصنوعة من بولي بروبيلين بكر 100٪. تنتشر بتجانس في ثلاثة أبعاد داخل الخرسانة والمونة واللياسة وطبقات التسوية، فتقلل شروخ الانكماش اللدن وانكماش الجفاف وتحسن المتانة.
-category: concrete-admixtures-modifiers
-pdfEn: /images/uploads/Datasheets/Sho-PP-Fiber/Sho-PP-Fiber-EN.pdf
-pdfAr: /images/uploads/Datasheets/Sho-PP-Fiber/Sho-PP-Fiber-AR.pdf
+title: "SHO PP FIBER"
+titleAr: "SHO PP FIBER"
+description: "SHO PP FIBER is a fibrillated micro-synthetic fibre made from 100% virgin polypropylene. It disperses evenly through concrete, mortar, plaster and screeds."
+descriptionAr: "SHO PP FIBER ألياف صناعية دقيقة مشعرة مصنوعة من البولي بروبيلين البكر بنسبة 100٪، تنتشر بتجانس داخل الخرسانة والمونة واللياسة وطبقات التسوية."
+category: "concrete-admixtures-modifiers"
+pdfEn: "/images/uploads/Datasheets/sho-pp-fiber-tds-en.pdf"
+pdfAr: "/images/uploads/Datasheets/sho-pp-fiber-tds-ar.pdf"
 bodyAr: |
-  ### الخصائص
+  ### المميزات الرئيسية
 
   * تتحكم في شروخ الانكماش اللدن وانكماش الجفاف.
   * تحسن مقاومة التجمد والذوبان وتقلل النضح.
   * تقاوم البيئات المسببة للتآكل والقلوية والحمضية.
   * تساعد على تقليل تشظي الخرسانة عند التعرض للحريق.
-  * توصيل كهربائي منخفض جداً.
   * سهلة الخلط وسريعة التطبيق.
 
   ### الاستخدامات
@@ -24,16 +23,15 @@ bodyAr: |
   * المحارة واللياسة والمونة.
 ---
 
-### Properties
+### Key features
 
 * Controls plastic and drying shrinkage cracking.
 * Improves freeze-thaw resistance and reduces bleeding.
 * Resists corrosive, alkaline and acidic environments.
 * Helps reduce concrete spalling under fire exposure.
-* Very low electrical conductivity.
 * Easy to mix and fast to apply.
 
-### Uses
+### Applications
 
 * Concrete roads, heavy-duty pavements and airport runways.
 * Industrial floors, screeds, car parks and service stations.

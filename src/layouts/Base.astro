@@ -15,6 +15,10 @@ import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/600.css';
 import '@fontsource/ibm-plex-sans-arabic/700.css';
 import '../styles/global.css';
+import { t } from '../i18n/ui';
+import contact from '../content/pages/contact.json';
+import footer from '../content/pages/footer.json';
+import company from '../content/pages/company.json';
 
 export interface Props {
   title: string;
@@ -29,7 +33,7 @@ const {
   description,
   lang = 'en',
   schema,
-  ogImage = '/images/logo.png',
+  ogImage = '/images/og-image.png',
 } = Astro.props;
 
 const dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -41,18 +45,20 @@ const organizationSchema = {
   '@type': 'Organization',
   name: 'Bitu-Tech',
   url: 'https://www.bitu-tech.com',
-  logo: `${siteUrl}/images/logo.png`,
-  telephone: '+201001015365',
-  email: 'info@alsherouk.com',
+  logo: `${siteUrl}/images/og-image.png`,
+  legalName: 'Al Sherouk Chemicals S.A.E',
+  foundingDate: '2002',
+  telephone: contact.phone.replace(/[^0-9+]/g, ''),
+  email: contact.email,
   address: {
     '@type': 'PostalAddress',
+    streetAddress: 'Sherouk Industrial Zone',
+    addressLocality: 'Al Khankah',
+    addressRegion: 'Qalyubia',
     addressCountry: 'EG',
-    addressLocality: 'Cairo',
   },
-  description:
-    'Egyptian asphalt and bitumen solutions provider for road construction, infrastructure development, and waterproofing projects.',
-  areaServed: 'EG',
-  sameAs: [],
+  description: company.about,
+  sameAs: [footer.facebookUrl, footer.instagramUrl, footer.linkedinUrl].filter(Boolean),
 };
 
 const extraSchemas = schema
@@ -68,8 +74,8 @@ const extraSchemas = schema
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
-    <link rel="icon" type="image/png" href="/images/logo-without.png" />
-    <link rel="apple-touch-icon" href="/images/logo-without.png" />
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <link rel="apple-touch-icon" href="/images/favicon.png" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
@@ -77,7 +83,7 @@ const extraSchemas = schema
     <meta name="description" content={description} />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Bitu-Tech" />
+    <meta property="og:site_name" content={t(lang, 'brand.name')} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />

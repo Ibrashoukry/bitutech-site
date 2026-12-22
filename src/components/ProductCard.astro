@@ -16,7 +16,7 @@ const href = localePath(lang, `/products/${slug}`);
 <article class="group flex h-full flex-col overflow-hidden rounded-xl border border-brand-silver/30 bg-white shadow-sm transition hover:-translate-y-1 hover:border-brand-blue/40 hover:shadow-xl">
   <div class="relative aspect-[16/10] overflow-hidden">
     {image ? (
-      <img src={image} alt={title} class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+      <img src={image} alt="" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
     ) : (
       <div class="placeholder-img h-full w-full">
         <div class="flex flex-col items-center gap-2">
@@ -24,7 +24,7 @@ const href = localePath(lang, `/products/${slug}`);
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l9-3 9 3v12l-9 3-9-3V6z" />
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l9 3m0 0l9-3m-9 3v12" />
           </svg>
-          <span class="text-xs font-semibold uppercase tracking-widest">Product</span>
+          <span class="text-xs font-semibold uppercase tracking-widest">{lang === 'ar' ? 'منتج' : 'Product'}</span>
         </div>
       </div>
     )}
@@ -39,12 +39,16 @@ const href = localePath(lang, `/products/${slug}`);
     <p class="mt-2 flex-1 text-sm leading-relaxed text-brand-charcoal/80">
       {description}
     </p>
-    <span class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-blue group-hover:text-brand-navy">
-      {t(lang, 'cta.learnMore')}
-      <svg class="h-4 w-4 transition group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-      </svg>
-    </span>
+    <a
+      href={`${localePath(lang, '/contact')}?product=${slug}#contact-form`}
+      class:list={[
+        'relative z-10 mt-4 inline-flex items-center justify-center rounded-md border-2 border-brand-navy px-4 py-2 text-sm font-bold text-brand-navy transition hover:bg-brand-navy hover:text-white',
+        lang === 'en' && 'uppercase tracking-wide',
+      ]}
+    >
+      {t(lang, 'cta.quote')}
+      <span class="sr-only">: {title}</span>
+    </a>
   </div>
 </article>
 
