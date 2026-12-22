@@ -1,12 +1,12 @@
 ---
-title: "SHOCOAT R"
-titleAr: "شو كوت آر"
-description: "SHOCOAT R is a rubberised bituminous emulsion that dries to a black, tough, flexible waterproof coating."
-descriptionAr: "شو كوت آر مستحلب بيتوميني معزز بالمطاط، يجف ليشكل طبقة عازلة للمياه سوداء وقوية ومرنة."
-category: "waterproofing"
-image: "/images/uploads/shocoat-packaging-range.jpeg"
-pdfEn: "/images/uploads/Datasheets/shocoat-r-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/shocoat-r-tds-ar.pdf"
+title: SHOCOAT R
+titleAr: شو كوت آر
+description: 'SHOCOAT R is a rubberised bituminous emulsion that dries to a black, tough, flexible waterproof coating.'
+descriptionAr: شو كوت آر مستحلب بيتوميني معزز بالمطاط، يجف ليشكل طبقة عازلة للمياه سوداء وقوية ومرنة.
+category: waterproofing
+image: /images/uploads/product-shocoat-r.jpg
+pdfEn: /images/uploads/Datasheets/shocoat-r-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/shocoat-r-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
