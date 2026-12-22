@@ -1,11 +1,12 @@
 ---
-title: "BITUFLEX C"
-titleAr: "BITUFLEX C"
-description: "BITUFLEX C is a one-component, rubberised, cold-applied asphalt emulsion crack sealant. It is designed for filling cracks up to 2 cm wide in pavement surfaces."
-descriptionAr: "BITUFLEX C مادة مطاطية من مكون واحد لملء الشروخ، أساسها مستحلب أسفلتي وتُطبق على البارد. صُممت لملء الشروخ حتى عرض 2 سم في أسطح الرصف."
-category: "road-repair"
-pdfEn: "/images/uploads/Datasheets/bituflex-c-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/bituflex-c-tds-ar.pdf"
+title: BITUFLEX C
+titleAr: BITUFLEX C
+description: 'BITUFLEX C is a one-component, rubberised, cold-applied asphalt emulsion crack sealant. It is designed for filling cracks up to 2 cm wide in pavement surfaces.'
+descriptionAr: BITUFLEX C مادة مطاطية من مكون واحد لملء الشروخ، أساسها مستحلب أسفلتي وتُطبق على البارد. صُممت لملء الشروخ حتى عرض 2 سم في أسطح الرصف.
+category: road-repair
+image: /images/uploads/product-bituflex-c.jpg
+pdfEn: /images/uploads/Datasheets/bituflex-c-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/bituflex-c-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
