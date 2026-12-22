@@ -1,7 +1,8 @@
 ---
 title: Seal Coating
 titleAr: الطبقة العازلة للأسفلت
-image: /images/uploads/service-seal-coating.jpg
+image: /images/uploads/service-seal-coating-2.jpg
+featured: true
 bodyAr: ''
 ---
 
