@@ -1,11 +1,12 @@
 ---
-title: "SHOCRETE AIR"
-titleAr: "SHOCRETE AIR"
-description: "SHOCRETE AIR is an air-entraining agent for concrete. It creates microscopic bubbles that improve the plasticity of fresh concrete and reduce water penetration."
-descriptionAr: "SHOCRETE AIR مادة مولدة للهواء في الخرسانة، تكوّن فقاعات دقيقة تحسن لدونة الخرسانة الطازجة وتقلل نفاذ المياه."
-category: "concrete-admixtures-modifiers"
-pdfEn: "/images/uploads/Datasheets/shocrete-air-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/shocrete-air-tds-ar.pdf"
+title: SHOCRETE AIR
+titleAr: SHOCRETE AIR
+description: SHOCRETE AIR is an air-entraining agent for concrete. It creates microscopic bubbles that improve the plasticity of fresh concrete and reduce water penetration.
+descriptionAr: SHOCRETE AIR مادة مولدة للهواء في الخرسانة، تكوّن فقاعات دقيقة تحسن لدونة الخرسانة الطازجة وتقلل نفاذ المياه.
+category: concrete-admixtures-modifiers
+image: /images/uploads/product-shocrete-air.jpg
+pdfEn: /images/uploads/Datasheets/shocrete-air-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/shocrete-air-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
