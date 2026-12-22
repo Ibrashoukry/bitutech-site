@@ -1,11 +1,12 @@
 ---
-title: "SHOMARK AC"
-titleAr: "SHOMARK AC"
-description: "SHOMARK AC is a fast-drying acrylic road marking paint for asphalt and concrete. It gives a durable coating with strong mechanical performance."
-descriptionAr: "SHOMARK AC دهان أكريليك سريع الجفاف لعلامات الطرق على الأسفلت والخرسانة، يعطي طبقة متينة ذات أداء ميكانيكي عالٍ."
-category: "road-safety-and-road-marking"
-pdfEn: "/images/uploads/Datasheets/shomark-ac-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/shomark-ac-tds-ar.pdf"
+title: SHOMARK AC
+titleAr: SHOMARK AC
+description: SHOMARK AC is a fast-drying acrylic road marking paint for asphalt and concrete. It gives a durable coating with strong mechanical performance.
+descriptionAr: SHOMARK AC دهان أكريليك سريع الجفاف لعلامات الطرق على الأسفلت والخرسانة، يعطي طبقة متينة ذات أداء ميكانيكي عالٍ.
+category: road-safety-and-road-marking
+image: /images/uploads/product-shomark-ac.jpg
+pdfEn: /images/uploads/Datasheets/shomark-ac-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/shomark-ac-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
