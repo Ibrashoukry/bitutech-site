@@ -1,11 +1,12 @@
 ---
-title: "SHOCRETE 750"
-titleAr: "SHOCRETE 750"
-description: "SHOCRETE 750 is a superplasticiser based on polycarboxylate ether (PCE) polymers, designed for pavement concrete. It gives stable, cohesive mixes at a very low water/cement ratio."
-descriptionAr: "SHOCRETE 750 ملدن فائق يعتمد على بوليمرات البولي كربوكسيلات إيثر (PCE)، مصمم لخرسانة الرصف، ويعطي خلطات ثابتة ومتماسكة بنسبة ماء/أسمنت منخفضة جدًا."
-category: "concrete-admixtures-modifiers"
-pdfEn: "/images/uploads/Datasheets/shocrete-750-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/shocrete-750-tds-ar.pdf"
+title: SHOCRETE 750
+titleAr: SHOCRETE 750
+description: 'SHOCRETE 750 is a superplasticiser based on polycarboxylate ether (PCE) polymers, designed for pavement concrete. It gives stable, cohesive mixes at a very low water/cement ratio.'
+descriptionAr: SHOCRETE 750 ملدن فائق يعتمد على بوليمرات البولي كربوكسيلات إيثر (PCE)، مصمم لخرسانة الرصف، ويعطي خلطات ثابتة ومتماسكة بنسبة ماء/أسمنت منخفضة جدًا.
+category: concrete-admixtures-modifiers
+image: /images/uploads/product-shocrete-750.jpg
+pdfEn: /images/uploads/Datasheets/shocrete-750-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/shocrete-750-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
