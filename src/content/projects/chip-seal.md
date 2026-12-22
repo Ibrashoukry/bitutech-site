@@ -1,5 +1,5 @@
 ---
-title: Chip Seal
+title: Chip Seal Roads
 titleAr: شيب سيل
 image: /images/uploads/chip-seal-application.jpeg
 gallery:
@@ -31,7 +31,7 @@ bodyAr: |
   * توفر طبقتان أو ثلاث طبقات أداءً أفضل على الرصف المتضرر.
 ---
 
-Chip seal is a surface treatment that combines a polymer-modified asphalt emulsion with aggregate to build a durable, skid-resistant wearing course.
+Chip seal is a durable surface treatment made of a layer of bitumen emulsion covered with aggregate chips. On worn roads, it renews the surface, seals out water, and restores skid resistance for safer driving. It can also be applied directly on a prepared base, offering a more cost-efficient alternative to conventional asphalt paving. This makes it well suited to long road networks and projects with limited budgets.
 
 ## New low-cost urban roads
 
