@@ -1,7 +1,7 @@
 ---
 title: Road Repair
 titleAr: إصلاح الطرق
-image: /images/uploads/bitu-tech-road-repair-products.png
+image: /images/uploads/service-road-repair-crew.jpg
 bodyAr: ''
 ---
 
