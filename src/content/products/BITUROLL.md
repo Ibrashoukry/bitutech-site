@@ -1,11 +1,12 @@
 ---
-title: "BITUROLL"
-titleAr: "BITUROLL"
-description: "BITUROLL is a ready-to-use, prefabricated, polymer-modified bitumen joint sealant specially designed for hot climates."
-descriptionAr: "BITUROLL شريط بيتوميني مسبق التصنيع ومعدل بالبوليمر لملء الفواصل، جاهز للاستخدام ومصمم خصيصًا للمناخ الحار."
-category: "road-repair"
-pdfEn: "/images/uploads/Datasheets/bituroll-tds-en.pdf"
-pdfAr: "/images/uploads/Datasheets/bituroll-tds-ar.pdf"
+title: BITUROLL
+titleAr: BITUROLL
+description: 'BITUROLL is a ready-to-use, prefabricated, polymer-modified bitumen joint sealant specially designed for hot climates.'
+descriptionAr: BITUROLL شريط بيتوميني مسبق التصنيع ومعدل بالبوليمر لملء الفواصل، جاهز للاستخدام ومصمم خصيصًا للمناخ الحار.
+category: road-repair
+image: /images/uploads/product-bituroll.jpg
+pdfEn: /images/uploads/Datasheets/bituroll-tds-en.pdf
+pdfAr: /images/uploads/Datasheets/bituroll-tds-ar.pdf
 bodyAr: |
   ### المميزات الرئيسية
 
