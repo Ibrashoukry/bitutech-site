@@ -1,7 +1,7 @@
 ---
 title: Road Marking
 titleAr: تخطيط الطرق
-image: /images/uploads/61d72880850f120220106053600.png
+image: /images/uploads/service-road-marking.jpg
 bodyAr: ''
 ---
 
