@@ -1,7 +1,7 @@
 ---
 title: Seal Coating
 titleAr: الطبقة العازلة للأسفلت
-image: /images/uploads/polyseal-application.jpeg
+image: /images/uploads/service-seal-coating.jpg
 bodyAr: ''
 ---
 
