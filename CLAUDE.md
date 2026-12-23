@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-23 (b):** Home page Services: 4 cards on mobile/tablet (2-column grid), still 3 on desktop. The extra card is the first non-featured service (currently Bridge Joints) and is `lg:hidden`.
 - **2026-12-23:** Home page: Services section now comes before the About snippet (EN + AR; backgrounds swapped to keep the white/off-white alternation).
 - **2026-12-22:** Implemented the website review: merged logos, bitumen wording removed, new hero, new About page, `/projects` → `/services` (301s, plus old PHP site URLs, in `netlify.toml`), all 33 products rewritten to one structure from their datasheets, images/PDFs renamed, real contact form, address/hours/email updated, unique meta descriptions, LinkedIn added (taken from the old site). After changing `tina/config.ts`, run `tinacms dev` once: only it regenerates `tina/tina-lock.json`, which Tina Cloud needs.
 - **2026-12-05 (e):** Services cards (Services page + homepage Featured Services) are a 2-column grid on mobile; `ProjectCard` title/padding scaled down on mobile.
