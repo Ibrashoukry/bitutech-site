@@ -36,6 +36,9 @@ const categoryGroups = [...allCategories]
 const allProjects = (await getCollection('projects')).filter((p) => !p.id.startsWith('_'));
 const featuredProjects = allProjects.filter((p) => p.data.featured);
 const homepageProjects = (featuredProjects.length > 0 ? featuredProjects : allProjects).slice(0, 6);
+// Mobile/tablet use a 2-column grid: an odd number of services gets one extra card there (hidden on desktop's 3 columns).
+const mobileExtraProject =
+  homepageProjects.length % 2 === 1 ? allProjects.find((p) => !homepageProjects.includes(p)) : undefined;
 
 const home = homeData;
 ---
@@ -184,6 +187,16 @@ const home = homeData;
                 lang={lang}
               />
             ))}
+            {mobileExtraProject && (
+              <div class="lg:hidden">
+                <ProjectCard
+                  title={mobileExtraProject.data.title}
+                  slug={mobileExtraProject.id}
+                  image={mobileExtraProject.data.image}
+                  lang={lang}
+                />
+              </div>
+            )}
           </div>
         ) : (
           <div class="mt-12 rounded-xl border border-dashed border-brand-silver/60 bg-brand-offwhite p-10 text-center">
