@@ -81,7 +81,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Page Behaviour Notes
 
-- **Home:** Hero (background image, navy text panel, no logo overlay) → Products by category → About snippet → Featured Services.
+- **Home:** Hero (background image, navy text panel, no logo overlay) → Products by category → Featured Services → About snippet.
 - **Products listing:** category **filter** at the top: pill buttons on sm+ and a native `<select>` on mobile, both with an "All categories" option. Choosing one hides the other category sections (`[data-category-section]`) and sets `#cat-<id>` in the URL; `/products#cat-<id>` links (from the homepage) open pre-filtered. Each category is a `<section>` with a horizontal snap carousel + prev/next arrows.
 - **Product detail:** body + sticky sidebar, datasheet PDF links (AR falls back to EN PDF), related products, Product JSON-LD.
 - **Service detail:** main image + body + optional datasheet download button + gallery grid (`ServiceGallery.astro`: click opens full-screen viewer with arrows, ←/→/Esc, swipe; RTL-aware).
@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-23:** Home page: Services section now comes before the About snippet (EN + AR; backgrounds swapped to keep the white/off-white alternation).
 - **2026-12-22:** Implemented the website review: merged logos, bitumen wording removed, new hero, new About page, `/projects` → `/services` (301s, plus old PHP site URLs, in `netlify.toml`), all 33 products rewritten to one structure from their datasheets, images/PDFs renamed, real contact form, address/hours/email updated, unique meta descriptions, LinkedIn added (taken from the old site). After changing `tina/config.ts`, run `tinacms dev` once: only it regenerates `tina/tina-lock.json`, which Tina Cloud needs.
 - **2026-12-05 (e):** Services cards (Services page + homepage Featured Services) are a 2-column grid on mobile; `ProjectCard` title/padding scaled down on mobile.
 - **2026-12-05 (d):** Products category pills + mobile dropdown now **filter** (show one category or all) instead of jumping to it.
