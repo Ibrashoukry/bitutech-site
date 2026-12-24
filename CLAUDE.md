@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-24 (b):** BITUMASTIC H: "not resistant to petroleum solvents, oils or greases" removed from the page (user decision, EN + AR; still in the TDS). Category title now "Geogrid and Fibre Mesh" (slug unchanged).
 - **2026-12-24:** New pack photos (user-supplied renders, 1600x1000 on white) for SHOCRETE AIR, SHOCRETE 750, GEOGRID, CONFLEX CJ, ANTISTRIPPING, SHOCOAT R, SHOSEAL, SURFACE TREATMENT EMULSIONS; old files kept in uploads. Arabic product names made consistent (user decision): brand names in English, descriptive names in Arabic.
 - **2026-12-23 (b):** Home page Services: 4 cards on mobile/tablet (2-column grid), still 3 on desktop. The extra card is the first non-featured service (currently Bridge Joints) and is `lg:hidden`.
 - **2026-12-23:** Home page: Services section now comes before the About snippet (EN + AR; backgrounds swapped to keep the white/off-white alternation).
