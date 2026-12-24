@@ -19,7 +19,7 @@ Persistent log for the Bitu-Tech website. Update it after each work session so a
 **Review of 2026-12-15 (`bitu-website-review.docx`) — implemented 2026-12-22. Still open, needs the user:**
 - **Netlify Forms:** enable form detection and add an email notification to info@bitu-tech.com, then send a test message after deploy.
 - **MX before domain move:** `bitu-tech.com` MX points to the apex (192.250.229.216, old cPanel). Pointing the apex at Netlify without first moving MX to a hostname that still resolves to the old mail server **breaks info@bitu-tech.com**.
-- Photos missing for 13 products (BITUFLEX C, BITUMASTIC H, BITUROLL, CONFLEX CJ, GEOGRID, ANTISTRIPPING, GLASS FIBER, SHO PP FIBER, SHOCRETE 750, SHOCRETE AIR, SHOMARK 2K, SHOMARK AC, THERMATEX); SHOCOAT and SHOCOAT R share one. GREEN MIX photo shows another brand ("RECYC-EMULSE"). Chip Seal gallery contains unrelated photos (road signs, BITUFLEX box, geogrid).
+- Photos missing for 13 products (BITUFLEX C, BITUMASTIC H, BITUROLL, CONFLEX CJ, GEOGRID, ANTISTRIPPING, GLASS FIBER, SHO PP FIBER, SHOCRETE 750, SHOCRETE AIR, SHOMARK 2K, SHOMARK AC, THERMATEX); SHOCOAT and SHOCOAT R share one. GREEN MIX photo shows another brand ("RECYC-EMULSE").
 - No TDS for ROAD STUDS and Surface Treatment Emulsions. BITUJOINT's TDS is titled "SHOJOINT". TDS PDFs still show alsherouk.com contacts.
 - More services with text/photos; native Arabic proofread; vector / white / one-colour logos ("S.A.E." full stop).
 
@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-24 (d):** Chip Seal gallery emptied for now (user request; several photos were unrelated). Files kept in uploads; add real chip seal project photos later. The section stays on the page with a "Project photos coming soon" box: `gallery: []` shows the box, no `gallery` field hides the section.
 - **2026-12-24 (c):** Product order set by the user via `order` for Road Paving Emulsions, Road Repairs, Road Safety and Road Marking, and Waterproofing (the first three of each category show on the home page). Other categories have no `order` and stay alphabetical. New pack photos for GREEN MIX, SHOSTAB, BITUFLEX C, POLYSEAL, GLASS FIBER, SHO PP FIBER, SHOCURE, SHOMARK 2K, SHOMARK AC, FLEXIBLE WP and BITUGRID D. SHOMIX and SHOCOAT still have cropped photos on black.
 - **2026-12-24 (b):** BITUMASTIC H: "not resistant to petroleum solvents, oils or greases" removed from the page (user decision, EN + AR; still in the TDS). Category title now "Geogrid and Fibre Mesh" (slug unchanged).
 - **2026-12-24:** New pack photos (user-supplied renders, 1600x1000 on white) for SHOCRETE AIR, SHOCRETE 750, GEOGRID, CONFLEX CJ, ANTISTRIPPING, SHOCOAT R, SHOSEAL, SURFACE TREATMENT EMULSIONS; old files kept in uploads. Arabic product names made consistent (user decision): brand names in English, descriptive names in Arabic.

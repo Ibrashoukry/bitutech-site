@@ -94,7 +94,7 @@ const pdfHref = project.data.pdfEn;
         </div>
       )}
 
-      <ServiceGallery images={gallery} alt={project.data.title} lang={lang} />
+      <ServiceGallery images={gallery} alt={project.data.title} lang={lang} showEmpty={Array.isArray(project.data.gallery)} />
 
       <div class="mx-auto mt-12 max-w-5xl px-4 sm:px-6 lg:px-8">
         <a
