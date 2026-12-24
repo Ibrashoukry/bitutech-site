@@ -1,10 +1,10 @@
 ---
 title: ANTISTRIPPING
-titleAr: ANTISTRIPPING
+titleAr: "مانع تقشر"
 description: 'ANTISTRIPPING is a liquid anti-stripping agent for hot mix asphalt. It gives a strong, lasting bond between bitumen and aggregate in all application conditions.'
-descriptionAr: ANTISTRIPPING مادة سائلة مانعة للتقشر للخلطات الأسفلتية الساخنة، تمنح ترابطًا قويًا ودائمًا بين البيتومين والركام في جميع ظروف التطبيق.
+descriptionAr: مانع تقشر سائل للخلطات الأسفلتية الساخنة، يمنح ترابطًا قويًا ودائمًا بين البيتومين والركام في جميع ظروف التطبيق.
 category: asphalt-modifiers
-image: /images/uploads/product-antistripping.jpg
+image: /images/uploads/antistripping-drum.jpg
 pdfEn: /images/uploads/Datasheets/antistripping-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/antistripping-tds-ar.pdf
 bodyAr: |

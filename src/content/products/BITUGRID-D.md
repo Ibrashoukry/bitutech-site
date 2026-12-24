@@ -1,8 +1,8 @@
 ---
 title: "BITUGRID D"
-titleAr: "بيتو جريد د"
+titleAr: "BITUGRID D"
 description: "BITUGRID D is a glass fibre grid mesh for asphalt reinforcement. A polymer-modified coating penetrates the grid and enhances its tensile strength."
-descriptionAr: "بيتو جريد د شبكة من الألياف الزجاجية لتسليح الأسفلت، يتخللها طلاء معدل بالبوليمر يعزز قوة الشد."
+descriptionAr: "BITUGRID D شبكة من الألياف الزجاجية لتسليح الأسفلت، يتخللها طلاء معدل بالبوليمر يعزز قوة الشد."
 category: "geogrid-and-fiber-mesh"
 image: "/images/uploads/bitugrid-d-mesh.jpeg"
 pdfEn: "/images/uploads/Datasheets/bitugrid-d-tds-en.pdf"

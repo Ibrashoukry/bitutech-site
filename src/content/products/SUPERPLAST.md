@@ -1,8 +1,8 @@
 ---
 title: "SUPERPLAST"
-titleAr: "سوبر بلاست"
+titleAr: "SUPERPLAST"
 description: "SUPERPLAST is an asphalt modifier made of selected polymers in semi-soft, flexible granules. It is added directly to the plant mixer, with no need for modified bitumen storage tanks."
-descriptionAr: "سوبر بلاست محسن للخلطات الأسفلتية من بوليمرات مختارة (EVA و LDPE) على هيئة حبيبات مرنة شبه لينة. يُضاف مباشرة إلى الخلاط دون الحاجة إلى خزانات للبيتومين المعدل."
+descriptionAr: "SUPERPLAST محسن للخلطات الأسفلتية من بوليمرات مختارة (EVA و LDPE) على هيئة حبيبات مرنة شبه لينة. يُضاف مباشرة إلى الخلاط دون الحاجة إلى خزانات للبيتومين المعدل."
 category: "asphalt-modifiers"
 image: "/images/uploads/superplast-asphalt-surface.jpeg"
 pdfEn: "/images/uploads/Datasheets/superplast-tds-en.pdf"

@@ -1,8 +1,8 @@
 ---
 title: "SHOPRIMER"
-titleAr: "شو برايمر"
+titleAr: "SHOPRIMER"
 description: "SHOPRIMER is a low-viscosity, solvent-based primer that dries to form a high-quality bituminous film."
-descriptionAr: "شو برايمر طبقة أساس منخفضة اللزوجة ذات أساس مذيب، تجف لتشكل طبقة بيتومينية عالية الجودة."
+descriptionAr: "SHOPRIMER طبقة أساس منخفضة اللزوجة ذات أساس مذيب، تجف لتشكل طبقة بيتومينية عالية الجودة."
 category: ""
 pdfEn: "/images/uploads/Datasheets/shoprimer-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/shoprimer-tds-ar.pdf"
