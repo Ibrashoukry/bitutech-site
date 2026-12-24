@@ -2,14 +2,9 @@
 title: Chip Seal Roads
 titleAr: شيب سيل
 image: /images/uploads/chip-seal-application.jpeg
-gallery:
-  - /images/uploads/preformed-thermoplastic-road-signs.jpeg
-  - /images/uploads/chip-seal-emulsion-sprayer.png
-  - /images/uploads/surface-treatment-paving-machine.jpeg
-  - /images/uploads/bitugrid-d-mesh.jpeg
-  - /images/uploads/bituflex-carton.jpeg
 pdfEn: /images/uploads/Datasheets/chip-seal-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/chip-seal-tds-ar.pdf
+gallery: []
 featured: true
 bodyAr: |
   الشيب سيل معالجة سطحية تجمع بين مستحلب أسفلتي معدل بالبوليمر والركام لتكوين طبقة سطحية متينة ومقاومة للانزلاق.
