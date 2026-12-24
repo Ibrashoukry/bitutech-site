@@ -4,6 +4,7 @@ titleAr: BITUMASTIC H
 description: 'BITUMASTIC H is a hot-poured, polymer-modified bitumen mastic for sealing wide cracks and surface defects in asphalt and concrete.'
 descriptionAr: BITUMASTIC H ماستيك بيتوميني معدل بالبوليمر يُصب على الساخن لملء الشروخ الواسعة وعيوب الأسطح في الأسفلت والخرسانة.
 category: road-repair
+order: 6
 image: /images/uploads/product-bitumastic-h.jpg
 pdfEn: /images/uploads/Datasheets/bitumastic-h-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/bitumastic-h-tds-ar.pdf

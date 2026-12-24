@@ -4,10 +4,10 @@ titleAr: "GREEN MIX"
 description: "GREEN MIX is a cold-applied, polymer-modified bitumen emulsion used as a binder for recycling reclaimed asphalt pavement (RAP)."
 descriptionAr: "GREEN MIX مستحلب بيتوميني معدل بالبوليمر يُطبق على البارد، ويُستخدم كرابط لإعادة تدوير كشط الأسفلت (RAP)."
 category: "road-paving-emulsions"
-image: "/images/uploads/green-mix-asphalt-recycling.jpeg"
+image: /images/uploads/green-mix-drum.jpg
 pdfEn: "/images/uploads/Datasheets/green-mix-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/green-mix-tds-ar.pdf"
-order: 3
+order: 4
 bodyAr: |
   ### المميزات الرئيسية
 

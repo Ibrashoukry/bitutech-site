@@ -4,6 +4,7 @@ titleAr: THERMATEX
 description: 'THERMATEX is a hot-applied thermoplastic road marking material made of resins, polymers, plasticisers, selected fillers, pigments and glass beads. It is formulated for tropical climates.'
 descriptionAr: THERMATEX مادة حرارية لعلامات الطرق تُطبق على الساخن، تتكون من الراتنجات والبوليمرات والملدنات ومواد مالئة مختارة وأصباغ وخرز زجاجي، ومصممة للمناخ المداري.
 category: road-safety-and-road-marking
+order: 3
 image: /images/uploads/product-thermatex.jpg
 pdfEn: /images/uploads/Datasheets/thermatex-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/thermatex-tds-ar.pdf

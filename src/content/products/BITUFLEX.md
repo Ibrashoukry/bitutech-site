@@ -4,6 +4,7 @@ titleAr: "BITUFLEX"
 description: "BITUFLEX is a hot-poured, polymer-modified bitumen crack and joint sealant specially designed for hot climates."
 descriptionAr: "BITUFLEX مادة بيتومينية معدلة بالبوليمر تُصب على الساخن لملء الشروخ والفواصل، ومصممة خصيصًا للمناخ الحار."
 category: "road-repair"
+order: 3
 image: "/images/uploads/bituflex-crack-sealant.jpeg"
 pdfEn: "/images/uploads/Datasheets/bituflex-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/bituflex-tds-ar.pdf"

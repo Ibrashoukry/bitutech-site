@@ -4,7 +4,7 @@ titleAr: SHO PP FIBER
 description: 'SHO PP FIBER is a fibrillated micro-synthetic fibre made from 100% virgin polypropylene. It disperses evenly through concrete, mortar, plaster and screeds.'
 descriptionAr: SHO PP FIBER ألياف صناعية دقيقة مشعرة مصنوعة من البولي بروبيلين البكر بنسبة 100٪، تنتشر بتجانس داخل الخرسانة والمونة واللياسة وطبقات التسوية.
 category: concrete-admixtures-modifiers
-image: /images/uploads/product-sho-pp-fiber.jpg
+image: /images/uploads/sho-pp-fiber-bag.jpg
 pdfEn: /images/uploads/Datasheets/sho-pp-fiber-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/sho-pp-fiber-tds-ar.pdf
 bodyAr: |

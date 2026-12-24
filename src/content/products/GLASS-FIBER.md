@@ -4,7 +4,7 @@ titleAr: "ألياف زجاجية"
 description: GLASS FIBER is a monofilament fibre chopped from E-type glass for concrete and mortar. A silane-based coating improves its initial dispersion and bond.
 descriptionAr: ألياف زجاجية أحادية الشعيرة مقطعة من زجاج النوع E للخرسانة والمونة، ومغلفة بطبقة أساسها السيلان تحسن انتشارها الأولي وترابطها.
 category: concrete-admixtures-modifiers
-image: /images/uploads/product-glass-fiber.jpg
+image: /images/uploads/glass-fiber-bag.jpg
 pdfEn: /images/uploads/Datasheets/glass-fiber-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/glass-fiber-tds-ar.pdf
 bodyAr: |

@@ -4,6 +4,7 @@ titleAr: "SHOCOAT R"
 description: 'SHOCOAT R is a rubberised bituminous emulsion that dries to a black, tough, flexible waterproof coating.'
 descriptionAr: SHOCOAT R مستحلب بيتوميني معزز بالمطاط، يجف ليشكل طبقة عازلة للمياه سوداء وقوية ومرنة.
 category: waterproofing
+order: 3
 image: /images/uploads/shocoat-r-pail.jpg
 pdfEn: /images/uploads/Datasheets/shocoat-r-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/shocoat-r-tds-ar.pdf
