@@ -1,8 +1,8 @@
 ---
 title: "SHOCOAT"
-titleAr: "شوكوت"
+titleAr: "SHOCOAT"
 description: "SHOCOAT is a water-based, viscous bitumen emulsion. It dries to a black, tough, flexible waterproof coat that resists water and vapour."
-descriptionAr: "شوكوت مستحلب بيتوميني لزج مائي الأساس، يجف ليشكل طبقة سوداء قوية ومرنة تقاوم المياه والبخار."
+descriptionAr: "SHOCOAT مستحلب بيتوميني لزج مائي الأساس، يجف ليشكل طبقة سوداء قوية ومرنة تقاوم المياه والبخار."
 category: "waterproofing"
 image: "/images/uploads/shocoat-packaging-range.jpeg"
 pdfEn: "/images/uploads/Datasheets/shocoat-tds-en.pdf"

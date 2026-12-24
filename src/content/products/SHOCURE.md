@@ -1,8 +1,8 @@
 ---
 title: "SHOCURE"
-titleAr: "شوكيور"
+titleAr: "SHOCURE"
 description: "SHOCURE is a liquid, wax-based curing agent. It protects concrete from premature evaporation caused by hydration, sunlight and wind."
-descriptionAr: "شوكيور مادة إنضاج سائلة ذات أساس شمعي، تحمي الخرسانة من التبخر المبكر للمياه الناتج عن الإماهة وأشعة الشمس والرياح."
+descriptionAr: "SHOCURE مادة إنضاج سائلة ذات أساس شمعي، تحمي الخرسانة من التبخر المبكر للمياه الناتج عن الإماهة وأشعة الشمس والرياح."
 category: "concrete-admixtures-modifiers"
 image: "/images/uploads/shocure-ibc-tank.jpeg"
 pdfEn: "/images/uploads/Datasheets/shocure-tds-en.pdf"

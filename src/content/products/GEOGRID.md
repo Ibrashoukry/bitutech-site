@@ -4,7 +4,7 @@ titleAr: جيو جريد
 description: GEOGRID is a high-strength geosynthetic material for soil and asphalt reinforcement. It stabilises sub-soil layers and increases the stiffness and durability of pavement systems.
 descriptionAr: جيو جريد مادة جيوصناعية عالية القوة لتسليح التربة والأسفلت، تعمل على تثبيت طبقات التربة السفلية وزيادة صلابة ومتانة طبقات الرصف.
 category: geogrid-and-fiber-mesh
-image: /images/uploads/product-geogrid.jpg
+image: /images/uploads/geogrid-roll.jpg
 pdfEn: /images/uploads/Datasheets/geogrid-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/geogrid-tds-en.pdf
 bodyAr: |

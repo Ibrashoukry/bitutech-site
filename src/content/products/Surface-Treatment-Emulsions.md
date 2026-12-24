@@ -1,10 +1,10 @@
 ---
 title: "SURFACE TREATMENT EMULSIONS"
-titleAr: "SURFACE TREATMENT EMULSIONS"
+titleAr: "مستحلبات المعالجة السطحية"
 description: "SURFACE TREATMENT EMULSIONS are water-based mixtures of bitumen, emulsifiers and additives for fast, clean and economical pavement maintenance."
 descriptionAr: "مستحلبات المعالجة السطحية خليط مائي من البيتومين والمستحلبات والإضافات لصيانة الطرق بشكل سريع ونظيف واقتصادي."
 category: "road-paving-emulsions"
-image: "/images/uploads/surface-treatment-spreader-truck.jpg"
+image: /images/uploads/surface-treatment-emulsions-drums.jpg
 order: 4
 bodyAr: |
   ### المميزات الرئيسية
