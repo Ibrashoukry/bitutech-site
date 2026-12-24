@@ -4,7 +4,7 @@ titleAr: "SHOSTAB"
 description: "SHOSTAB is an environmentally safe, water-based liquid soil stabiliser. It is diluted with water and sprayed onto the soil, where it binds fine particles together."
 descriptionAr: "SHOSTAB مثبت تربة سائل مائي الأساس وآمن بيئيًا، يُخفف بالماء ويُرش على التربة ليربط الحبيبات الدقيقة."
 category: "road-paving-emulsions"
-image: "/images/uploads/shostab-stabilised-road.jpg"
+image: /images/uploads/shostab-drum.jpg
 pdfEn: "/images/uploads/Datasheets/shostab-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/shostab-tds-ar.pdf"
 order: 5

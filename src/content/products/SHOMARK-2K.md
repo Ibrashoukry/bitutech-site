@@ -4,7 +4,8 @@ titleAr: SHOMARK 2K
 description: 'SHOMARK 2K is a solvent-free, two-component methyl methacrylate (MMA) road marking paint for asphalt and concrete. It cures fast, even at low temperatures.'
 descriptionAr: SHOMARK 2K دهان لتخطيط الطرق من مكونين أساسه ميثيل ميثاكريلات (MMA) وخالٍ من المذيبات، للأسفلت والخرسانة. يجف بسرعة حتى في درجات الحرارة المنخفضة.
 category: road-safety-and-road-marking
-image: /images/uploads/product-shomark-2k.jpg
+order: 2
+image: /images/uploads/shomark-2k-pail.jpg
 pdfEn: /images/uploads/Datasheets/shomark-2k-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/shomark-2k-tds-ar.pdf
 bodyAr: |

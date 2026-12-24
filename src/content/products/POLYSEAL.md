@@ -4,7 +4,8 @@ titleAr: "POLYSEAL"
 description: "POLYSEAL is a cold-applied surface protection coating for asphalt pavements. It is an emulsion based on polymeric resins, mineral fillers, pigments and special additives."
 descriptionAr: "POLYSEAL طلاء لحماية أسطح الأسفلت يُطبق على البارد، وهو مستحلب أساسه الراتنجات البوليمرية والمواد المالئة المعدنية والأصباغ والإضافات الخاصة."
 category: "road-repair"
-image: "/images/uploads/polyseal-application.jpeg"
+order: 5
+image: /images/uploads/polyseal-pail.jpg
 pdfEn: "/images/uploads/Datasheets/polyseal-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/polyseal-tds-ar.pdf"
 bodyAr: |

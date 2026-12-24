@@ -4,6 +4,7 @@ titleAr: "محددات الطرق"
 description: "ROAD STUDS are reflective road markers supplied with epoxy adhesive for fixing. They are available in acrylic and aluminium alloy."
 descriptionAr: "محددات الطرق (عيون القطط) علامات أرضية عاكسة تُورد مع لاصق إيبوكسي للتثبيت، ومتوفرة من الأكريليك وسبائك الألومنيوم."
 category: "road-safety-and-road-marking"
+order: 5
 image: "/images/uploads/road-studs-reflective.jpeg"
 bodyAr: |
   ### المميزات الرئيسية

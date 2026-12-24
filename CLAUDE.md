@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-24 (c):** Product order set by the user via `order` for Road Paving Emulsions, Road Repairs, Road Safety and Road Marking, and Waterproofing (the first three of each category show on the home page). Other categories have no `order` and stay alphabetical. New pack photos for GREEN MIX, SHOSTAB, BITUFLEX C, POLYSEAL, GLASS FIBER, SHO PP FIBER, SHOCURE, SHOMARK 2K, SHOMARK AC, FLEXIBLE WP and BITUGRID D. SHOMIX and SHOCOAT still have cropped photos on black.
 - **2026-12-24 (b):** BITUMASTIC H: "not resistant to petroleum solvents, oils or greases" removed from the page (user decision, EN + AR; still in the TDS). Category title now "Geogrid and Fibre Mesh" (slug unchanged).
 - **2026-12-24:** New pack photos (user-supplied renders, 1600x1000 on white) for SHOCRETE AIR, SHOCRETE 750, GEOGRID, CONFLEX CJ, ANTISTRIPPING, SHOCOAT R, SHOSEAL, SURFACE TREATMENT EMULSIONS; old files kept in uploads. Arabic product names made consistent (user decision): brand names in English, descriptive names in Arabic.
 - **2026-12-23 (b):** Home page Services: 4 cards on mobile/tablet (2-column grid), still 3 on desktop. The extra card is the first non-featured service (currently Bridge Joints) and is `lg:hidden`.

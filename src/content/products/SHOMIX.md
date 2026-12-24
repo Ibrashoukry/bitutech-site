@@ -4,6 +4,7 @@ titleAr: "SHOMIX"
 description: "SHOMIX is an instant, cold-applied road repair mix. It combines a bituminous emulsion binder, specially sized aggregate and a special hardening material."
 descriptionAr: "SHOMIX خلطة فورية لإصلاح الطرق تُطبق على البارد، تتكون من رابط من المستحلب البيتوميني وركام بمقاسات خاصة ومادة تقسية خاصة."
 category: "road-repair"
+order: 1
 image: "/images/uploads/shomix-bag.jpeg"
 pdfEn: "/images/uploads/Datasheets/shomix-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/shomix-tds-ar.pdf"

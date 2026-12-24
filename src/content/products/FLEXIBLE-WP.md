@@ -4,7 +4,8 @@ titleAr: "FLEXIBLE WP"
 description: "FLEXIBLE WP is a flexible, two-component, cement-based waterproofing slurry for concrete, masonry, renders and gypsum boards. It is available in grey and white and meets ASTM D4541 and D870."
 descriptionAr: "FLEXIBLE WP مونة عزل مائي مرنة من مكونين أساسها الأسمنت، للخرسانة والمباني واللياسة وألواح الجبس. متوفرة باللونين الرمادي والأبيض ومطابقة لمواصفتي ASTM D4541 و D870."
 category: "waterproofing"
-image: "/images/uploads/flexible-wp-pail.jpeg"
+order: 2
+image: /images/uploads/flexible-wp-set.jpg
 pdfEn: "/images/uploads/Datasheets/flexible-wp-tds-en.pdf"
 pdfAr: "/images/uploads/Datasheets/flexible-wp-tds-ar.pdf"
 bodyAr: |
