@@ -1,0 +1,420 @@
+{
+  "items": [
+    {
+      "title": "Saint Catherine Airport",
+      "titleAr": "مطار سانت كاترين",
+      "image": "/images/uploads/project-saint-catherine-airport.jpg",
+      "client": "Concord for Engineering and Contracting",
+      "clientAr": "شركة كونكورد للهندسة والمقاولات",
+      "work": "Cleaning and preparation of runway cracks, then sealing with hot-poured BITUFLEX to keep water out of the pavement",
+      "workAr": "تنظيف شروخ الممر وتجهيزها، ثم معالجتها بصب BITUFLEX على الساخن لمنع تسرب المياه إلى الرصف",
+      "location": "Saint Catherine Airport",
+      "locationAr": "مطار سانت كاترين",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        }
+      ]
+    },
+    {
+      "title": "Hurghada International Airport",
+      "titleAr": "مطار الغردقة الدولي",
+      "image": "/images/uploads/project-hurghada-airport.jpg",
+      "client": "Marasem International Company",
+      "clientAr": "شركة مراسم الدولية",
+      "work": "Cleaning and preparation of asphalt cracks on the airport roads, then sealing with hot-poured BITUFLEX",
+      "workAr": "تنظيف شروخ الأسفلت بطرق المطار وتجهيزها، ثم معالجتها بصب BITUFLEX على الساخن",
+      "location": "Hurghada International Airport",
+      "locationAr": "مطار الغردقة الدولي",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        }
+      ]
+    },
+    {
+      "title": "Fangary Bridge",
+      "titleAr": "كوبري الفنجري",
+      "image": "/images/uploads/project-fangary-bridge-night-1.jpg",
+      "client": "Samco",
+      "clientAr": "سامكو",
+      "work": "Flexible asphalt plug bridge joints, hot-poured with BITUFLEX J and heated aggregates, and asphalt surface coating with SHOSEAL",
+      "workAr": "تنفيذ فواصل تمدد أسفلتية مرنة للكوبري بصب BITUFLEX J على الساخن مع ركام ساخن، ودهان سطح الأسفلت بمادة SHOSEAL",
+      "location": "Fangary Bridge",
+      "locationAr": "كوبري الفنجري",
+      "products": [
+        {
+          "name": "BITUFLEX J",
+          "nameAr": "BITUFLEX J",
+          "href": "/products/bituflex-j"
+        },
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        }
+      ],
+      "image2": "/images/uploads/project-fangary-bridge-night-2.jpg"
+    },
+    {
+      "title": "Mostorod Oil Refinery",
+      "titleAr": "مصفاة مسطرد للبترول",
+      "image": "/images/uploads/project-mostorod-oil-refinery.jpg",
+      "client": "Hassan Allam Construction",
+      "clientAr": "حسن علام للإنشاءات",
+      "work": "Sealing of asphalt cracks with hot-poured BITUFLEX, then coating of the surface with SHOSEAL to protect the pavement",
+      "workAr": "معالجة شروخ الأسفلت بصب BITUFLEX على الساخن، ثم دهان السطح بمادة SHOSEAL لحماية الرصف",
+      "location": "Mostorod",
+      "locationAr": "مسطرد",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        },
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        }
+      ]
+    },
+    {
+      "title": "Beni Suef Power Station",
+      "titleAr": "محطة كهرباء بني سويف",
+      "image": "/images/uploads/project-beni-suef-power-station.jpg",
+      "client": "Elsewedy Electric",
+      "clientAr": "السويدي إليكتريك",
+      "work": "Renewal of the asphalt surface by coating with SHOSEAL, to protect and rejuvenate the station roads",
+      "workAr": "تجديد سطح الأسفلت بدهانه بمادة SHOSEAL لحماية طرق المحطة وتجديدها",
+      "location": "Beni Suef",
+      "locationAr": "بني سويف",
+      "products": [
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        }
+      ]
+    },
+    {
+      "title": "Mountain View Compound",
+      "titleAr": "كمبوند ماونتن فيو",
+      "image": "/images/uploads/project-mountain-view-6-october.jpg",
+      "image2": "/images/uploads/project-mountain-view-compound.jpg",
+      "client": "Mountain View",
+      "clientAr": "ماونتن فيو",
+      "work": "New road paving, with SHOPRIME as the prime coat and SHOTACK as the tack coat, and speed hump marking with SHOMARK AC",
+      "workAr": "رصف طريق جديد باستخدام SHOPRIME كطبقة تشريب وSHOTACK كطبقة لاصقة، ودهان المطبات الصناعية بمادة SHOMARK AC",
+      "location": "6th of October",
+      "locationAr": "السادس من أكتوبر",
+      "products": [
+        {
+          "name": "SHOPRIME",
+          "nameAr": "SHOPRIME",
+          "href": "/products/shoprime"
+        },
+        {
+          "name": "SHOTACK",
+          "nameAr": "SHOTACK",
+          "href": "/products/shotack"
+        },
+        {
+          "name": "SHOMARK AC",
+          "nameAr": "SHOMARK AC",
+          "href": "/products/shomark-ac"
+        }
+      ]
+    },
+    {
+      "title": "Gardenia Compound",
+      "titleAr": "كمبوند جاردينيا",
+      "image": "/images/uploads/project-gardenia-compound.jpg",
+      "client": "Gardenia Compound",
+      "clientAr": "كمبوند جاردينيا",
+      "work": "Trench repair and road reinstatement with SHOMIX cold mix asphalt",
+      "workAr": "إصلاح مسار الحفر وإعادة الطريق لأصله باستخدام أسفلت SHOMIX على البارد",
+      "location": "6th of October",
+      "locationAr": "السادس من أكتوبر",
+      "products": [
+        {
+          "name": "SHOMIX",
+          "nameAr": "SHOMIX",
+          "href": "/products/shomix"
+        }
+      ]
+    },
+    {
+      "title": "Wadi Degla Sports Club",
+      "titleAr": "نادي وادي دجلة الرياضي",
+      "image": "/images/uploads/project-wadi-degla-club.jpg",
+      "client": "Degla Sports",
+      "clientAr": "دجلة سبورتس",
+      "work": "Repair of the existing asphalt surface, then coating with SHOSEAL to protect and rejuvenate the pavement",
+      "workAr": "إصلاح سطح الأسفلت القائم، ثم دهانه بمادة SHOSEAL لحماية الرصف وتجديده",
+      "location": "6th of October",
+      "locationAr": "السادس من أكتوبر",
+      "products": [
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        }
+      ]
+    },
+    {
+      "title": "Ismailia, Al Salam and Borg El Arab Stadiums",
+      "titleAr": "استادات الإسماعيلية والسلام وبرج العرب",
+      "image": "/images/uploads/project-stadium-car-parks.jpg",
+      "client": "Hassan Allam Construction",
+      "clientAr": "حسن علام للإنشاءات",
+      "work": "Marking of parking bays at three stadiums with THERMATEX hot-applied thermoplastic paint",
+      "workAr": "تخطيط أماكن انتظار السيارات في ثلاثة استادات بدهان THERMATEX الحراري المطبق على الساخن",
+      "location": "Ismailia, Al Salam and Borg El Arab",
+      "locationAr": "الإسماعيلية والسلام وبرج العرب",
+      "products": [
+        {
+          "name": "THERMATEX",
+          "nameAr": "THERMATEX",
+          "href": "/products/thermatex"
+        }
+      ],
+      "imageTop": true
+    },
+    {
+      "title": "Imbaba Aviation Institute",
+      "titleAr": "معهد الطيران بإمبابة",
+      "image": "/images/uploads/project-imbaba-aviation-institute.jpg",
+      "client": "Institute of Aeronautical Engineering and Technology",
+      "clientAr": "معهد هندسة وتكنولوجيا الطيران",
+      "work": "Road reinstatement with SHOMIX cold asphalt mix, then coating with SHOSEAL to renew the internal roads",
+      "workAr": "إعادة الطريق لأصله باستخدام خلطة SHOMIX الأسفلتية على البارد، ثم الدهان بمادة SHOSEAL لتجديد الطرق الداخلية",
+      "location": "Imbaba",
+      "locationAr": "إمبابة",
+      "products": [
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        },
+        {
+          "name": "SHOMIX",
+          "nameAr": "SHOMIX",
+          "href": "/products/shomix"
+        }
+      ],
+      "before": "/images/uploads/project-imbaba-aviation-institute-before.jpg"
+    },
+    {
+      "title": "Pioneer Station",
+      "titleAr": "محطة بيونير",
+      "image": "/images/uploads/project-pioneer-station.jpg",
+      "client": "Pioneer Company",
+      "clientAr": "شركة بيونير",
+      "work": "Construction of the station's asphalt road in hot mix asphalt, with SHOPRIME as the prime coat and SHOTACK as the tack coat",
+      "workAr": "إنشاء الطريق الأسفلتي للمحطة بالخلطة الأسفلتية الساخنة، باستخدام SHOPRIME كطبقة تشريب وSHOTACK كطبقة لاصقة",
+      "location": "Banha",
+      "locationAr": "بنها",
+      "products": [
+        {
+          "name": "SHOPRIME",
+          "nameAr": "SHOPRIME",
+          "href": "/products/shoprime"
+        },
+        {
+          "name": "SHOTACK",
+          "nameAr": "SHOTACK",
+          "href": "/products/shotack"
+        }
+      ]
+    },
+    {
+      "title": "Al Wahat Road, Fayoum",
+      "titleAr": "طريق الواحات، الفيوم",
+      "image": "/images/uploads/project-crack-maintenance-arab-contractors.jpg",
+      "client": "Arab Contractors",
+      "clientAr": "المقاولون العرب",
+      "work": "Maintenance of road cracks by cleaning, preparation and sealing with hot-poured BITUFLEX",
+      "workAr": "صيانة شروخ الطريق بتنظيفها وتجهيزها ثم معالجتها بصب BITUFLEX على الساخن",
+      "location": "Al Wahat Road, Fayoum",
+      "locationAr": "طريق الواحات، الفيوم",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        }
+      ]
+    },
+    {
+      "title": "Khalda Petroleum Roads, Western Desert",
+      "titleAr": "طرق شركة خالدة للبترول، الصحراء الغربية",
+      "image": "/images/uploads/project-crack-repair.jpg",
+      "client": "Khalda Petroleum Company",
+      "clientAr": "شركة خالدة للبترول",
+      "work": "Cleaning and preparation of asphalt cracks, then sealing with hot-poured BITUFLEX",
+      "workAr": "تنظيف شروخ الأسفلت وتجهيزها، ثم معالجتها بصب BITUFLEX على الساخن",
+      "location": "Western Desert",
+      "locationAr": "الصحراء الغربية",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        }
+      ],
+      "imageTop": true
+    },
+    {
+      "title": "Khalda Petroleum Internal Roads",
+      "titleAr": "الطرق الداخلية لشركة خالدة للبترول",
+      "image": "/images/uploads/project-internal-road-maintenance.jpg",
+      "client": "Khalda Petroleum Company",
+      "clientAr": "شركة خالدة للبترول",
+      "work": "Resurfacing of internal roads with a chip seal surface treatment to seal the existing asphalt and restore skid resistance",
+      "workAr": "إعادة تأهيل الطرق الداخلية بمعالجة سطحية بالشيب سيل لسد شروخ الأسفلت القائم واستعادة مقاومة الانزلاق",
+      "location": "Western Desert",
+      "locationAr": "الصحراء الغربية",
+      "products": [
+        {
+          "name": "SURFACE TREATMENT EMULSIONS",
+          "nameAr": "مستحلبات المعالجة السطحية",
+          "href": "/products/surface-treatment-emulsions"
+        }
+      ],
+      "service": {
+        "name": "Chip Seal",
+        "nameAr": "شيب سيل",
+        "href": "/services/chip-seal"
+      }
+    },
+    {
+      "title": "Telecom Egypt Road Reinstatement",
+      "titleAr": "إعادة الطرق لأصلها – المصرية للاتصالات",
+      "image": "/images/uploads/project-asphalt-road-maintenance.jpg",
+      "client": "Telecom Egypt",
+      "clientAr": "المصرية للاتصالات",
+      "work": "Reinstatement of asphalt over cable trenches with SHOMIX cold asphalt mix",
+      "workAr": "إعادة الأسفلت لأصله فوق خنادق الكابلات باستخدام خلطة SHOMIX الأسفلتية على البارد",
+      "location": "El Obour, Badr and El Shorouk",
+      "locationAr": "العبور وبدر والشروق",
+      "products": [
+        {
+          "name": "SHOMIX",
+          "nameAr": "SHOMIX",
+          "href": "/products/shomix"
+        }
+      ]
+    },
+    {
+      "title": "Umm Qamar Road",
+      "titleAr": "طريق أم قمر",
+      "image": "/images/uploads/project-modified-bitumen-road.jpg",
+      "work": "Road construction with asphalt modified by SUPERPLAST polymer granules, added directly at the mixing plant",
+      "workAr": "إنشاء طريق بخلطة أسفلتية محسنة بحبيبات SUPERPLAST البوليمرية المضافة مباشرة في محطة الخلط",
+      "location": "Umm Qamar Road",
+      "locationAr": "طريق أم قمر",
+      "products": [
+        {
+          "name": "SUPERPLAST",
+          "nameAr": "SUPERPLAST",
+          "href": "/products/superplast"
+        }
+      ],
+      "client": "Armed Forces Engineering Authority",
+      "clientAr": "الهيئة الهندسية للقوات المسلحة"
+    },
+    {
+      "title": "Flex Park 1",
+      "titleAr": "فليكس بارك 1",
+      "image": "/images/uploads/project-road-marking.jpg",
+      "client": "Hassan Allam Construction",
+      "clientAr": "حسن علام للإنشاءات",
+      "work": "Road and parking bay marking with THERMATEX hot-applied thermoplastic paint",
+      "workAr": "تخطيط الطرق وأماكن انتظار السيارات بدهان THERMATEX الحراري المطبق على الساخن",
+      "location": "New Cairo City",
+      "locationAr": "مدينة القاهرة الجديدة",
+      "products": [
+        {
+          "name": "THERMATEX",
+          "nameAr": "THERMATEX",
+          "href": "/products/thermatex"
+        }
+      ]
+    },
+    {
+      "title": "Golf Villas",
+      "titleAr": "جولف فيلاز",
+      "image": "/images/uploads/project-asphalt-emulsion.jpg",
+      "client": "Magna for Engineering and Construction",
+      "clientAr": "ماجنا للهندسة والإنشاءات",
+      "work": "Coating of the asphalt surface with SHOSEAL to protect the pavement, then marking of parking bays with SHOMARK AC",
+      "workAr": "دهان سطح الأسفلت بمادة SHOSEAL لحماية الرصف، ثم تخطيط أماكن انتظار السيارات بدهان SHOMARK AC",
+      "location": "Sharm El Sheikh",
+      "locationAr": "شرم الشيخ",
+      "products": [
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        },
+        {
+          "name": "SHOMARK AC",
+          "nameAr": "SHOMARK AC",
+          "href": "/products/shomark-ac"
+        }
+      ]
+    },
+    {
+      "title": "Inshas Air Base",
+      "titleAr": "قاعدة أنشاص الجوية",
+      "image": "/images/uploads/project-inshas-air-base.jpg",
+      "client": "Egyptian Air Force",
+      "clientAr": "القوات الجوية المصرية",
+      "work": "Cleaning and preparation of asphalt cracks, then sealing with hot-poured BITUFLEX",
+      "workAr": "تنظيف شروخ الأسفلت وتجهيزها، ثم معالجتها بصب BITUFLEX على الساخن",
+      "location": "Sharqia Governorate",
+      "locationAr": "محافظة الشرقية",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        }
+      ]
+    },
+    {
+      "title": "Berenice Air Base",
+      "titleAr": "قاعدة برنيس الجوية",
+      "image": "/images/uploads/project-berenice-air-base-aerial.jpg",
+      "client": "Armed Forces Engineering Authority",
+      "clientAr": "الهيئة الهندسية للقوات المسلحة",
+      "work": "Maintenance of asphalt cracks with hot-poured BITUFLEX, then coating with SHOSEAL to protect the surface",
+      "workAr": "صيانة شروخ الأسفلت بصب BITUFLEX على الساخن، ثم الدهان بمادة SHOSEAL لحماية السطح",
+      "location": "Red Sea Governorate",
+      "locationAr": "محافظة البحر الأحمر",
+      "products": [
+        {
+          "name": "BITUFLEX",
+          "nameAr": "BITUFLEX",
+          "href": "/products/bituflex"
+        },
+        {
+          "name": "SHOSEAL",
+          "nameAr": "SHOSEAL",
+          "href": "/products/shoseal"
+        }
+      ],
+      "more": [
+        "/images/uploads/project-berenice-air-base.jpg",
+        "/images/uploads/project-berenice-air-base-runway.jpg",
+        "/images/uploads/project-berenice-air-base-runways.jpg",
+        "/images/uploads/project-berenice-air-base-apron.jpg"
+      ]
+    }
+  ]
+}

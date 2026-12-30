@@ -1,0 +1,184 @@
+---
+/**
+ * Photo grid of the Projects page, /our-projects (EN + AR).
+ * Tapping a project opens its details. Data: src/content/pages/projects.json
+ */
+import { t, bi, localePath, type Lang } from '../i18n/ui';
+import data from '../content/pages/projects.json';
+
+interface Props {
+  lang: Lang;
+}
+
+interface Project {
+  title: string;
+  titleAr: string;
+  image: string;
+  /** Optional second photo, shown beside the first in the details box. */
+  image2?: string;
+  /** Optional photo from before the work: shown first, with Before / After labels. */
+  before?: string;
+  /** Optional extra photos: small thumbnails over the main photo, tap one to show it large. */
+  more?: string[];
+  /** Keep the top of the photo in view when it is cropped. */
+  imageTop?: boolean;
+  client?: string;
+  clientAr?: string;
+  work?: string;
+  workAr?: string;
+  location?: string;
+  locationAr?: string;
+  /** Optional main service, linked to its page and shown beside the location. */
+  service?: { name: string; nameAr: string; href: string };
+  products?: { name: string; nameAr: string; href: string }[];
+}
+
+const { lang } = Astro.props;
+const items = data.items as Project[];
+const val = (item: Project, key: 'client' | 'work' | 'location') => (lang === 'ar' ? item[`${key}Ar`] : item[key]);
+const btn = 'flex h-11 w-11 items-center justify-center rounded-full border border-brand-silver text-brand-navy transition hover:bg-brand-offwhite';
+---
+
+<section id="our-projects" class="scroll-mt-24 bg-brand-offwhite py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <p class="mx-auto max-w-3xl text-center text-base text-brand-charcoal/80 sm:text-lg">{t(lang, 'work.lead')}</p>
+    <ul class="mt-10 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 sm:gap-x-6 sm:gap-y-8 lg:grid-cols-4">
+      {items.map((item, i) => (
+        <li>
+          <button type="button" data-project-open={i} aria-haspopup="dialog" class="group block w-full cursor-pointer text-start">
+            <span class="block overflow-hidden rounded-lg shadow-md sm:rounded-xl">
+              <img
+                src={item.image}
+                alt=""
+                width="800"
+                height="1000"
+                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                loading="lazy"
+                decoding="async"
+              />
+            </span>
+            <span class="mt-2 block text-sm font-semibold leading-snug text-brand-navy group-hover:underline sm:text-base">{bi(item, lang, 'title')}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  {items.map((item, i) => (
+    <dialog
+      data-project={i}
+      aria-labelledby={`project-title-${i}`}
+      class="m-auto max-h-[92vh] w-[calc(100%-2rem)] max-w-4xl overflow-y-auto rounded-2xl bg-white p-0 shadow-2xl backdrop:bg-black/70"
+    >
+      <div class="sm:grid sm:grid-cols-2">
+        <div class:list={['grid gap-1', (item.image2 || item.before) && 'grid-cols-2']}>
+          {[item.before, item.image, item.image2].filter(Boolean).map((src) => (
+            <div class="relative">
+            <img
+              src={src}
+              data-photo-main
+              alt={bi(item, lang, 'title')}
+              width="800"
+              height="1000"
+              class:list={['h-[33vh] w-full object-cover sm:h-full sm:max-h-[80vh]', item.imageTop && 'object-top']}
+              loading="lazy"
+              decoding="async"
+            />
+              {item.before && (
+                <span class="absolute bottom-2 start-2 rounded bg-brand-navy px-2.5 py-1 text-sm font-bold text-white">
+                  {t(lang, src === item.before ? 'work.before' : 'work.after')}
+                </span>
+              )}
+              {item.more && (
+                <div class="absolute inset-x-0 bottom-2 flex justify-center gap-2">
+                  {[item.image, ...item.more].map((photo, n) => (
+                    <button type="button" data-photo={photo} aria-pressed={n === 0 ? 'true' : 'false'} aria-label={`${t(lang, 'work.photo')} ${n + 1}`} class="h-12 w-12 cursor-pointer overflow-hidden rounded-md border-2 border-white/70 shadow-md transition aria-pressed:border-brand-navy aria-pressed:ring-2 aria-pressed:ring-white">
+                      <img src={photo} alt="" width="800" height="1000" class="h-full w-full object-cover" loading="lazy" decoding="async" />
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+        <div class="flex flex-col p-5 sm:p-8">
+          <h2 id={`project-title-${i}`} class="font-display text-2xl font-extrabold leading-tight text-brand-navy sm:text-3xl">{bi(item, lang, 'title')}</h2>
+          <dl class="mt-4 divide-y divide-brand-silver/40">
+            {(['client', 'work'] as const).map((key) => val(item, key) && (
+              <div class="py-3">
+                <dt class="text-sm font-semibold text-brand-charcoal/70">{t(lang, `work.${key}`)}</dt>
+                <dd class="mt-0.5 text-base text-brand-dark">{val(item, key)}</dd>
+              </div>
+            ))}
+            {item.products && (
+              <div class="py-3">
+                <dt class="text-sm font-semibold text-brand-charcoal/70">{t(lang, 'work.products')}</dt>
+                <dd class="mt-0.5 flex flex-wrap gap-x-4 gap-y-1 text-base">
+                  {item.products.map((p) => (
+                    <a href={localePath(lang, p.href)} class="font-semibold text-brand-navy underline underline-offset-4">{bi(p, lang, 'name')}</a>
+                  ))}
+                </dd>
+              </div>
+            )}
+            {val(item, 'location') && (
+              <div class:list={['py-3', item.service && 'grid grid-cols-2 gap-x-4']}>
+                {item.service && (
+                  <div>
+                    <dt class="text-sm font-semibold text-brand-charcoal/70">{t(lang, 'work.service')}</dt>
+                    <dd class="mt-0.5 text-base">
+                      <a href={localePath(lang, item.service.href)} class="font-semibold text-brand-navy underline underline-offset-4">{bi(item.service, lang, 'name')}</a>
+                    </dd>
+                  </div>
+                )}
+                <div>
+                  <dt class="text-sm font-semibold text-brand-charcoal/70">{t(lang, 'work.location')}</dt>
+                  <dd class="mt-0.5 text-base text-brand-dark">{val(item, 'location')}</dd>
+                </div>
+              </div>
+            )}
+          </dl>
+          <div class="mt-auto flex items-center gap-3 pt-4">
+            <button type="button" data-project-step="-1" aria-label={t(lang, 'work.prev')} class={btn}>
+              <svg class="h-5 w-5 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button type="button" data-project-step="1" aria-label={t(lang, 'work.next')} class={btn}>
+              <svg class="h-5 w-5 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+            </button>
+            <button type="button" data-project-close class="ms-auto rounded-md bg-brand-navy px-5 py-2.5 font-bold text-white transition hover:bg-blue-900">{t(lang, 'gallery.close')}</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  ))}
+</section>
+
+<script>
+  const dialogs = Array.from(document.querySelectorAll<HTMLDialogElement>('[data-project]'));
+  const open = (i: number) => {
+    const next = dialogs[(i + dialogs.length) % dialogs.length];
+    dialogs.forEach((d) => d.open && d.close());
+    next.showModal();
+    next.scrollTop = 0;
+  };
+  document.querySelectorAll<HTMLElement>('[data-project-open]').forEach((b) =>
+    b.addEventListener('click', () => open(Number(b.dataset.projectOpen))),
+  );
+  dialogs.forEach((d, i) => {
+    d.querySelector('[data-project-close]')?.addEventListener('click', () => d.close());
+    d.querySelectorAll<HTMLElement>('[data-project-step]').forEach((b) =>
+      b.addEventListener('click', () => open(i + Number(b.dataset.projectStep))),
+    );
+    const main = d.querySelector<HTMLImageElement>('[data-photo-main]');
+    const thumbs = d.querySelectorAll<HTMLElement>('[data-photo]');
+    thumbs.forEach((b) =>
+      b.addEventListener('click', () => {
+        if (main) main.src = b.dataset.photo!;
+        thumbs.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      }),
+    );
+    // A click on the dark area around the box closes it.
+    d.addEventListener('click', (e) => {
+      if (e.target === d) d.close();
+    });
+  });
+</script>
