@@ -39,7 +39,7 @@ Persistent log for the Bitu-Tech website. Update it after each work session so a
 ## Commands
 
 - `npm run dev` — Tina dev server (port 9000) + Astro dev (port 4321). Tina admin at `/admin`.
-- `npx astro build` — Astro-only build; use this to verify code changes without Tina Cloud credentials. Currently **76 pages**.
+- `npx astro build` — Astro-only build; use this to verify code changes without Tina Cloud credentials. Currently **88 pages**.
 - `npm run build` — full build (Tina + Astro); fails if a stale Tina dev server holds port 9000.
 - npm installs may need `--cache /tmp/npm-cache-claude` (default npm cache had root-owned files).
 - **TinaCMS versions:** `tinacms` 3.15.2 + `@tinacms/cli` 2.7.0 (upgraded 2026-12-04). **Do not move to `@tinacms/cli` 4.x** while the project lives in a folder path containing spaces: its newer `@graphql-tools` throws `Failed to parse the GraphQL document … tina/queries/**/*.{graphql,gql}` (it mistakes the space-containing glob path for a GraphQL string). Netlify (no spaces) would be fine, but local `tinacms dev/build` breaks.
@@ -66,7 +66,7 @@ src/styles/global.css            # Tailwind v4 @theme brand tokens, RTL letter-s
 src/i18n/ui.ts                   # UI strings (en/ar), t(), localePath(), bi()
 src/layouts/Base.astro           # <head>, JSON-LD, self-hosted font imports, lang/dir
 src/components/
-  Header.astro (nav order: Home, Products, Services, Contact, About)
+  Header.astro (nav order: Home, Products, Services, Projects, Contact, About)
   Footer.astro · PageHeader.astro · ProductCard.astro · ProjectCard.astro
   ServiceGallery.astro · WhatsAppButton.astro · LanguageSwitch.astro · MediaSlot.astro · FeatureIcon.astro
   ContactForm.astro (Netlify Forms, `?product=<id>` preselects) · AboutContent.astro (whole About body, EN+AR)
@@ -75,7 +75,7 @@ src/components/
 src/pages/ (+ mirrored under src/pages/ar/)
   index.astro · about.astro · contact.astro
   products/index.astro · products/[slug].astro
-  services/index.astro · services/[slug].astro   # content collection is still called "projects"
+  our-projects.astro · services/index.astro · services/[slug].astro   # content collection is still called "projects"
 public/admin/                    # Tina build output (gitignored)
 ```
 
@@ -100,6 +100,7 @@ public/admin/                    # Tina build output (gitignored)
 
 ## Change Log
 
+- **2026-12-30:** New **Projects** page `/our-projects` + `/ar/our-projects`, in the menu after Services (user decision; not `/projects`, because that 301s to `/services`). Grid in `OurProjects.astro` (data in `src/content/pages/projects.json`, not in Tina; tapping a project opens a `<dialog>` with client, work, products and location): 20 cards from the 22 projects from the old bitu-tech.com, with their photos and names (Inshas and Berenice air bases and the Armed Forces Engineering Authority may be named: user confirmed). Left out: a second "Road Marking" entry (Hassan Allam, Flex Park 2) whose photo shows a red warehouse floor. The two Mountain View projects are merged into one card. The user reviewed every card on 2026-12-30. "Seal Coat" on the old site means SHOSEAL; card options: `image2`, `before` (Before/After labels), `more[]` (thumbnails), `imageTop`, `service`. SHOCOAT has a new pack photo; Chip Seal gallery has one real photo (Khalda). Old-site project details only load when clicked from its project list. Crack Sealing main photo is now a real crew photo. Company video (YouTube `UZHeIDe2RRA`) added under "Our story" on About.
 - **2026-12-24 (d):** Chip Seal gallery emptied for now (user request; several photos were unrelated). Files kept in uploads; add real chip seal project photos later. The section stays on the page with a "Project photos coming soon" box: `gallery: []` shows the box, no `gallery` field hides the section.
 - **2026-12-24 (c):** Product order set by the user via `order` for Road Paving Emulsions, Road Repairs, Road Safety and Road Marking, and Waterproofing (the first three of each category show on the home page). Other categories have no `order` and stay alphabetical. New pack photos for GREEN MIX, SHOSTAB, BITUFLEX C, POLYSEAL, GLASS FIBER, SHO PP FIBER, SHOCURE, SHOMARK 2K, SHOMARK AC, FLEXIBLE WP and BITUGRID D. SHOMIX and SHOCOAT still have cropped photos on black.
 - **2026-12-24 (b):** BITUMASTIC H: "not resistant to petroleum solvents, oils or greases" removed from the page (user decision, EN + AR; still in the TDS). Category title now "Geogrid and Fibre Mesh" (slug unchanged).

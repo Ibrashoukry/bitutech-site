@@ -4,7 +4,8 @@ titleAr: شيب سيل
 image: /images/uploads/chip-seal-application.jpeg
 pdfEn: /images/uploads/Datasheets/chip-seal-tds-en.pdf
 pdfAr: /images/uploads/Datasheets/chip-seal-tds-ar.pdf
-gallery: []
+gallery:
+  - /images/uploads/project-internal-road-maintenance.jpg
 featured: true
 bodyAr: |
   الشيب سيل معالجة سطحية تجمع بين مستحلب أسفلتي معدل بالبوليمر والركام لتكوين طبقة سطحية متينة ومقاومة للانزلاق.

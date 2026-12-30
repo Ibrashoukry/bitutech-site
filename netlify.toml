@@ -74,14 +74,14 @@
 
 [[redirects]]
   from = "/project.php"
-  to = "/ar/services"
+  to = "/ar/our-projects"
   query = {lang = "ar"}
   status = 301
   force = true
 
 [[redirects]]
   from = "/project.php"
-  to = "/services"
+  to = "/our-projects"
   status = 301
   force = true
 
